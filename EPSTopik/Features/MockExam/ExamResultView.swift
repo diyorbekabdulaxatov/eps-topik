@@ -1,0 +1,139 @@
+import EPSCore
+import SwiftUI
+
+struct ExamResultView: View {
+    let record: ExamRecord
+    let questions: [Question]
+    var onClose: (() -> Void)?
+
+    @State private var reviewing: ReviewItem?
+
+    private struct ReviewItem: Identifiable {
+        let id: String
+        let number: Int
+        let question: Question
+    }
+
+    private var answers: [String: Int] { record.sheet?.answers ?? [:] }
+
+    var body: some View {
+        List {
+            Section {
+                scoreHeader
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+            }
+
+            Section("Bo'limlar") {
+                sectionRow(.reading, correct: record.readingCorrect, total: record.readingTotal)
+                sectionRow(.listening, correct: record.listeningCorrect, total: record.listeningTotal)
+                LabeledContent("Sarflangan vaqt", value: Duration.seconds(record.durationSeconds).formatted(.time(pattern: .minuteSecond)))
+            }
+
+            Section {
+                ForEach(Array(questions.enumerated()), id: \.element.id) { offset, question in
+                    let chosen = answers[question.id]
+                    Button {
+                        reviewing = ReviewItem(id: question.id, number: offset + 1, question: question)
+                    } label: {
+                        HStack {
+                            Image(systemName: question.isCorrect(chosen) ? "checkmark.circle.fill" : "xmark.circle.fill")
+                                .foregroundStyle(question.isCorrect(chosen) ? Theme.correct : Theme.wrong)
+                            Text("\(offset + 1).")
+                                .monospacedDigit()
+                                .foregroundStyle(.secondary)
+                            Text(question.stem ?? question.instruction.ko)
+                                .lineLimit(1)
+                                .foregroundStyle(.primary)
+                            Spacer()
+                            Text(chosen.map { ChoiceMarker.symbol($0) } ?? "—")
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            } header: {
+                Text("Javoblar")
+            } footer: {
+                Text("Xato javoblar \"Xatolar daftari\"ga qo'shildi.")
+            }
+        }
+        .navigationTitle("Natija")
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if let onClose {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Yopish", action: onClose)
+                }
+            }
+        }
+        .sheet(item: $reviewing) { item in
+            NavigationStack {
+                ScrollView {
+                    QuestionContentView(
+                        question: item.question,
+                        number: item.number,
+                        selection: .constant(answers[item.question.id]),
+                        reveal: true,
+                        isLocked: true
+                    )
+                    .padding()
+                }
+                .background(Color(.systemGroupedBackground))
+                .navigationTitle("\(item.number)-savol")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Yopish") { reviewing = nil }
+                    }
+                }
+            }
+        }
+    }
+
+    private var scoreHeader: some View {
+        let score = record.scaledTo100
+        return VStack(spacing: 10) {
+            Text("Ballingiz")
+                .font(.headline)
+                .foregroundStyle(.secondary)
+            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                Text(score.scoreText)
+                    .font(.system(size: 64, weight: .bold, design: .rounded))
+                    .contentTransition(.numericText())
+                Text("/ 100")
+                    .font(.title2)
+                    .foregroundStyle(.secondary)
+            }
+            Text(verdict(score))
+                .font(.subheadline)
+                .multilineTextAlignment(.center)
+                .foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 20)
+    }
+
+    private func sectionRow(_ section: ExamSection, correct: Int, total: Int) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text("\(section.titleUz) (\(section.titleKo))").font(.headline)
+                Spacer()
+                Text("\(correct)/\(total)").monospacedDigit()
+            }
+            ProgressView(value: Double(correct), total: Double(max(total, 1)))
+                .tint(section == .reading ? Theme.reading : Theme.listening)
+        }
+        .padding(.vertical, 4)
+    }
+
+    /// Minimal chegara: ishlab chiqarish ~60, boshqa sohalar ~45 ball (manba: rejadagi tahlil).
+    /// Undan yuqorilar ball bo'yicha saralanadi, shuning uchun maqsad iloji boricha yuqori ball.
+    private func verdict(_ score: Double) -> String {
+        switch score {
+        case 80...: "A'lo! Raqobatbardosh natija."
+        case 60..<80: "Ishlab chiqarish sohasi uchun minimal chegaradan (≈60) o'tdingiz. Ballni yanada oshiring!"
+        case 45..<60: "Ba'zi sohalar chegarasiga (≈45) yetdingiz. Ishlab chiqarish uchun ≈60 kerak."
+        default: "Hali chegaradan past. Lug'at va mashqlarni davom ettiring."
+        }
+    }
+}

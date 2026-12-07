@@ -1,0 +1,1218 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "v1.r.001",
+      "section": "reading",
+      "type": "picture-word",
+      "unitId": "u07",
+      "instruction": {
+        "ko": "다음 그림을 보고 알맞은 것을 고르십시오.",
+        "uz": "Rasmga mos javobni tanlang."
+      },
+      "image": "bus.fill",
+      "choices": [
+        {
+          "text": "비행기"
+        },
+        {
+          "text": "택시"
+        },
+        {
+          "text": "기차"
+        },
+        {
+          "text": "버스"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Rasmda avtobus: 버스. 택시 — taksi, 기차 — poyezd, 비행기 — samolyot."
+    },
+    {
+      "id": "v1.r.002",
+      "section": "reading",
+      "type": "picture-word",
+      "instruction": {
+        "ko": "다음 그림을 보고 알맞은 것을 고르십시오.",
+        "uz": "Rasmga mos javobni tanlang."
+      },
+      "image": "umbrella.fill",
+      "choices": [
+        {
+          "text": "가방"
+        },
+        {
+          "text": "우산"
+        },
+        {
+          "text": "시계"
+        },
+        {
+          "text": "모자"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Rasmda soyabon: 우산. 가방 — sumka, 모자 — shapka, 시계 — soat."
+    },
+    {
+      "id": "v1.r.003",
+      "section": "reading",
+      "type": "picture-sentence",
+      "instruction": {
+        "ko": "다음 그림을 보고 알맞은 것을 고르십시오.",
+        "uz": "Rasmga mos javobni tanlang."
+      },
+      "image": "cloud.rain.fill",
+      "choices": [
+        {
+          "text": "비가 옵니다."
+        },
+        {
+          "text": "날씨가 맑습니다."
+        },
+        {
+          "text": "눈이 옵니다."
+        },
+        {
+          "text": "바람이 붑니다."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Rasmda yomg'ir yog'yapti: 비가 옵니다. 눈이 옵니다 — qor yog'yapti."
+    },
+    {
+      "id": "v1.r.004",
+      "section": "reading",
+      "type": "picture-word",
+      "unitId": "u08",
+      "instruction": {
+        "ko": "다음 그림을 보고 알맞은 것을 고르십시오.",
+        "uz": "Rasmga mos javobni tanlang."
+      },
+      "image": "pills.fill",
+      "choices": [
+        {
+          "text": "약"
+        },
+        {
+          "text": "빵"
+        },
+        {
+          "text": "밥"
+        },
+        {
+          "text": "물"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Rasmda dori tabletkalari: 약."
+    },
+    {
+      "id": "v1.r.005",
+      "section": "reading",
+      "type": "grammar-blank",
+      "unitId": "u02",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "저는 아침 일곱 시(   ) 일어납니다.",
+      "choices": [
+        {
+          "text": "에"
+        },
+        {
+          "text": "도"
+        },
+        {
+          "text": "를"
+        },
+        {
+          "text": "와"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Vaqtni bildirganda \"에\" qo'shimchasi ishlatiladi: 일곱 시에 — soat yettida."
+    },
+    {
+      "id": "v1.r.006",
+      "section": "reading",
+      "type": "grammar-blank",
+      "unitId": "u09",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "저는 회사(   ) 일합니다.",
+      "choices": [
+        {
+          "text": "에"
+        },
+        {
+          "text": "가"
+        },
+        {
+          "text": "에서"
+        },
+        {
+          "text": "을"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Harakat sodir bo'ladigan joy \"에서\" bilan beriladi: 회사에서 일합니다 — kompaniyada ishlayman. \"에\" esa borish yo'nalishi yoki joylashuv uchun."
+    },
+    {
+      "id": "v1.r.007",
+      "section": "reading",
+      "type": "grammar-blank",
+      "unitId": "u02",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "어제 친구를 (   ).",
+      "choices": [
+        {
+          "text": "만나세요"
+        },
+        {
+          "text": "만나요"
+        },
+        {
+          "text": "만날 거예요"
+        },
+        {
+          "text": "만났어요"
+        }
+      ],
+      "answer": 3,
+      "explanation": "\"어제\" (kecha) o'tgan zamonni talab qiladi: 만났어요 — uchrashdim."
+    },
+    {
+      "id": "v1.r.008",
+      "section": "reading",
+      "type": "vocab-blank",
+      "unitId": "u05",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "배가 아파서 병원에 (   ).",
+      "choices": [
+        {
+          "text": "먹었습니다"
+        },
+        {
+          "text": "갔습니다"
+        },
+        {
+          "text": "잤습니다"
+        },
+        {
+          "text": "샀습니다"
+        }
+      ],
+      "answer": 1,
+      "explanation": "\"Qornim og'rigani uchun kasalxonaga bordim\": 병원에 갔습니다. Joyga borish uchun 가다 fe'li."
+    },
+    {
+      "id": "v1.r.009",
+      "section": "reading",
+      "type": "vocab-blank",
+      "unitId": "u06",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "날씨가 추워서 (   )을 입었습니다.",
+      "choices": [
+        {
+          "text": "모자"
+        },
+        {
+          "text": "외투"
+        },
+        {
+          "text": "신발"
+        },
+        {
+          "text": "장갑"
+        }
+      ],
+      "answer": 1,
+      "explanation": "입다 fe'li ustki kiyim uchun: 외투를 입다 — palto kiymoq. Shapka — 모자를 쓰다, poyabzal — 신발을 신다, qo'lqop — 장갑을 끼다."
+    },
+    {
+      "id": "v1.r.010",
+      "section": "reading",
+      "type": "opposite",
+      "unitId": "u06",
+      "instruction": {
+        "ko": "밑줄 친 부분과 의미가 반대인 것을 고르십시오.",
+        "uz": "Ajratilgan so'zga ma'nosi qarama-qarshi bo'lgan javobni tanlang."
+      },
+      "passage": "이 가방은 <비쌉니다>.",
+      "choices": [
+        {
+          "text": "좋습니다"
+        },
+        {
+          "text": "큽니다"
+        },
+        {
+          "text": "많습니다"
+        },
+        {
+          "text": "쌉니다"
+        }
+      ],
+      "answer": 3,
+      "explanation": "비싸다 (qimmat) ning teskarisi 싸다 (arzon): 쌉니다."
+    },
+    {
+      "id": "v1.r.011",
+      "section": "reading",
+      "type": "sign",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "다음 표지판의 의미로 알맞은 것을 고르십시오.",
+        "uz": "Belgining ma'nosiga mos javobni tanlang."
+      },
+      "passage": "금연",
+      "choices": [
+        {
+          "text": "음식을 먹지 마십시오."
+        },
+        {
+          "text": "담배를 피우지 마십시오."
+        },
+        {
+          "text": "뛰지 마십시오."
+        },
+        {
+          "text": "사진을 찍지 마십시오."
+        }
+      ],
+      "answer": 1,
+      "explanation": "금연 — chekish taqiqlangan. Demak: 담배를 피우지 마십시오 (sigaret chekmang)."
+    },
+    {
+      "id": "v1.r.012",
+      "section": "reading",
+      "type": "sign",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "다음 표지판의 의미로 알맞은 것을 고르십시오.",
+        "uz": "Belgining ma'nosiga mos javobni tanlang."
+      },
+      "passage": "안전모 착용",
+      "choices": [
+        {
+          "text": "안전모를 벗어도 됩니다."
+        },
+        {
+          "text": "안전모를 써야 합니다."
+        },
+        {
+          "text": "안전모가 없습니다."
+        },
+        {
+          "text": "안전모를 팔고 있습니다."
+        }
+      ],
+      "answer": 1,
+      "explanation": "착용 — kiyish. \"안전모 착용\" belgisi kaska kiyish majburiyligini bildiradi."
+    },
+    {
+      "id": "v1.r.013",
+      "section": "reading",
+      "type": "sign",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "다음 표지판의 의미로 알맞은 것을 고르십시오.",
+        "uz": "Belgining ma'nosiga mos javobni tanlang."
+      },
+      "passage": "비상구",
+      "choices": [
+        {
+          "text": "옷을 갈아입는 곳입니다."
+        },
+        {
+          "text": "물건을 사는 곳입니다."
+        },
+        {
+          "text": "밥을 먹는 곳입니다."
+        },
+        {
+          "text": "위험할 때 나가는 곳입니다."
+        }
+      ],
+      "answer": 3,
+      "explanation": "비상구 — favqulodda chiqish yo'li: xavf tug'ilganda chiqiladigan joy."
+    },
+    {
+      "id": "v1.r.014",
+      "section": "reading",
+      "type": "notice",
+      "unitId": "u09",
+      "instruction": {
+        "ko": "다음 글의 내용과 같은 것을 고르십시오.",
+        "uz": "Matn mazmuniga mos javobni tanlang."
+      },
+      "passage": "[공지]\n이번 주 금요일에 공장 기계 점검이 있습니다.\n모든 직원은 오후 2시까지 일하고 퇴근하십시오.\n토요일에는 평소처럼 출근합니다.",
+      "choices": [
+        {
+          "text": "토요일에는 일하지 않습니다."
+        },
+        {
+          "text": "금요일에는 출근하지 않습니다."
+        },
+        {
+          "text": "금요일에는 오후 2시에 퇴근합니다."
+        },
+        {
+          "text": "기계 점검은 목요일에 있습니다."
+        }
+      ],
+      "answer": 2,
+      "explanation": "E'londa: juma kuni stanoklar tekshiriladi, hamma soat 14:00 gacha ishlab, ishdan ketadi. Shanba kuni odatdagidek ishga kelinadi."
+    },
+    {
+      "id": "v1.r.015",
+      "section": "reading",
+      "type": "passage",
+      "unitId": "u01",
+      "instruction": {
+        "ko": "다음 글의 내용과 같은 것을 고르십시오.",
+        "uz": "Matn mazmuniga mos javobni tanlang."
+      },
+      "passage": "저는 우즈베키스탄에서 왔습니다. 한국 공장에서 일한 지 1년이 되었습니다. 주말에는 친구들과 같이 축구를 합니다.",
+      "choices": [
+        {
+          "text": "한국에서 1년 동안 일했습니다."
+        },
+        {
+          "text": "혼자 축구를 합니다."
+        },
+        {
+          "text": "한국 사람입니다."
+        },
+        {
+          "text": "주말에도 공장에서 일합니다."
+        }
+      ],
+      "answer": 0,
+      "explanation": "\"일한 지 1년이 되었습니다\" — ishlaganimga 1 yil bo'ldi. U o'zbekistonlik, dam olish kunlari do'stlari bilan futbol o'ynaydi."
+    },
+    {
+      "id": "v1.r.016",
+      "section": "reading",
+      "type": "table",
+      "unitId": "u07",
+      "instruction": {
+        "ko": "다음 글의 내용과 같은 것을 고르십시오.",
+        "uz": "Matn mazmuniga mos javobni tanlang."
+      },
+      "passage": "[통근 버스 시간표]\n기숙사 → 공장: 07:30, 08:00\n공장 → 기숙사: 18:30, 21:00",
+      "choices": [
+        {
+          "text": "밤 9시에는 버스가 없습니다."
+        },
+        {
+          "text": "버스는 하루에 한 번만 있습니다."
+        },
+        {
+          "text": "아침에 기숙사에서 공장으로 가는 버스가 두 번 있습니다."
+        },
+        {
+          "text": "공장에서 기숙사로 가는 버스는 아침에 있습니다."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Jadvalda ertalab yotoqxonadan zavodga ikki marta (07:30, 08:00) avtobus bor. Kechqurun 18:30 va 21:00 da qaytish avtobusi bor."
+    },
+    {
+      "id": "v1.r.017",
+      "section": "reading",
+      "type": "question",
+      "unitId": "u05",
+      "instruction": {
+        "ko": "질문에 알맞은 답을 고르십시오.",
+        "uz": "Savolga mos javobni tanlang."
+      },
+      "stem": "약국에서 무엇을 합니까?",
+      "choices": [
+        {
+          "text": "약을 삽니다."
+        },
+        {
+          "text": "편지를 보냅니다."
+        },
+        {
+          "text": "돈을 찾습니다."
+        },
+        {
+          "text": "기차를 탑니다."
+        }
+      ],
+      "answer": 0,
+      "explanation": "약국 — dorixona, u yerda dori sotib olinadi: 약을 삽니다. Pul — bankda, xat — pochtada."
+    },
+    {
+      "id": "v1.r.018",
+      "section": "reading",
+      "type": "not-related",
+      "unitId": "u03",
+      "instruction": {
+        "ko": "다음 중 관계가 없는 것을 고르십시오.",
+        "uz": "Qolganlariga aloqasi yo'q so'zni tanlang."
+      },
+      "choices": [
+        {
+          "text": "남편"
+        },
+        {
+          "text": "동생"
+        },
+        {
+          "text": "동료"
+        },
+        {
+          "text": "어머니"
+        }
+      ],
+      "answer": 2,
+      "explanation": "어머니 (ona), 동생 (uka/singil), 남편 (er) — oila a'zolari. 동료 (hamkasb) oilaga kirmaydi."
+    },
+    {
+      "id": "v1.r.019",
+      "section": "reading",
+      "type": "dialogue",
+      "unitId": "u08",
+      "instruction": {
+        "ko": "빈칸에 들어갈 가장 알맞은 것을 고르십시오.",
+        "uz": "Bo'sh joyga eng mos javobni tanlang."
+      },
+      "passage": "가: 어디가 아프세요?\n나: (   )",
+      "choices": [
+        {
+          "text": "내일 만나요."
+        },
+        {
+          "text": "버스를 탔어요."
+        },
+        {
+          "text": "머리가 아파요."
+        },
+        {
+          "text": "사과가 맛있어요."
+        }
+      ],
+      "answer": 2,
+      "explanation": "\"Qayeringiz og'riyapti?\" savoliga mos javob: 머리가 아파요 — boshim og'riyapti."
+    },
+    {
+      "id": "v1.r.020",
+      "section": "reading",
+      "type": "passage",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "다음 글의 내용과 같은 것을 고르십시오.",
+        "uz": "Matn mazmuniga mos javobni tanlang."
+      },
+      "passage": "오늘 회사에서 안전 교육을 받았습니다. 기계를 사용할 때는 장갑을 껴야 합니다. 그리고 작업장에서 뛰면 안 됩니다.",
+      "choices": [
+        {
+          "text": "안전 교육은 받지 않아도 됩니다."
+        },
+        {
+          "text": "작업장에서는 뛰어야 합니다."
+        },
+        {
+          "text": "기계를 사용할 때 장갑을 벗어야 합니다."
+        },
+        {
+          "text": "작업장에서 뛰면 안 됩니다."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Matnda: stanokdan foydalanganda qo'lqop kiyish kerak va ish joyida yugurish mumkin emas (뛰면 안 됩니다)."
+    },
+    {
+      "id": "v1.l.001",
+      "section": "listening",
+      "type": "picture",
+      "unitId": "u04",
+      "instruction": {
+        "ko": "듣고 알맞은 그림을 고르십시오.",
+        "uz": "Tinglang va mos rasmni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "커피"
+        }
+      ],
+      "choices": [
+        {
+          "image": "fish.fill"
+        },
+        {
+          "image": "carrot.fill"
+        },
+        {
+          "image": "cup.and.saucer.fill"
+        },
+        {
+          "image": "birthday.cake.fill"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Eshitildi: 커피 — qahva."
+    },
+    {
+      "id": "v1.l.002",
+      "section": "listening",
+      "type": "picture",
+      "unitId": "u07",
+      "instruction": {
+        "ko": "듣고 알맞은 그림을 고르십시오.",
+        "uz": "Tinglang va mos rasmni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "자전거"
+        }
+      ],
+      "choices": [
+        {
+          "image": "bicycle"
+        },
+        {
+          "image": "car.fill"
+        },
+        {
+          "image": "airplane"
+        },
+        {
+          "image": "tram.fill"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Eshitildi: 자전거 — velosiped."
+    },
+    {
+      "id": "v1.l.003",
+      "section": "listening",
+      "type": "picture",
+      "instruction": {
+        "ko": "듣고 알맞은 그림을 고르십시오.",
+        "uz": "Tinglang va mos rasmni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "우산"
+        }
+      ],
+      "choices": [
+        {
+          "image": "bag.fill"
+        },
+        {
+          "image": "clock.fill"
+        },
+        {
+          "image": "umbrella.fill"
+        },
+        {
+          "image": "key.fill"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Eshitildi: 우산 — soyabon. 가방 — sumka, 시계 — soat, 열쇠 — kalit."
+    },
+    {
+      "id": "v1.l.004",
+      "section": "listening",
+      "type": "picture",
+      "instruction": {
+        "ko": "듣고 알맞은 그림을 고르십시오.",
+        "uz": "Tinglang va mos rasmni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "눈이 옵니다."
+        }
+      ],
+      "choices": [
+        {
+          "image": "sun.max.fill"
+        },
+        {
+          "image": "wind"
+        },
+        {
+          "image": "cloud.rain.fill"
+        },
+        {
+          "image": "snowflake"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Eshitildi: 눈이 옵니다 — qor yog'yapti. 눈 so'zi ham ko'z, ham qor ma'nosini beradi; 오다 bilan kelsa — qor."
+    },
+    {
+      "id": "v1.l.005",
+      "section": "listening",
+      "type": "sound",
+      "unitId": "u05",
+      "instruction": {
+        "ko": "듣고 들은 것을 고르십시오.",
+        "uz": "Tinglang va eshitgan so'zingizni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "병원"
+        }
+      ],
+      "choices": [
+        {
+          "text": "평원"
+        },
+        {
+          "text": "정원"
+        },
+        {
+          "text": "공원"
+        },
+        {
+          "text": "병원"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Eshitildi: 병원 (kasalxona). 평원 — tekislik (ㅂ va ㅍ farqiga e'tibor bering), 공원 — park, 정원 — bog'."
+    },
+    {
+      "id": "v1.l.006",
+      "section": "listening",
+      "type": "sound",
+      "unitId": "u03",
+      "instruction": {
+        "ko": "듣고 들은 것을 고르십시오.",
+        "uz": "Tinglang va eshitgan so'zingizni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "딸"
+        }
+      ],
+      "choices": [
+        {
+          "text": "말"
+        },
+        {
+          "text": "딸"
+        },
+        {
+          "text": "달"
+        },
+        {
+          "text": "탈"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Eshitildi: 딸 (qiz farzand). ㄸ — taranglashgan tovush, ㄷ — oddiy, ㅌ — nafasli. Bu uch tovushni farqlash EPS-TOPIK'da ko'p so'raladi."
+    },
+    {
+      "id": "v1.l.007",
+      "section": "listening",
+      "type": "sound",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "듣고 들은 것을 고르십시오.",
+        "uz": "Tinglang va eshitgan so'zingizni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "불"
+        }
+      ],
+      "choices": [
+        {
+          "text": "뿔"
+        },
+        {
+          "text": "물"
+        },
+        {
+          "text": "불"
+        },
+        {
+          "text": "풀"
+        }
+      ],
+      "answer": 2,
+      "explanation": "Eshitildi: 불 (olov). ㅂ — oddiy, ㅃ — taranglashgan, ㅍ — nafasli tovush."
+    },
+    {
+      "id": "v1.l.008",
+      "section": "listening",
+      "type": "number",
+      "unitId": "u06",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "얼마입니까?",
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "이 티셔츠는 삼천오백 원입니다."
+        }
+      ],
+      "choices": [
+        {
+          "text": "5,300원"
+        },
+        {
+          "text": "3,500원"
+        },
+        {
+          "text": "35,000원"
+        },
+        {
+          "text": "3,050원"
+        }
+      ],
+      "answer": 1,
+      "explanation": "삼천오백 = 3 000 + 500 = 3 500 von."
+    },
+    {
+      "id": "v1.l.009",
+      "section": "listening",
+      "type": "time",
+      "unitId": "u02",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "지금 몇 시입니까?",
+      "script": [
+        {
+          "speaker": "man",
+          "text": "지금은 오후 세 시 사십 분입니다."
+        }
+      ],
+      "choices": [
+        {
+          "text": "오후 4시 30분"
+        },
+        {
+          "text": "오후 2시 40분"
+        },
+        {
+          "text": "오후 3시 14분"
+        },
+        {
+          "text": "오후 3시 40분"
+        }
+      ],
+      "answer": 3,
+      "explanation": "Soatlar koreyscha sanoq bilan (세 시 — 3), daqiqalar xitoycha-koreys sanoq bilan (사십 분 — 40)."
+    },
+    {
+      "id": "v1.l.010",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u05",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "여자는 어디에 갑니까?",
+      "script": [
+        {
+          "speaker": "man",
+          "text": "어디에 가요?"
+        },
+        {
+          "speaker": "woman",
+          "text": "약국에 가요. 감기에 걸렸어요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "약국"
+        },
+        {
+          "text": "시장"
+        },
+        {
+          "text": "병원"
+        },
+        {
+          "text": "은행"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ayol: \"약국에 가요\" — dorixonaga boryapman, chunki shamollagan."
+    },
+    {
+      "id": "v1.l.011",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u02",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "남자는 주말에 무엇을 했습니까?",
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "주말에 뭐 했어요?"
+        },
+        {
+          "speaker": "man",
+          "text": "친구하고 영화를 봤어요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "집에서 쉬었습니다."
+        },
+        {
+          "text": "회사에서 일했습니다."
+        },
+        {
+          "text": "친구 집에 갔습니다."
+        },
+        {
+          "text": "영화를 봤습니다."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Erkak: \"친구하고 영화를 봤어요\" — do'stim bilan kino ko'rdim."
+    },
+    {
+      "id": "v1.l.012",
+      "section": "listening",
+      "type": "response",
+      "unitId": "u01",
+      "instruction": {
+        "ko": "듣고 이어지는 말로 알맞은 것을 고르십시오.",
+        "uz": "Tinglang va mos javobni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "처음 뵙겠습니다. 저는 김수진입니다."
+        }
+      ],
+      "choices": [
+        {
+          "text": "아니요, 괜찮습니다."
+        },
+        {
+          "text": "네, 맛있습니다."
+        },
+        {
+          "text": "네, 반갑습니다."
+        },
+        {
+          "text": "다녀오겠습니다."
+        }
+      ],
+      "answer": 2,
+      "explanation": "\"Birinchi marta ko'rishib turibmiz\" degan tanishuv gapiga \"반갑습니다\" (tanishganimdan xursandman) deb javob beriladi."
+    },
+    {
+      "id": "v1.l.013",
+      "section": "listening",
+      "type": "response",
+      "unitId": "u06",
+      "instruction": {
+        "ko": "듣고 이어지는 말로 알맞은 것을 고르십시오.",
+        "uz": "Tinglang va mos javobni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "man",
+          "text": "이거 얼마예요?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "시장에 있어요."
+        },
+        {
+          "text": "오천 원이에요."
+        },
+        {
+          "text": "다섯 시예요."
+        },
+        {
+          "text": "네, 맞아요."
+        }
+      ],
+      "answer": 1,
+      "explanation": "\"Bu qancha?\" — narx so'ralyapti, javob: 오천 원이에요 (besh ming von)."
+    },
+    {
+      "id": "v1.l.014",
+      "section": "listening",
+      "type": "response",
+      "unitId": "u04",
+      "instruction": {
+        "ko": "듣고 이어지는 말로 알맞은 것을 고르십시오.",
+        "uz": "Tinglang va mos javobni tanlang."
+      },
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "내일 같이 점심 먹을까요?"
+        }
+      ],
+      "choices": [
+        {
+          "text": "좋아요. 같이 먹어요."
+        },
+        {
+          "text": "어제 먹었어요."
+        },
+        {
+          "text": "버스를 타세요."
+        },
+        {
+          "text": "저는 회사원이에요."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Taklifga (\"Ertaga birga tushlik qilamizmi?\") rozilik bildirish: 좋아요, 같이 먹어요."
+    },
+    {
+      "id": "v1.l.015",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u09",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "여자는 이제 무엇을 합니까?",
+      "script": [
+        {
+          "speaker": "man",
+          "text": "수진 씨, 이 상자를 창고로 옮겨 주세요."
+        },
+        {
+          "speaker": "woman",
+          "text": "네, 알겠습니다. 지금 옮길게요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "상자를 창고로 옮깁니다."
+        },
+        {
+          "text": "퇴근합니다."
+        },
+        {
+          "text": "상자를 삽니다."
+        },
+        {
+          "text": "창고를 청소합니다."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Erkak qutini omborga olib borishni so'radi (옮겨 주세요), ayol \"hozir olib boraman\" (지금 옮길게요) dedi."
+    },
+    {
+      "id": "v1.l.016",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u10",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "남자가 한 말로 맞는 것은?",
+      "script": [
+        {
+          "speaker": "man",
+          "text": "여기는 위험하니까 안전모를 꼭 쓰세요."
+        },
+        {
+          "speaker": "woman",
+          "text": "네, 알겠습니다."
+        }
+      ],
+      "choices": [
+        {
+          "text": "여기는 안전합니다."
+        },
+        {
+          "text": "안전모를 벗어야 합니다."
+        },
+        {
+          "text": "여기에서는 안전모를 써야 합니다."
+        },
+        {
+          "text": "여기에 들어가면 안 됩니다."
+        }
+      ],
+      "answer": 2,
+      "explanation": "\"Bu yer xavfli, albatta kaska kiying\" (안전모를 꼭 쓰세요)."
+    },
+    {
+      "id": "v1.l.017",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u07",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "여자는 무엇을 타고 갑니까?",
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "실례합니다. 시청에 어떻게 가요?"
+        },
+        {
+          "speaker": "man",
+          "text": "지하철 2호선을 타고 시청역에서 내리세요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "지하철"
+        },
+        {
+          "text": "기차"
+        },
+        {
+          "text": "버스"
+        },
+        {
+          "text": "택시"
+        }
+      ],
+      "answer": 0,
+      "explanation": "Erkak: \"지하철 2호선을 타고\" — metroning 2-liniyasiga chiqing."
+    },
+    {
+      "id": "v1.l.018",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u08",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "여자는 어디가 아픕니까?",
+      "script": [
+        {
+          "speaker": "man",
+          "text": "어디가 아프세요?"
+        },
+        {
+          "speaker": "woman",
+          "text": "어제부터 머리가 아프고 열이 나요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "배"
+        },
+        {
+          "text": "머리"
+        },
+        {
+          "text": "손"
+        },
+        {
+          "text": "다리"
+        }
+      ],
+      "answer": 1,
+      "explanation": "Ayol: \"머리가 아프고 열이 나요\" — boshim og'riyapti va isitmam bor."
+    },
+    {
+      "id": "v1.l.019",
+      "section": "listening",
+      "type": "monologue",
+      "unitId": "u09",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "이 사람은 몇 시에 퇴근합니까?",
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "저는 매일 아침 여덟 시에 출근합니다. 점심은 회사 식당에서 먹습니다. 저녁 여섯 시에 퇴근하고 기숙사에서 쉽니다."
+        }
+      ],
+      "choices": [
+        {
+          "text": "오전 8시"
+        },
+        {
+          "text": "오후 12시"
+        },
+        {
+          "text": "오후 8시"
+        },
+        {
+          "text": "오후 6시"
+        }
+      ],
+      "answer": 3,
+      "explanation": "\"저녁 여섯 시에 퇴근하고\" — kechki soat oltida ishdan ketadi. 오전 8시 — ishga kelish vaqti."
+    },
+    {
+      "id": "v1.l.020",
+      "section": "listening",
+      "type": "dialogue",
+      "unitId": "u09",
+      "instruction": {
+        "ko": "듣고 질문에 알맞은 답을 고르십시오.",
+        "uz": "Tinglang va savolga mos javobni tanlang."
+      },
+      "stem": "월급은 언제 받습니까?",
+      "script": [
+        {
+          "speaker": "woman",
+          "text": "월급은 언제 받아요?"
+        },
+        {
+          "speaker": "man",
+          "text": "매달 십 일에 받아요."
+        }
+      ],
+      "choices": [
+        {
+          "text": "매주 월요일"
+        },
+        {
+          "text": "매달 10일"
+        },
+        {
+          "text": "매달 20일"
+        },
+        {
+          "text": "매달 1일"
+        }
+      ],
+      "answer": 1,
+      "explanation": "\"매달 십 일\" — har oyning 10-sanasi."
+    }
+  ]
+}
