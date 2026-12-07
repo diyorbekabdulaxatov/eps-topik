@@ -1,0 +1,11 @@
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.build/
+.swiftpm/
+
+# Rasmiy HRD Korea materiallari: "All rights reserved" - repoga qo'shilmaydi.
+# scripts/fetch-resources.sh ularni shu papkaga yuklaydi (faqat shaxsiy o'rganish uchun).
+resources/official/
