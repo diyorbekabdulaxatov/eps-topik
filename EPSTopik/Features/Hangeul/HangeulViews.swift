@@ -1,4 +1,5 @@
 import EPSCore
+import SwiftData
 import SwiftUI
 
 /// Hangeul kursi: darslar ro'yxati (bepul).
