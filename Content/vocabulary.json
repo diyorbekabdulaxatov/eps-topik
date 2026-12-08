@@ -1,0 +1,1940 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "id": "u01",
+      "number": 1,
+      "titleKo": "인사와 소개",
+      "titleUz": "Salomlashish va tanishuv",
+      "symbol": "hand.wave.fill",
+      "words": [
+        {
+          "id": "v1.u01.w001",
+          "ko": "안녕하세요",
+          "uz": "Assalomu alaykum, salom",
+          "pos": "ibora",
+          "example": {
+            "ko": "안녕하세요? 저는 알리입니다.",
+            "uz": "Assalomu alaykum! Men Aliman."
+          }
+        },
+        {
+          "id": "v1.u01.w002",
+          "ko": "감사합니다",
+          "uz": "Rahmat",
+          "pos": "ibora",
+          "example": {
+            "ko": "도와주셔서 감사합니다.",
+            "uz": "Yordam berganingiz uchun rahmat."
+          }
+        },
+        {
+          "id": "v1.u01.w003",
+          "ko": "죄송합니다",
+          "uz": "Kechirasiz, uzr",
+          "pos": "ibora",
+          "example": {
+            "ko": "늦어서 죄송합니다.",
+            "uz": "Kechikkanim uchun uzr."
+          }
+        },
+        {
+          "id": "v1.u01.w004",
+          "ko": "이름",
+          "uz": "Ism",
+          "pos": "ot",
+          "example": {
+            "ko": "이름이 뭐예요?",
+            "uz": "Ismingiz nima?"
+          }
+        },
+        {
+          "id": "v1.u01.w005",
+          "ko": "나라",
+          "uz": "Davlat, mamlakat",
+          "pos": "ot",
+          "example": {
+            "ko": "어느 나라 사람이에요?",
+            "uz": "Qaysi davlatdansiz?"
+          }
+        },
+        {
+          "id": "v1.u01.w006",
+          "ko": "사람",
+          "uz": "Odam, kishi",
+          "pos": "ot",
+          "example": {
+            "ko": "저는 우즈베키스탄 사람입니다.",
+            "uz": "Men o'zbekistonlikman."
+          }
+        },
+        {
+          "id": "v1.u01.w007",
+          "ko": "한국",
+          "uz": "Koreya",
+          "pos": "ot",
+          "example": {
+            "ko": "한국에서 일하고 싶어요.",
+            "uz": "Koreyada ishlashni xohlayman."
+          }
+        },
+        {
+          "id": "v1.u01.w008",
+          "ko": "저",
+          "uz": "Men (hurmat shakli)",
+          "pos": "olmosh",
+          "example": {
+            "ko": "저는 학생입니다.",
+            "uz": "Men talabaman."
+          }
+        },
+        {
+          "id": "v1.u01.w009",
+          "ko": "만나다",
+          "uz": "Uchrashmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "만나서 반갑습니다.",
+            "uz": "Tanishganimdan xursandman."
+          }
+        },
+        {
+          "id": "v1.u01.w010",
+          "ko": "반갑다",
+          "uz": "Xursand bo'lmoq (ko'rishganda)",
+          "pos": "sifat",
+          "example": {
+            "ko": "다시 만나서 반가워요.",
+            "uz": "Yana ko'rishganimizdan xursandman."
+          }
+        },
+        {
+          "id": "v1.u01.w011",
+          "ko": "회사원",
+          "uz": "Kompaniya xodimi",
+          "pos": "ot",
+          "example": {
+            "ko": "형은 회사원입니다.",
+            "uz": "Akam kompaniyada ishlaydi."
+          }
+        },
+        {
+          "id": "v1.u01.w012",
+          "ko": "친구",
+          "uz": "Do'st",
+          "pos": "ot",
+          "example": {
+            "ko": "친구하고 같이 밥을 먹어요.",
+            "uz": "Do'stim bilan birga ovqatlanaman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "number": 2,
+      "titleKo": "숫자와 시간",
+      "titleUz": "Sonlar va vaqt",
+      "symbol": "clock.fill",
+      "words": [
+        {
+          "id": "v1.u02.w001",
+          "ko": "하나",
+          "uz": "Bir (koreyscha sanoq)",
+          "pos": "son",
+          "example": {
+            "ko": "사과 하나 주세요.",
+            "uz": "Bitta olma bering."
+          }
+        },
+        {
+          "id": "v1.u02.w002",
+          "ko": "둘",
+          "uz": "Ikki (koreyscha sanoq)",
+          "pos": "son",
+          "example": {
+            "ko": "커피 두 잔 주세요.",
+            "uz": "Ikki finjon qahva bering."
+          }
+        },
+        {
+          "id": "v1.u02.w003",
+          "ko": "일",
+          "uz": "Bir (xitoycha-koreys sanoq)",
+          "pos": "son",
+          "example": {
+            "ko": "오늘은 일 월 일 일입니다.",
+            "uz": "Bugun birinchi yanvar."
+          }
+        },
+        {
+          "id": "v1.u02.w004",
+          "ko": "십",
+          "uz": "O'n",
+          "pos": "son",
+          "example": {
+            "ko": "십 분만 기다려 주세요.",
+            "uz": "O'n daqiqa kutib turing."
+          }
+        },
+        {
+          "id": "v1.u02.w005",
+          "ko": "백",
+          "uz": "Yuz",
+          "pos": "son",
+          "example": {
+            "ko": "이 공장에는 직원이 백 명 있어요.",
+            "uz": "Bu zavodda yuz nafar xodim bor."
+          }
+        },
+        {
+          "id": "v1.u02.w006",
+          "ko": "시",
+          "uz": "Soat (vaqt)",
+          "pos": "ot",
+          "example": {
+            "ko": "지금 몇 시예요?",
+            "uz": "Hozir soat necha?"
+          }
+        },
+        {
+          "id": "v1.u02.w007",
+          "ko": "분",
+          "uz": "Daqiqa",
+          "pos": "ot",
+          "example": {
+            "ko": "오 분 후에 출발합니다.",
+            "uz": "Besh daqiqadan keyin jo'naymiz."
+          }
+        },
+        {
+          "id": "v1.u02.w008",
+          "ko": "오늘",
+          "uz": "Bugun",
+          "pos": "ot",
+          "example": {
+            "ko": "오늘 날씨가 좋아요.",
+            "uz": "Bugun havo yaxshi."
+          }
+        },
+        {
+          "id": "v1.u02.w009",
+          "ko": "내일",
+          "uz": "Ertaga",
+          "pos": "ot",
+          "example": {
+            "ko": "내일 다시 오세요.",
+            "uz": "Ertaga yana keling."
+          }
+        },
+        {
+          "id": "v1.u02.w010",
+          "ko": "어제",
+          "uz": "Kecha",
+          "pos": "ot",
+          "example": {
+            "ko": "어제 시장에 갔어요.",
+            "uz": "Kecha bozorga bordim."
+          }
+        },
+        {
+          "id": "v1.u02.w011",
+          "ko": "주말",
+          "uz": "Dam olish kunlari",
+          "pos": "ot",
+          "example": {
+            "ko": "주말에 뭐 해요?",
+            "uz": "Dam olish kunlari nima qilasiz?"
+          }
+        },
+        {
+          "id": "v1.u02.w012",
+          "ko": "아침",
+          "uz": "Ertalab; nonushta",
+          "pos": "ot",
+          "example": {
+            "ko": "아침 일곱 시에 일어나요.",
+            "uz": "Ertalab soat yettida turaman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "number": 3,
+      "titleKo": "가족",
+      "titleUz": "Oila",
+      "symbol": "figure.2.and.child.holdinghands",
+      "words": [
+        {
+          "id": "v1.u03.w001",
+          "ko": "가족",
+          "uz": "Oila",
+          "pos": "ot",
+          "example": {
+            "ko": "우리 가족은 다섯 명이에요.",
+            "uz": "Oilamiz besh kishidan iborat."
+          }
+        },
+        {
+          "id": "v1.u03.w002",
+          "ko": "아버지",
+          "uz": "Ota",
+          "pos": "ot",
+          "example": {
+            "ko": "아버지는 농부입니다.",
+            "uz": "Otam dehqon."
+          }
+        },
+        {
+          "id": "v1.u03.w003",
+          "ko": "어머니",
+          "uz": "Ona",
+          "pos": "ot",
+          "example": {
+            "ko": "어머니가 음식을 만드세요.",
+            "uz": "Onam ovqat tayyorlayaptilar."
+          }
+        },
+        {
+          "id": "v1.u03.w004",
+          "ko": "형",
+          "uz": "Aka (erkak kishi uchun)",
+          "pos": "ot",
+          "example": {
+            "ko": "형은 서울에 살아요.",
+            "uz": "Akam Seulda yashaydi."
+          }
+        },
+        {
+          "id": "v1.u03.w005",
+          "ko": "누나",
+          "uz": "Opa (erkak kishi uchun)",
+          "pos": "ot",
+          "example": {
+            "ko": "누나는 간호사예요.",
+            "uz": "Opam hamshira."
+          }
+        },
+        {
+          "id": "v1.u03.w006",
+          "ko": "언니",
+          "uz": "Opa (ayol kishi uchun)",
+          "pos": "ot",
+          "example": {
+            "ko": "언니하고 같이 쇼핑했어요.",
+            "uz": "Opam bilan birga xarid qildim."
+          }
+        },
+        {
+          "id": "v1.u03.w007",
+          "ko": "오빠",
+          "uz": "Aka (ayol kishi uchun)",
+          "pos": "ot",
+          "example": {
+            "ko": "오빠가 한국에서 일해요.",
+            "uz": "Akam Koreyada ishlaydi."
+          }
+        },
+        {
+          "id": "v1.u03.w008",
+          "ko": "동생",
+          "uz": "Uka yoki singil",
+          "pos": "ot",
+          "example": {
+            "ko": "동생은 고등학생이에요.",
+            "uz": "Ukam o'rta maktab o'quvchisi."
+          }
+        },
+        {
+          "id": "v1.u03.w009",
+          "ko": "아내",
+          "uz": "Xotin, rafiqa",
+          "pos": "ot",
+          "example": {
+            "ko": "아내에게 전화했어요.",
+            "uz": "Xotinimga qo'ng'iroq qildim."
+          }
+        },
+        {
+          "id": "v1.u03.w010",
+          "ko": "남편",
+          "uz": "Er (turmush o'rtoq)",
+          "pos": "ot",
+          "example": {
+            "ko": "남편은 운전을 잘해요.",
+            "uz": "Erim yaxshi haydaydi."
+          }
+        },
+        {
+          "id": "v1.u03.w011",
+          "ko": "아들",
+          "uz": "O'g'il",
+          "pos": "ot",
+          "example": {
+            "ko": "아들이 두 명 있어요.",
+            "uz": "Ikki o'g'lim bor."
+          }
+        },
+        {
+          "id": "v1.u03.w012",
+          "ko": "딸",
+          "uz": "Qiz (farzand)",
+          "pos": "ot",
+          "example": {
+            "ko": "딸이 학교에 가요.",
+            "uz": "Qizim maktabga boryapti."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "number": 4,
+      "titleKo": "음식",
+      "titleUz": "Ovqat",
+      "symbol": "fork.knife",
+      "words": [
+        {
+          "id": "v1.u04.w001",
+          "ko": "밥",
+          "uz": "Guruch; ovqat",
+          "pos": "ot",
+          "example": {
+            "ko": "밥을 먹었어요?",
+            "uz": "Ovqatlandingizmi?"
+          }
+        },
+        {
+          "id": "v1.u04.w002",
+          "ko": "물",
+          "uz": "Suv",
+          "pos": "ot",
+          "example": {
+            "ko": "물 좀 주세요.",
+            "uz": "Biroz suv bering."
+          }
+        },
+        {
+          "id": "v1.u04.w003",
+          "ko": "고기",
+          "uz": "Go'sht",
+          "pos": "ot",
+          "example": {
+            "ko": "저는 돼지고기를 안 먹어요.",
+            "uz": "Men cho'chqa go'shtini yemayman."
+          }
+        },
+        {
+          "id": "v1.u04.w004",
+          "ko": "빵",
+          "uz": "Non",
+          "pos": "ot",
+          "example": {
+            "ko": "아침에 빵을 먹어요.",
+            "uz": "Ertalab non yeyman."
+          }
+        },
+        {
+          "id": "v1.u04.w005",
+          "ko": "과일",
+          "uz": "Meva",
+          "pos": "ot",
+          "example": {
+            "ko": "시장에서 과일을 샀어요.",
+            "uz": "Bozordan meva sotib oldim."
+          }
+        },
+        {
+          "id": "v1.u04.w006",
+          "ko": "사과",
+          "uz": "Olma",
+          "pos": "ot",
+          "example": {
+            "ko": "이 사과는 정말 달아요.",
+            "uz": "Bu olma juda shirin."
+          }
+        },
+        {
+          "id": "v1.u04.w007",
+          "ko": "김치",
+          "uz": "Kimchi (achchiq tuzlangan karam)",
+          "pos": "ot",
+          "example": {
+            "ko": "김치가 좀 매워요.",
+            "uz": "Kimchi biroz achchiq."
+          }
+        },
+        {
+          "id": "v1.u04.w008",
+          "ko": "식당",
+          "uz": "Oshxona, restoran",
+          "pos": "ot",
+          "example": {
+            "ko": "회사 식당에서 점심을 먹어요.",
+            "uz": "Kompaniya oshxonasida tushlik qilaman."
+          }
+        },
+        {
+          "id": "v1.u04.w009",
+          "ko": "먹다",
+          "uz": "Yemoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "같이 저녁을 먹어요.",
+            "uz": "Birga kechki ovqat qilaylik."
+          }
+        },
+        {
+          "id": "v1.u04.w010",
+          "ko": "마시다",
+          "uz": "Ichmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "차를 마실까요?",
+            "uz": "Choy ichamizmi?"
+          }
+        },
+        {
+          "id": "v1.u04.w011",
+          "ko": "맛있다",
+          "uz": "Mazali bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "이 음식은 정말 맛있어요.",
+            "uz": "Bu ovqat juda mazali."
+          }
+        },
+        {
+          "id": "v1.u04.w012",
+          "ko": "배고프다",
+          "uz": "Qorni och bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "배고파요. 밥 먹으러 가요.",
+            "uz": "Qornim och. Ovqatlanishga boraylik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "number": 5,
+      "titleKo": "장소",
+      "titleUz": "Joylar",
+      "symbol": "building.2.fill",
+      "words": [
+        {
+          "id": "v1.u05.w001",
+          "ko": "집",
+          "uz": "Uy",
+          "pos": "ot",
+          "example": {
+            "ko": "일이 끝나면 집에 가요.",
+            "uz": "Ish tugagach uyga boraman."
+          }
+        },
+        {
+          "id": "v1.u05.w002",
+          "ko": "회사",
+          "uz": "Kompaniya, ish joyi",
+          "pos": "ot",
+          "example": {
+            "ko": "회사가 집에서 가까워요.",
+            "uz": "Ish joyim uyimga yaqin."
+          }
+        },
+        {
+          "id": "v1.u05.w003",
+          "ko": "병원",
+          "uz": "Kasalxona",
+          "pos": "ot",
+          "example": {
+            "ko": "아파서 병원에 갔어요.",
+            "uz": "Kasal bo'lib kasalxonaga bordim."
+          }
+        },
+        {
+          "id": "v1.u05.w004",
+          "ko": "약국",
+          "uz": "Dorixona",
+          "pos": "ot",
+          "example": {
+            "ko": "약국에서 감기약을 샀어요.",
+            "uz": "Dorixonadan shamollashga dori oldim."
+          }
+        },
+        {
+          "id": "v1.u05.w005",
+          "ko": "은행",
+          "uz": "Bank",
+          "pos": "ot",
+          "example": {
+            "ko": "은행에서 돈을 보냈어요.",
+            "uz": "Bankdan pul jo'natdim."
+          }
+        },
+        {
+          "id": "v1.u05.w006",
+          "ko": "시장",
+          "uz": "Bozor",
+          "pos": "ot",
+          "example": {
+            "ko": "시장은 물건이 싸요.",
+            "uz": "Bozorda narsalar arzon."
+          }
+        },
+        {
+          "id": "v1.u05.w007",
+          "ko": "편의점",
+          "uz": "Kichik do'kon (24 soatlik)",
+          "pos": "ot",
+          "example": {
+            "ko": "편의점은 밤에도 문을 열어요.",
+            "uz": "Kichik do'kon kechasi ham ochiq."
+          }
+        },
+        {
+          "id": "v1.u05.w008",
+          "ko": "화장실",
+          "uz": "Hojatxona",
+          "pos": "ot",
+          "example": {
+            "ko": "화장실이 어디예요?",
+            "uz": "Hojatxona qayerda?"
+          }
+        },
+        {
+          "id": "v1.u05.w009",
+          "ko": "기숙사",
+          "uz": "Yotoqxona",
+          "pos": "ot",
+          "example": {
+            "ko": "저는 회사 기숙사에서 살아요.",
+            "uz": "Men kompaniya yotoqxonasida yashayman."
+          }
+        },
+        {
+          "id": "v1.u05.w010",
+          "ko": "공장",
+          "uz": "Zavod, fabrika",
+          "pos": "ot",
+          "example": {
+            "ko": "공장에서 자동차 부품을 만들어요.",
+            "uz": "Zavodda avtomobil qismlarini ishlab chiqaramiz."
+          }
+        },
+        {
+          "id": "v1.u05.w011",
+          "ko": "우체국",
+          "uz": "Pochta",
+          "pos": "ot",
+          "example": {
+            "ko": "우체국에서 소포를 보냈어요.",
+            "uz": "Pochtadan posilka jo'natdim."
+          }
+        },
+        {
+          "id": "v1.u05.w012",
+          "ko": "가다",
+          "uz": "Bormoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "내일 은행에 가요.",
+            "uz": "Ertaga bankka boraman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "number": 6,
+      "titleKo": "쇼핑",
+      "titleUz": "Xarid",
+      "symbol": "cart.fill",
+      "words": [
+        {
+          "id": "v1.u06.w001",
+          "ko": "가게",
+          "uz": "Do'kon",
+          "pos": "ot",
+          "example": {
+            "ko": "가게 문이 닫혔어요.",
+            "uz": "Do'kon yopiq."
+          }
+        },
+        {
+          "id": "v1.u06.w002",
+          "ko": "돈",
+          "uz": "Pul",
+          "pos": "ot",
+          "example": {
+            "ko": "돈이 부족해요.",
+            "uz": "Pul yetmayapti."
+          }
+        },
+        {
+          "id": "v1.u06.w003",
+          "ko": "원",
+          "uz": "Von (Koreya puli)",
+          "pos": "ot",
+          "example": {
+            "ko": "이 빵은 천 원이에요.",
+            "uz": "Bu non ming von."
+          }
+        },
+        {
+          "id": "v1.u06.w004",
+          "ko": "얼마",
+          "uz": "Qancha (narx)",
+          "pos": "olmosh",
+          "example": {
+            "ko": "이거 얼마예요?",
+            "uz": "Bu qancha turadi?"
+          }
+        },
+        {
+          "id": "v1.u06.w005",
+          "ko": "비싸다",
+          "uz": "Qimmat bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "이 신발은 너무 비싸요.",
+            "uz": "Bu poyabzal juda qimmat."
+          }
+        },
+        {
+          "id": "v1.u06.w006",
+          "ko": "싸다",
+          "uz": "Arzon bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "시장 과일이 더 싸요.",
+            "uz": "Bozordagi meva arzonroq."
+          }
+        },
+        {
+          "id": "v1.u06.w007",
+          "ko": "사다",
+          "uz": "Sotib olmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "편의점에서 물을 샀어요.",
+            "uz": "Kichik do'kondan suv oldim."
+          }
+        },
+        {
+          "id": "v1.u06.w008",
+          "ko": "팔다",
+          "uz": "Sotmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "이 가게는 옷을 팔아요.",
+            "uz": "Bu do'kon kiyim sotadi."
+          }
+        },
+        {
+          "id": "v1.u06.w009",
+          "ko": "옷",
+          "uz": "Kiyim",
+          "pos": "ot",
+          "example": {
+            "ko": "새 옷을 입었어요.",
+            "uz": "Yangi kiyim kiydim."
+          }
+        },
+        {
+          "id": "v1.u06.w010",
+          "ko": "신발",
+          "uz": "Poyabzal",
+          "pos": "ot",
+          "example": {
+            "ko": "신발을 벗으세요.",
+            "uz": "Poyabzalingizni yeching."
+          }
+        },
+        {
+          "id": "v1.u06.w011",
+          "ko": "크다",
+          "uz": "Katta bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "이 옷은 저한테 좀 커요.",
+            "uz": "Bu kiyim menga biroz katta."
+          }
+        },
+        {
+          "id": "v1.u06.w012",
+          "ko": "작다",
+          "uz": "Kichik bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "방이 작지만 깨끗해요.",
+            "uz": "Xona kichik, lekin toza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "number": 7,
+      "titleKo": "교통",
+      "titleUz": "Transport",
+      "symbol": "bus.fill",
+      "words": [
+        {
+          "id": "v1.u07.w001",
+          "ko": "버스",
+          "uz": "Avtobus",
+          "pos": "ot",
+          "example": {
+            "ko": "버스를 타고 회사에 가요.",
+            "uz": "Avtobusda ishga boraman."
+          }
+        },
+        {
+          "id": "v1.u07.w002",
+          "ko": "지하철",
+          "uz": "Metro",
+          "pos": "ot",
+          "example": {
+            "ko": "지하철이 빠르고 편해요.",
+            "uz": "Metro tez va qulay."
+          }
+        },
+        {
+          "id": "v1.u07.w003",
+          "ko": "택시",
+          "uz": "Taksi",
+          "pos": "ot",
+          "example": {
+            "ko": "늦어서 택시를 탔어요.",
+            "uz": "Kechikkanim uchun taksiga chiqdim."
+          }
+        },
+        {
+          "id": "v1.u07.w004",
+          "ko": "기차",
+          "uz": "Poyezd",
+          "pos": "ot",
+          "example": {
+            "ko": "기차로 부산에 갔어요.",
+            "uz": "Poyezdda Pusanga bordim."
+          }
+        },
+        {
+          "id": "v1.u07.w005",
+          "ko": "비행기",
+          "uz": "Samolyot",
+          "pos": "ot",
+          "example": {
+            "ko": "비행기로 한국에 왔어요.",
+            "uz": "Koreyaga samolyotda keldim."
+          }
+        },
+        {
+          "id": "v1.u07.w006",
+          "ko": "역",
+          "uz": "Bekat (temir yo'l, metro)",
+          "pos": "ot",
+          "example": {
+            "ko": "서울역에서 만나요.",
+            "uz": "Seul bekatida uchrashamiz."
+          }
+        },
+        {
+          "id": "v1.u07.w007",
+          "ko": "정류장",
+          "uz": "Avtobus bekati",
+          "pos": "ot",
+          "example": {
+            "ko": "정류장에서 버스를 기다려요.",
+            "uz": "Bekatda avtobus kutyapman."
+          }
+        },
+        {
+          "id": "v1.u07.w008",
+          "ko": "타다",
+          "uz": "Minmoq, chiqmoq (transportga)",
+          "pos": "fe'l",
+          "example": {
+            "ko": "몇 번 버스를 타요?",
+            "uz": "Nechanchi avtobusga chiqasiz?"
+          }
+        },
+        {
+          "id": "v1.u07.w009",
+          "ko": "내리다",
+          "uz": "Tushmoq (transportdan)",
+          "pos": "fe'l",
+          "example": {
+            "ko": "다음 역에서 내리세요.",
+            "uz": "Keyingi bekatda tushing."
+          }
+        },
+        {
+          "id": "v1.u07.w010",
+          "ko": "갈아타다",
+          "uz": "(Transportni) almashtirmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "시청역에서 2호선으로 갈아타세요.",
+            "uz": "Shahar hokimiyati bekatida 2-liniyaga o'ting."
+          }
+        },
+        {
+          "id": "v1.u07.w011",
+          "ko": "길",
+          "uz": "Yo'l",
+          "pos": "ot",
+          "example": {
+            "ko": "길이 많이 막혀요.",
+            "uz": "Yo'lda tirbandlik katta."
+          }
+        },
+        {
+          "id": "v1.u07.w012",
+          "ko": "오른쪽",
+          "uz": "O'ng tomon",
+          "pos": "ot",
+          "example": {
+            "ko": "오른쪽으로 가세요.",
+            "uz": "O'ng tomonga boring."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "number": 8,
+      "titleKo": "건강",
+      "titleUz": "Sog'liq",
+      "symbol": "cross.case.fill",
+      "words": [
+        {
+          "id": "v1.u08.w001",
+          "ko": "머리",
+          "uz": "Bosh",
+          "pos": "ot",
+          "example": {
+            "ko": "머리가 아파요.",
+            "uz": "Boshim og'riyapti."
+          }
+        },
+        {
+          "id": "v1.u08.w002",
+          "ko": "배",
+          "uz": "Qorin",
+          "pos": "ot",
+          "example": {
+            "ko": "배가 아파서 못 먹어요.",
+            "uz": "Qornim og'rib, ovqat yeya olmayapman."
+          }
+        },
+        {
+          "id": "v1.u08.w003",
+          "ko": "다리",
+          "uz": "Oyoq",
+          "pos": "ot",
+          "example": {
+            "ko": "다리를 다쳤어요.",
+            "uz": "Oyog'imni jarohatladim."
+          }
+        },
+        {
+          "id": "v1.u08.w004",
+          "ko": "손",
+          "uz": "Qo'l (kaft)",
+          "pos": "ot",
+          "example": {
+            "ko": "밥 먹기 전에 손을 씻으세요.",
+            "uz": "Ovqatdan oldin qo'lingizni yuving."
+          }
+        },
+        {
+          "id": "v1.u08.w005",
+          "ko": "눈",
+          "uz": "Ko'z",
+          "pos": "ot",
+          "example": {
+            "ko": "눈이 빨개요.",
+            "uz": "Ko'zim qizarib ketgan."
+          }
+        },
+        {
+          "id": "v1.u08.w006",
+          "ko": "아프다",
+          "uz": "Og'rimoq; kasal bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "어디가 아프세요?",
+            "uz": "Qayeringiz og'riyapti?"
+          }
+        },
+        {
+          "id": "v1.u08.w007",
+          "ko": "약",
+          "uz": "Dori",
+          "pos": "ot",
+          "example": {
+            "ko": "하루에 세 번 약을 드세요.",
+            "uz": "Dorini kuniga uch mahal iching."
+          }
+        },
+        {
+          "id": "v1.u08.w008",
+          "ko": "열",
+          "uz": "Isitma",
+          "pos": "ot",
+          "example": {
+            "ko": "열이 나고 기침을 해요.",
+            "uz": "Isitmam chiqib, yo'talyapman."
+          }
+        },
+        {
+          "id": "v1.u08.w009",
+          "ko": "감기",
+          "uz": "Shamollash",
+          "pos": "ot",
+          "example": {
+            "ko": "감기에 걸렸어요.",
+            "uz": "Shamollab qoldim."
+          }
+        },
+        {
+          "id": "v1.u08.w010",
+          "ko": "의사",
+          "uz": "Shifokor",
+          "pos": "ot",
+          "example": {
+            "ko": "의사 선생님이 쉬라고 했어요.",
+            "uz": "Shifokor dam olishni aytdi."
+          }
+        },
+        {
+          "id": "v1.u08.w011",
+          "ko": "다치다",
+          "uz": "Jarohatlanmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "일하다가 손을 다쳤어요.",
+            "uz": "Ishlayotib qo'limni jarohatladim."
+          }
+        },
+        {
+          "id": "v1.u08.w012",
+          "ko": "쉬다",
+          "uz": "Dam olmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "주말에는 집에서 쉬어요.",
+            "uz": "Dam olish kunlari uyda dam olaman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "number": 9,
+      "titleKo": "직장",
+      "titleUz": "Ish joyi",
+      "symbol": "briefcase.fill",
+      "words": [
+        {
+          "id": "v1.u09.w001",
+          "ko": "일하다",
+          "uz": "Ishlamoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "저는 공장에서 일해요.",
+            "uz": "Men zavodda ishlayman."
+          }
+        },
+        {
+          "id": "v1.u09.w002",
+          "ko": "사장님",
+          "uz": "Direktor, xo'jayin",
+          "pos": "ot",
+          "example": {
+            "ko": "사장님이 회의실에 계세요.",
+            "uz": "Direktor majlis xonasida."
+          }
+        },
+        {
+          "id": "v1.u09.w003",
+          "ko": "동료",
+          "uz": "Hamkasb",
+          "pos": "ot",
+          "example": {
+            "ko": "동료들이 친절해요.",
+            "uz": "Hamkasblarim mehribon."
+          }
+        },
+        {
+          "id": "v1.u09.w004",
+          "ko": "월급",
+          "uz": "Oylik maosh",
+          "pos": "ot",
+          "example": {
+            "ko": "월급은 매달 십 일에 받아요.",
+            "uz": "Maoshni har oyning 10-sanasida olaman."
+          }
+        },
+        {
+          "id": "v1.u09.w005",
+          "ko": "출근하다",
+          "uz": "Ishga kelmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "아침 여덟 시까지 출근하세요.",
+            "uz": "Ertalab soat sakkizgacha ishga keling."
+          }
+        },
+        {
+          "id": "v1.u09.w006",
+          "ko": "퇴근하다",
+          "uz": "Ishdan ketmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "오늘은 일찍 퇴근했어요.",
+            "uz": "Bugun ishdan erta ketdim."
+          }
+        },
+        {
+          "id": "v1.u09.w007",
+          "ko": "야근",
+          "uz": "Kechki (qo'shimcha) ish",
+          "pos": "ot",
+          "example": {
+            "ko": "이번 주에는 야근이 많아요.",
+            "uz": "Bu hafta kechki ish ko'p."
+          }
+        },
+        {
+          "id": "v1.u09.w008",
+          "ko": "휴가",
+          "uz": "Ta'til",
+          "pos": "ot",
+          "example": {
+            "ko": "여름에 휴가를 받았어요.",
+            "uz": "Yozda ta'til oldim."
+          }
+        },
+        {
+          "id": "v1.u09.w009",
+          "ko": "기계",
+          "uz": "Mashina, stanok",
+          "pos": "ot",
+          "example": {
+            "ko": "기계를 켜기 전에 확인하세요.",
+            "uz": "Stanokni yoqishdan oldin tekshiring."
+          }
+        },
+        {
+          "id": "v1.u09.w010",
+          "ko": "작업",
+          "uz": "Ish (jarayon)",
+          "pos": "ot",
+          "example": {
+            "ko": "작업이 끝나면 정리하세요.",
+            "uz": "Ish tugagach, joyni tartibga keltiring."
+          }
+        },
+        {
+          "id": "v1.u09.w011",
+          "ko": "계약서",
+          "uz": "Shartnoma",
+          "pos": "ot",
+          "example": {
+            "ko": "계약서를 잘 읽고 서명하세요.",
+            "uz": "Shartnomani yaxshilab o'qib, imzolang."
+          }
+        },
+        {
+          "id": "v1.u09.w012",
+          "ko": "시작하다",
+          "uz": "Boshlamoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "아홉 시에 일을 시작해요.",
+            "uz": "Ishni soat to'qqizda boshlaymiz."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "number": 10,
+      "titleKo": "안전",
+      "titleUz": "Xavfsizlik",
+      "symbol": "exclamationmark.triangle.fill",
+      "words": [
+        {
+          "id": "v1.u10.w001",
+          "ko": "안전",
+          "uz": "Xavfsizlik",
+          "pos": "ot",
+          "example": {
+            "ko": "안전이 제일 중요합니다.",
+            "uz": "Xavfsizlik eng muhimi."
+          }
+        },
+        {
+          "id": "v1.u10.w002",
+          "ko": "위험하다",
+          "uz": "Xavfli bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "여기는 위험하니까 들어가지 마세요.",
+            "uz": "Bu yer xavfli, kirmang."
+          }
+        },
+        {
+          "id": "v1.u10.w003",
+          "ko": "조심하다",
+          "uz": "Ehtiyot bo'lmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "바닥이 미끄러우니까 조심하세요.",
+            "uz": "Pol sirpanchiq, ehtiyot bo'ling."
+          }
+        },
+        {
+          "id": "v1.u10.w004",
+          "ko": "금지",
+          "uz": "Taqiqlash, man etish",
+          "pos": "ot",
+          "example": {
+            "ko": "이곳은 출입 금지입니다.",
+            "uz": "Bu yerga kirish taqiqlangan."
+          }
+        },
+        {
+          "id": "v1.u10.w005",
+          "ko": "금연",
+          "uz": "Chekish taqiqlangan",
+          "pos": "ot",
+          "example": {
+            "ko": "공장 안은 금연입니다.",
+            "uz": "Zavod ichida chekish mumkin emas."
+          }
+        },
+        {
+          "id": "v1.u10.w006",
+          "ko": "안전모",
+          "uz": "Himoya kaskasi",
+          "pos": "ot",
+          "example": {
+            "ko": "현장에서는 안전모를 쓰세요.",
+            "uz": "Ish maydonida kaska kiying."
+          }
+        },
+        {
+          "id": "v1.u10.w007",
+          "ko": "장갑",
+          "uz": "Qo'lqop",
+          "pos": "ot",
+          "example": {
+            "ko": "작업할 때 장갑을 끼세요.",
+            "uz": "Ishlayotganda qo'lqop kiying."
+          }
+        },
+        {
+          "id": "v1.u10.w008",
+          "ko": "마스크",
+          "uz": "Niqob",
+          "pos": "ot",
+          "example": {
+            "ko": "먼지가 많으니까 마스크를 쓰세요.",
+            "uz": "Chang ko'p, niqob taqing."
+          }
+        },
+        {
+          "id": "v1.u10.w009",
+          "ko": "소화기",
+          "uz": "O't o'chirgich",
+          "pos": "ot",
+          "example": {
+            "ko": "소화기는 문 옆에 있어요.",
+            "uz": "O't o'chirgich eshik yonida."
+          }
+        },
+        {
+          "id": "v1.u10.w010",
+          "ko": "비상구",
+          "uz": "Favqulodda chiqish yo'li",
+          "pos": "ot",
+          "example": {
+            "ko": "불이 나면 비상구로 나가세요.",
+            "uz": "Yong'in chiqsa, favqulodda chiqish yo'lidan chiqing."
+          }
+        },
+        {
+          "id": "v1.u10.w011",
+          "ko": "불",
+          "uz": "Olov, yong'in",
+          "pos": "ot",
+          "example": {
+            "ko": "불이야! 빨리 나가세요!",
+            "uz": "Yong'in! Tezda chiqing!"
+          }
+        },
+        {
+          "id": "v1.u10.w012",
+          "ko": "사고",
+          "uz": "Baxtsiz hodisa, avariya",
+          "pos": "ot",
+          "example": {
+            "ko": "공장에서 사고가 났어요.",
+            "uz": "Zavodda baxtsiz hodisa yuz berdi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "number": 11,
+      "titleKo": "날씨와 계절",
+      "titleUz": "Ob-havo va fasllar",
+      "symbol": "cloud.sun.fill",
+      "words": [
+        {
+          "id": "v1.u11.w001",
+          "ko": "날씨",
+          "uz": "Ob-havo",
+          "pos": "ot",
+          "example": {
+            "ko": "오늘 날씨가 어때요?",
+            "uz": "Bugun havo qanday?"
+          }
+        },
+        {
+          "id": "v1.u11.w002",
+          "ko": "봄",
+          "uz": "Bahor",
+          "pos": "ot",
+          "example": {
+            "ko": "봄에는 꽃이 많이 펴요.",
+            "uz": "Bahorda gullar ko'p ochiladi."
+          }
+        },
+        {
+          "id": "v1.u11.w003",
+          "ko": "여름",
+          "uz": "Yoz",
+          "pos": "ot",
+          "example": {
+            "ko": "한국의 여름은 아주 더워요.",
+            "uz": "Koreyada yoz juda issiq."
+          }
+        },
+        {
+          "id": "v1.u11.w004",
+          "ko": "가을",
+          "uz": "Kuz",
+          "pos": "ot",
+          "example": {
+            "ko": "가을에는 날씨가 시원해요.",
+            "uz": "Kuzda havo salqin bo'ladi."
+          }
+        },
+        {
+          "id": "v1.u11.w005",
+          "ko": "겨울",
+          "uz": "Qish",
+          "pos": "ot",
+          "example": {
+            "ko": "겨울에는 눈이 와요.",
+            "uz": "Qishda qor yog'adi."
+          }
+        },
+        {
+          "id": "v1.u11.w006",
+          "ko": "비",
+          "uz": "Yomg'ir",
+          "pos": "ot",
+          "example": {
+            "ko": "비가 와서 우산을 샀어요.",
+            "uz": "Yomg'ir yog'gani uchun soyabon oldim."
+          }
+        },
+        {
+          "id": "v1.u11.w007",
+          "ko": "눈",
+          "uz": "Qor",
+          "pos": "ot",
+          "example": {
+            "ko": "밤새 눈이 많이 왔어요.",
+            "uz": "Kechasi bilan qalin qor yog'di."
+          }
+        },
+        {
+          "id": "v1.u11.w008",
+          "ko": "바람",
+          "uz": "Shamol",
+          "pos": "ot",
+          "example": {
+            "ko": "바람이 많이 불어요.",
+            "uz": "Kuchli shamol esyapti."
+          }
+        },
+        {
+          "id": "v1.u11.w009",
+          "ko": "덥다",
+          "uz": "Issiq bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "너무 더워서 물을 많이 마셔요.",
+            "uz": "Juda issiq, shuning uchun ko'p suv ichaman."
+          }
+        },
+        {
+          "id": "v1.u11.w010",
+          "ko": "춥다",
+          "uz": "Sovuq bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "추우니까 옷을 따뜻하게 입으세요.",
+            "uz": "Sovuq, issiq kiyining."
+          }
+        },
+        {
+          "id": "v1.u11.w011",
+          "ko": "따뜻하다",
+          "uz": "Iliq bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "오늘은 날씨가 따뜻해요.",
+            "uz": "Bugun havo iliq."
+          }
+        },
+        {
+          "id": "v1.u11.w012",
+          "ko": "시원하다",
+          "uz": "Salqin bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "바람이 시원해요.",
+            "uz": "Shamol salqin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "number": 12,
+      "titleKo": "집과 생활",
+      "titleUz": "Uy va turmush",
+      "symbol": "house.fill",
+      "words": [
+        {
+          "id": "v1.u12.w001",
+          "ko": "방",
+          "uz": "Xona",
+          "pos": "ot",
+          "example": {
+            "ko": "제 방은 이 층에 있어요.",
+            "uz": "Mening xonam ikkinchi qavatda."
+          }
+        },
+        {
+          "id": "v1.u12.w002",
+          "ko": "침대",
+          "uz": "Karavot",
+          "pos": "ot",
+          "example": {
+            "ko": "침대가 아주 편해요.",
+            "uz": "Karavot juda qulay."
+          }
+        },
+        {
+          "id": "v1.u12.w003",
+          "ko": "냉장고",
+          "uz": "Muzlatgich",
+          "pos": "ot",
+          "example": {
+            "ko": "우유는 냉장고에 넣으세요.",
+            "uz": "Sutni muzlatgichga qo'ying."
+          }
+        },
+        {
+          "id": "v1.u12.w004",
+          "ko": "세탁기",
+          "uz": "Kir yuvish mashinasi",
+          "pos": "ot",
+          "example": {
+            "ko": "세탁기는 일 층에 있어요.",
+            "uz": "Kir yuvish mashinasi birinchi qavatda."
+          }
+        },
+        {
+          "id": "v1.u12.w005",
+          "ko": "청소하다",
+          "uz": "Tozalamoq, yig'ishtirmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "주말에 방을 청소해요.",
+            "uz": "Dam olish kunlari xonani tozalayman."
+          }
+        },
+        {
+          "id": "v1.u12.w006",
+          "ko": "빨래",
+          "uz": "Kir (yuvish)",
+          "pos": "ot",
+          "example": {
+            "ko": "오늘 빨래를 해야 해요.",
+            "uz": "Bugun kir yuvishim kerak."
+          }
+        },
+        {
+          "id": "v1.u12.w007",
+          "ko": "요리하다",
+          "uz": "Ovqat pishirmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "저녁에 같이 요리해요.",
+            "uz": "Kechqurun birga ovqat pishiramiz."
+          }
+        },
+        {
+          "id": "v1.u12.w008",
+          "ko": "씻다",
+          "uz": "Yuvmoq, yuvinmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "일이 끝나면 먼저 씻어요.",
+            "uz": "Ish tugagach, avval yuvinaman."
+          }
+        },
+        {
+          "id": "v1.u12.w009",
+          "ko": "자다",
+          "uz": "Uxlamoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "보통 열한 시에 자요.",
+            "uz": "Odatda soat o'n birda uxlayman."
+          }
+        },
+        {
+          "id": "v1.u12.w010",
+          "ko": "일어나다",
+          "uz": "Uyg'onmoq, turmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "아침 여섯 시에 일어나요.",
+            "uz": "Ertalab soat oltida turaman."
+          }
+        },
+        {
+          "id": "v1.u12.w011",
+          "ko": "열쇠",
+          "uz": "Kalit",
+          "pos": "ot",
+          "example": {
+            "ko": "방 열쇠를 잃어버렸어요.",
+            "uz": "Xona kalitini yo'qotib qo'ydim."
+          }
+        },
+        {
+          "id": "v1.u12.w012",
+          "ko": "문",
+          "uz": "Eshik",
+          "pos": "ot",
+          "example": {
+            "ko": "나갈 때 문을 잠그세요.",
+            "uz": "Chiqayotganda eshikni qulflang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "number": 13,
+      "titleKo": "일상과 취미",
+      "titleUz": "Kundalik hayot va qiziqishlar",
+      "symbol": "figure.run",
+      "words": [
+        {
+          "id": "v1.u13.w001",
+          "ko": "운동하다",
+          "uz": "Sport bilan shug'ullanmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "저녁마다 공원에서 운동해요.",
+            "uz": "Har kech parkda sport bilan shug'ullanaman."
+          }
+        },
+        {
+          "id": "v1.u13.w002",
+          "ko": "축구",
+          "uz": "Futbol",
+          "pos": "ot",
+          "example": {
+            "ko": "친구들과 축구를 해요.",
+            "uz": "Do'stlarim bilan futbol o'ynayman."
+          }
+        },
+        {
+          "id": "v1.u13.w003",
+          "ko": "영화",
+          "uz": "Kino, film",
+          "pos": "ot",
+          "example": {
+            "ko": "주말에 영화를 봤어요.",
+            "uz": "Dam olish kunida kino ko'rdim."
+          }
+        },
+        {
+          "id": "v1.u13.w004",
+          "ko": "음악",
+          "uz": "Musiqa",
+          "pos": "ot",
+          "example": {
+            "ko": "저는 한국 음악을 좋아해요.",
+            "uz": "Men koreys musiqasini yaxshi ko'raman."
+          }
+        },
+        {
+          "id": "v1.u13.w005",
+          "ko": "책",
+          "uz": "Kitob",
+          "pos": "ot",
+          "example": {
+            "ko": "도서관에서 책을 빌렸어요.",
+            "uz": "Kutubxonadan kitob oldim."
+          }
+        },
+        {
+          "id": "v1.u13.w006",
+          "ko": "읽다",
+          "uz": "O'qimoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "매일 한국어 책을 읽어요.",
+            "uz": "Har kuni koreyscha kitob o'qiyman."
+          }
+        },
+        {
+          "id": "v1.u13.w007",
+          "ko": "보다",
+          "uz": "Ko'rmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "텔레비전을 봐요.",
+            "uz": "Televizor ko'ryapman."
+          }
+        },
+        {
+          "id": "v1.u13.w008",
+          "ko": "듣다",
+          "uz": "Tinglamoq, eshitmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "음악을 들으면서 일해요.",
+            "uz": "Musiqa tinglab ishlayman."
+          }
+        },
+        {
+          "id": "v1.u13.w009",
+          "ko": "전화하다",
+          "uz": "Qo'ng'iroq qilmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "주말마다 가족에게 전화해요.",
+            "uz": "Har dam olish kuni oilamga qo'ng'iroq qilaman."
+          }
+        },
+        {
+          "id": "v1.u13.w010",
+          "ko": "사진",
+          "uz": "Surat, rasm",
+          "pos": "ot",
+          "example": {
+            "ko": "여기에서 사진을 찍어도 돼요?",
+            "uz": "Bu yerda surat olsa bo'ladimi?"
+          }
+        },
+        {
+          "id": "v1.u13.w011",
+          "ko": "여행",
+          "uz": "Sayohat",
+          "pos": "ot",
+          "example": {
+            "ko": "휴가 때 제주도로 여행을 가요.",
+            "uz": "Ta'tilda Chejuga sayohatga boraman."
+          }
+        },
+        {
+          "id": "v1.u13.w012",
+          "ko": "공원",
+          "uz": "Park, bog'",
+          "pos": "ot",
+          "example": {
+            "ko": "공원에서 산책했어요.",
+            "uz": "Parkda sayr qildim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "number": 14,
+      "titleKo": "도구와 작업",
+      "titleUz": "Asboblar va ish jarayoni",
+      "symbol": "wrench.and.screwdriver.fill",
+      "words": [
+        {
+          "id": "v1.u14.w001",
+          "ko": "망치",
+          "uz": "Bolg'a",
+          "pos": "ot",
+          "example": {
+            "ko": "망치 좀 주세요.",
+            "uz": "Bolg'ani berib yuboring."
+          }
+        },
+        {
+          "id": "v1.u14.w002",
+          "ko": "가위",
+          "uz": "Qaychi",
+          "pos": "ot",
+          "example": {
+            "ko": "가위로 상자를 열었어요.",
+            "uz": "Qutini qaychi bilan ochdim."
+          }
+        },
+        {
+          "id": "v1.u14.w003",
+          "ko": "상자",
+          "uz": "Quti",
+          "pos": "ot",
+          "example": {
+            "ko": "상자가 너무 무거워요.",
+            "uz": "Quti juda og'ir."
+          }
+        },
+        {
+          "id": "v1.u14.w004",
+          "ko": "창고",
+          "uz": "Ombor",
+          "pos": "ot",
+          "example": {
+            "ko": "물건은 창고에 있어요.",
+            "uz": "Mollar omborda."
+          }
+        },
+        {
+          "id": "v1.u14.w005",
+          "ko": "물건",
+          "uz": "Buyum, mol",
+          "pos": "ot",
+          "example": {
+            "ko": "물건을 조심해서 옮기세요.",
+            "uz": "Mollarni ehtiyotlab ko'chiring."
+          }
+        },
+        {
+          "id": "v1.u14.w006",
+          "ko": "옮기다",
+          "uz": "Ko'chirmoq, olib bormoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "이 상자를 저쪽으로 옮겨 주세요.",
+            "uz": "Bu qutini u tomonga olib boring."
+          }
+        },
+        {
+          "id": "v1.u14.w007",
+          "ko": "고치다",
+          "uz": "Tuzatmoq, ta'mirlamoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "기계가 고장 나서 고쳤어요.",
+            "uz": "Stanok buzilgan edi, tuzatdim."
+          }
+        },
+        {
+          "id": "v1.u14.w008",
+          "ko": "고장",
+          "uz": "Buzilish, nosozlik",
+          "pos": "ot",
+          "example": {
+            "ko": "기계가 고장 났어요.",
+            "uz": "Stanok buzilib qoldi."
+          }
+        },
+        {
+          "id": "v1.u14.w009",
+          "ko": "무겁다",
+          "uz": "Og'ir bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "무거운 물건은 같이 드세요.",
+            "uz": "Og'ir narsalarni birga ko'taring."
+          }
+        },
+        {
+          "id": "v1.u14.w010",
+          "ko": "가볍다",
+          "uz": "Yengil bo'lmoq",
+          "pos": "sifat",
+          "example": {
+            "ko": "이 가방은 가벼워요.",
+            "uz": "Bu sumka yengil."
+          }
+        },
+        {
+          "id": "v1.u14.w011",
+          "ko": "켜다",
+          "uz": "Yoqmoq (chiroq, mashina)",
+          "pos": "fe'l",
+          "example": {
+            "ko": "불을 켜 주세요.",
+            "uz": "Chiroqni yoqib yuboring."
+          }
+        },
+        {
+          "id": "v1.u14.w012",
+          "ko": "끄다",
+          "uz": "O'chirmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "퇴근할 때 기계를 끄세요.",
+            "uz": "Ishdan ketayotganda stanokni o'chiring."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "number": 15,
+      "titleKo": "관공서와 은행",
+      "titleUz": "Idoralar va bank",
+      "symbol": "building.columns.fill",
+      "words": [
+        {
+          "id": "v1.u15.w001",
+          "ko": "외국인등록증",
+          "uz": "Xorijiy fuqaro ID kartasi",
+          "pos": "ot",
+          "example": {
+            "ko": "외국인등록증을 보여 주세요.",
+            "uz": "Xorijiy fuqaro kartangizni ko'rsating."
+          }
+        },
+        {
+          "id": "v1.u15.w002",
+          "ko": "여권",
+          "uz": "Pasport",
+          "pos": "ot",
+          "example": {
+            "ko": "여권을 잃어버리면 안 돼요.",
+            "uz": "Pasportni yo'qotib qo'ymang."
+          }
+        },
+        {
+          "id": "v1.u15.w003",
+          "ko": "비자",
+          "uz": "Viza",
+          "pos": "ot",
+          "example": {
+            "ko": "비자 기간을 확인하세요.",
+            "uz": "Viza muddatini tekshiring."
+          }
+        },
+        {
+          "id": "v1.u15.w004",
+          "ko": "통장",
+          "uz": "Bank hisob daftarchasi",
+          "pos": "ot",
+          "example": {
+            "ko": "은행에서 통장을 만들었어요.",
+            "uz": "Bankda hisob ochdim."
+          }
+        },
+        {
+          "id": "v1.u15.w005",
+          "ko": "송금하다",
+          "uz": "Pul o'tkazmoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "고향에 돈을 송금했어요.",
+            "uz": "Vatanimga pul o'tkazdim."
+          }
+        },
+        {
+          "id": "v1.u15.w006",
+          "ko": "환전",
+          "uz": "Valyuta ayirboshlash",
+          "pos": "ot",
+          "example": {
+            "ko": "공항에서 환전했어요.",
+            "uz": "Aeroportda pul ayirboshladim."
+          }
+        },
+        {
+          "id": "v1.u15.w007",
+          "ko": "신청하다",
+          "uz": "Ariza bermoq",
+          "pos": "fe'l",
+          "example": {
+            "ko": "휴가를 신청했어요.",
+            "uz": "Ta'til uchun ariza berdim."
+          }
+        },
+        {
+          "id": "v1.u15.w008",
+          "ko": "서류",
+          "uz": "Hujjat",
+          "pos": "ot",
+          "example": {
+            "ko": "필요한 서류를 준비하세요.",
+            "uz": "Kerakli hujjatlarni tayyorlang."
+          }
+        },
+        {
+          "id": "v1.u15.w009",
+          "ko": "서명",
+          "uz": "Imzo",
+          "pos": "ot",
+          "example": {
+            "ko": "여기에 서명해 주세요.",
+            "uz": "Shu yerga imzo qo'ying."
+          }
+        },
+        {
+          "id": "v1.u15.w010",
+          "ko": "보험",
+          "uz": "Sug'urta",
+          "pos": "ot",
+          "example": {
+            "ko": "회사에서 건강 보험에 가입했어요.",
+            "uz": "Kompaniya orqali tibbiy sug'urtaga a'zo bo'ldim."
+          }
+        },
+        {
+          "id": "v1.u15.w011",
+          "ko": "세금",
+          "uz": "Soliq",
+          "pos": "ot",
+          "example": {
+            "ko": "월급에서 세금을 내요.",
+            "uz": "Maoshdan soliq to'layman."
+          }
+        },
+        {
+          "id": "v1.u15.w012",
+          "ko": "번호표",
+          "uz": "Navbat raqami (chipta)",
+          "pos": "ot",
+          "example": {
+            "ko": "번호표를 뽑고 기다리세요.",
+            "uz": "Navbat raqamini olib, kuting."
+          }
+        }
+      ]
+    }
+  ]
+}
