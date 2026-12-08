@@ -12,7 +12,6 @@ struct LessonPathView: View {
     @State private var activeLesson: Lesson?
     @State private var paywallReason: String?
     @State private var lockedMessage: String?
-    @State private var showHangeul = false
 
     private var starsById: [String: Int] {
         Dictionary(progress.map { ($0.lessonId, $0.stars) }, uniquingKeysWith: max)
@@ -50,9 +49,7 @@ struct LessonPathView: View {
                 }
                 .id(lesson.id)
             }
-            .navigationDestination(isPresented: $showHangeul) {
-                HangeulCourseView()
-            }
+            .hangeulDestinations()
             .sheet(isPresented: Binding(get: { paywallReason != nil }, set: { if !$0 { paywallReason = nil } })) {
                 PaywallView(reason: paywallReason)
             }
@@ -115,9 +112,7 @@ struct LessonPathView: View {
     private var hangeulNode: some View {
         let done = hangeulCompleted.idSet.count
         let total = content.hangeul.lessons.count
-        return Button {
-            showHangeul = true
-        } label: {
+        return NavigationLink(value: HangeulRoute.course) {
             HStack(spacing: 14) {
                 Text("한")
                     .font(.system(size: 28, weight: .bold))

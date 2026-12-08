@@ -21,9 +21,7 @@ struct VocabularyView: View {
                 }
 
                 Section {
-                    NavigationLink {
-                        HangeulCourseView()
-                    } label: {
+                    NavigationLink(value: HangeulRoute.course) {
                         HStack(spacing: 14) {
                             Text("한")
                                 .font(.title2.bold())
@@ -63,6 +61,7 @@ struct VocabularyView: View {
                 }
             }
             .navigationTitle("Lug'at")
+            .hangeulDestinations()
             .navigationDestination(for: VocabularyUnit.self) { unit in
                 UnitDetailView(unit: unit)
             }

@@ -19,7 +19,6 @@ struct TodayView: View {
     @Query private var lessonProgress: [LessonProgress]
     @AppStorage(SettingsKey.dailyGoalXP) private var dailyGoal = XPRules.defaultDailyGoal
     @State private var activeSet: ReviewSet?
-    @State private var showHangeul = false
     @State private var showProfile = false
     @State private var showPaywall = false
 
@@ -53,9 +52,7 @@ struct TodayView: View {
             .navigationDestination(item: $activeSet) { set in
                 ReviewSessionView(set: set)
             }
-            .navigationDestination(isPresented: $showHangeul) {
-                HangeulCourseView()
-            }
+            .hangeulDestinations()
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
@@ -194,9 +191,7 @@ struct TodayView: View {
     private var hangeulCard: some View {
         let done = hangeulCompleted.idSet.count
         let total = content.hangeul.lessons.count
-        return Button {
-            showHangeul = true
-        } label: {
+        return NavigationLink(value: HangeulRoute.course) {
             HStack(spacing: 16) {
                 Text("한")
                     .font(.system(size: 30, weight: .bold))

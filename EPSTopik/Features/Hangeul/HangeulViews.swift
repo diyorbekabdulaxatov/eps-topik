@@ -25,12 +25,8 @@ struct HangeulCourseView: View {
 
             Section("Darslar") {
                 ForEach(content.hangeul.lessons) { lesson in
-                    // Bu ekran Darslar/Bugun/Lug'at bo'limlaridan "view" usulida ochiladi
-                    // (navigationDestination(isPresented:) / NavigationLink { }). U yerda
-                    // NavigationLink(value:) ishlamaydi, shuning uchun manzilni to'g'ridan-to'g'ri beramiz.
-                    NavigationLink {
-                        HangeulLessonView(lesson: lesson)
-                    } label: {
+                    // Manzil NavigationStack ildizida e'lon qilingan (hangeulDestinations).
+                    NavigationLink(value: HangeulRoute.lesson(lesson)) {
                         HStack(spacing: 14) {
                             ZStack {
                                 Circle()
@@ -63,7 +59,6 @@ struct HangeulLessonView: View {
     @Environment(SpeechService.self) private var speech
     @AppStorage(SettingsKey.speechRate) private var rate = SettingsDefault.speechRate
     @State private var selected: HangeulLetter?
-    @State private var quiz: HangeulQuizSession?
 
     private let columns = [GridItem(.adaptive(minimum: 76), spacing: 10)]
 
@@ -117,22 +112,14 @@ struct HangeulLessonView: View {
         }
         .background(Color(.systemGroupedBackground))
         .safeAreaInset(edge: .bottom) {
-            Button("Mashqni boshlash") {
-                quiz = HangeulQuizSession(
-                    lesson: lesson,
-                    items: HangeulQuizBuilder.build(lesson: lesson, pool: content.hangeulPool(upTo: lesson))
-                )
-            }
-            .buttonStyle(.primary)
-            .padding()
-            .background(.bar)
+            NavigationLink("Mashqni boshlash", value: HangeulRoute.quiz(lesson))
+                .buttonStyle(.primary)
+                .padding()
+                .background(.bar)
         }
         .navigationTitle(lesson.titleUz)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
-        .navigationDestination(item: $quiz) { session in
-            HangeulQuizView(session: session)
-        }
         .animation(.snappy, value: selected)
     }
 
@@ -161,20 +148,16 @@ struct HangeulLessonView: View {
     }
 }
 
-struct HangeulQuizSession: Identifiable, Hashable {
-    let id = UUID()
-    let lesson: HangeulLesson
-    let items: [HangeulQuizBuilder.Item]
-}
-
 struct HangeulQuizView: View {
-    let session: HangeulQuizSession
+    let lesson: HangeulLesson
 
+    @Environment(ContentStore.self) private var content
     @Environment(\.modelContext) private var context
     @Environment(SpeechService.self) private var speech
     @Environment(\.dismiss) private var dismiss
     @AppStorage(SettingsKey.speechRate) private var rate = SettingsDefault.speechRate
     @AppStorage(SettingsKey.hangeulCompleted) private var completedRaw = ""
+    @State private var items: [HangeulQuizBuilder.Item] = []
     @State private var index = 0
     @State private var chosen: Int?
     @State private var correctCount = 0
@@ -182,17 +165,25 @@ struct HangeulQuizView: View {
     /// Dars "o'tilgan" hisoblanishi uchun kerakli natija.
     static let passRatio = 0.8
 
-    private var isFinished: Bool { index >= session.items.count }
+    private var isFinished: Bool { index >= items.count }
 
     var body: some View {
         Group {
-            if isFinished {
+            if items.isEmpty {
+                ProgressView()
+            } else if isFinished {
                 summary
             } else {
-                itemScreen(session.items[index])
+                itemScreen(items[index])
             }
         }
-        .navigationTitle("\(session.lesson.number)-dars mashqi")
+        .onAppear {
+            // Savollar bir marta tuziladi: orqaga qaytib kelganda mashq qayta boshlanmaydi.
+            if items.isEmpty {
+                items = HangeulQuizBuilder.build(lesson: lesson, pool: content.hangeulPool(upTo: lesson))
+            }
+        }
+        .navigationTitle("\(lesson.number)-dars mashqi")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
         .background(Color(.systemGroupedBackground))
@@ -201,7 +192,7 @@ struct HangeulQuizView: View {
 
     private func itemScreen(_ item: HangeulQuizBuilder.Item) -> some View {
         VStack(spacing: 20) {
-            ProgressView(value: Double(index), total: Double(session.items.count))
+            ProgressView(value: Double(index), total: Double(items.count))
             Spacer(minLength: 0)
             switch item.kind {
             case .listenPickLetter:
@@ -231,7 +222,7 @@ struct HangeulQuizView: View {
                     optionButton(item, optionIndex)
                 }
             }
-            Button(index + 1 < session.items.count ? "Keyingi" : "Natija") {
+            Button(index + 1 < items.count ? "Keyingi" : "Natija") {
                 speech.stop()
                 withAnimation {
                     index += 1
@@ -281,7 +272,7 @@ struct HangeulQuizView: View {
     }
 
     private var summary: some View {
-        let total = max(session.items.count, 1)
+        let total = max(items.count, 1)
         let ratio = Double(correctCount) / Double(total)
         let passed = ratio >= Self.passRatio
         return VStack(spacing: 20) {
@@ -289,7 +280,7 @@ struct HangeulQuizView: View {
             Image(systemName: passed ? "checkmark.seal.fill" : "arrow.clockwise.circle.fill")
                 .font(.system(size: 72))
                 .foregroundStyle(passed ? Theme.correct : Color.orange)
-            Text("\(correctCount) / \(session.items.count)")
+            Text("\(correctCount) / \(items.count)")
                 .font(.largeTitle.bold())
                 .monospacedDigit()
             Text(passed ? "Dars o'tildi! Keyingi darsga o'tishingiz mumkin." : "Yana bir marta mashq qiling: dars o'tilishi uchun 80% kerak.")
@@ -303,10 +294,10 @@ struct HangeulQuizView: View {
         .onAppear {
             guard passed else { return }
             var completed = completedRaw.idSet
-            if !completed.contains(session.lesson.id) {
+            if !completed.contains(lesson.id) {
                 StudyStore(context: context).awardXP(XPRules.hangeulLessonCompleted)
             }
-            completed.insert(session.lesson.id)
+            completed.insert(lesson.id)
             completedRaw = completed.joinedIds
         }
     }
