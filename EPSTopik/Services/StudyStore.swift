@@ -34,7 +34,7 @@ struct StudyStore {
         let next = scheduler.review(target.memory, rating: rating, at: now)
         target.memory = next
         context.insert(ReviewLog(itemId: itemId, kind: kind, rating: rating, date: now))
-        bumpActivity(now: now, reviews: 1)
+        bumpActivity(now: now, reviews: 1, xp: kind == .word ? XPRules.review(rating) : 0)
         save()
         return next
     }
@@ -45,6 +45,12 @@ struct StudyStore {
     /// to'g'ri javob berilsa, u keyinroq takrorlanadi.
     func recordAnswer(to question: Question, chosen: Int?, mode: AttemptMode, now: Date = .now) {
         let correct = question.isCorrect(chosen)
+        // Dars ichida yaratilgan lug'at savollari bankda yo'q: faqat XP beriladi.
+        if LessonQuizBuilder.isGenerated(question) {
+            bumpActivity(now: now, answers: 1, xp: XPRules.answer(correct: correct))
+            save()
+            return
+        }
         context.insert(QuestionAttempt(
             questionId: question.id,
             section: question.section,
@@ -53,7 +59,7 @@ struct StudyStore {
             mode: mode,
             date: now
         ))
-        bumpActivity(now: now, answers: 1)
+        bumpActivity(now: now, answers: 1, xp: mode == .exam ? 0 : XPRules.answer(correct: correct))
 
         if !correct {
             review(itemId: question.id, kind: .question, rating: .again, now: now)
@@ -78,8 +84,58 @@ struct StudyStore {
             sheet: .init(questionIds: questions.map(\.id), answers: answers)
         )
         context.insert(record)
+        bumpActivity(now: now, xp: XPRules.mockExamCompleted)
         save()
         return record
+    }
+
+    // MARK: Darslar va XP
+
+    /// Dars natijasini saqlaydi (eng yaxshisi qoladi) va XP beradi.
+    /// - Returns: berilgan XP.
+    @discardableResult
+    func completeLesson(_ lesson: Lesson, correct: Int, total: Int, now: Date = .now) -> Int {
+        let lessonId = lesson.id
+        var descriptor = FetchDescriptor<LessonProgress>(predicate: #Predicate { $0.lessonId == lessonId })
+        descriptor.fetchLimit = 1
+        let progress: LessonProgress
+        if let existing = try? context.fetch(descriptor).first {
+            progress = existing
+        } else {
+            progress = LessonProgress(lessonId: lessonId)
+            context.insert(progress)
+        }
+        let stars = LessonScoring.stars(correct: correct, total: total)
+        let isFirstPass = progress.stars == 0 && stars > 0
+        progress.attempts += 1
+        if stars > progress.stars || (stars == progress.stars && correct > progress.bestCorrect) {
+            progress.stars = stars
+            progress.bestCorrect = correct
+            progress.total = total
+        }
+        if stars > 0 && progress.completedAt == nil {
+            progress.completedAt = now
+        }
+        // To'liq XP faqat birinchi o'tishda; qayta o'tish uchun kichik bonus.
+        let xp = isFirstPass ? XPRules.lessonCompleted(stars: stars) : 5
+        bumpActivity(now: now, xp: xp)
+        save()
+        return xp
+    }
+
+    func awardXP(_ amount: Int, now: Date = .now) {
+        bumpActivity(now: now, xp: amount)
+        save()
+    }
+
+    /// Dars so'zlarini takrorlash tizimiga qo'shadi (dars ichida tanishilgan so'zlar).
+    func introduceWords(_ ids: [String], now: Date = .now) {
+        for id in ids where card(for: id) == nil {
+            let newCard = StudyCard(itemId: id, kind: .word, memory: .new(at: now), createdAt: now)
+            newCard.memory = scheduler.review(newCard.memory, rating: .good, at: now)
+            context.insert(newCard)
+        }
+        save()
     }
 
     // MARK: Navbatlar
@@ -110,7 +166,7 @@ struct StudyStore {
     // MARK: Faollik
 
     static func activeDays(_ activities: [DailyActivity]) -> Set<Date> {
-        Set(activities.filter { $0.reviews + $0.answers > 0 }.map(\.day))
+        Set(activities.filter { $0.reviews + $0.answers + $0.xp > 0 }.map(\.day))
     }
 
     func resetAllProgress() {
@@ -119,18 +175,20 @@ struct StudyStore {
         try? context.delete(model: QuestionAttempt.self)
         try? context.delete(model: ExamRecord.self)
         try? context.delete(model: DailyActivity.self)
+        try? context.delete(model: LessonProgress.self)
         save()
     }
 
-    private func bumpActivity(now: Date, reviews: Int = 0, answers: Int = 0) {
+    private func bumpActivity(now: Date, reviews: Int = 0, answers: Int = 0, xp: Int = 0) {
         let day = calendar.startOfDay(for: now)
         var descriptor = FetchDescriptor<DailyActivity>(predicate: #Predicate { $0.day == day })
         descriptor.fetchLimit = 1
         if let activity = try? context.fetch(descriptor).first {
             activity.reviews += reviews
             activity.answers += answers
+            activity.xp += xp
         } else {
-            context.insert(DailyActivity(day: day, reviews: reviews, answers: answers))
+            context.insert(DailyActivity(day: day, reviews: reviews, answers: answers, xp: xp))
         }
     }
 

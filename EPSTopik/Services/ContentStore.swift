@@ -8,6 +8,7 @@ final class ContentStore {
     let vocabulary: VocabularyBook
     let questionBank: QuestionBank
     let hangeul: HangeulCourse
+    let lessons: LessonCourse
     let loadError: String?
 
     @ObservationIgnored private let wordsById: [String: Word]
@@ -19,16 +20,19 @@ final class ContentStore {
         var book = VocabularyBook(version: 0, units: [])
         var bank = QuestionBank(version: 0, questions: [])
         var course = HangeulCourse(version: 0, lessons: [])
+        var lessonCourse = LessonCourse(version: 0, lessons: [])
         do {
             book = try ContentLoader.decodeVocabulary(from: Self.data(named: "vocabulary", in: bundle))
             bank = try ContentLoader.decodeQuestions(from: Self.data(named: "questions", in: bundle))
             course = try JSONDecoder().decode(HangeulCourse.self, from: Self.data(named: "hangeul", in: bundle))
+            lessonCourse = try JSONDecoder().decode(LessonCourse.self, from: Self.data(named: "lessons", in: bundle))
         } catch {
             failure = String(describing: error)
         }
         vocabulary = book
         questionBank = bank
         hangeul = course
+        lessons = lessonCourse
         loadError = failure
         wordsById = Dictionary(uniqueKeysWithValues: book.allWords.map { ($0.id, $0) })
         questionsById = Dictionary(uniqueKeysWithValues: bank.questions.map { ($0.id, $0) })
@@ -58,6 +62,8 @@ final class ContentStore {
     func question(_ id: String) -> Question? { questionsById[id] }
     func unit(forWord id: String) -> VocabularyUnit? { unitByWordId[id] }
     func unit(id: String) -> VocabularyUnit? { vocabulary.units.first { $0.id == id } }
+
+    func lesson(id: String) -> Lesson? { lessons.lessons.first { $0.id == id } }
 
     func questions(in section: ExamSection) -> [Question] { questionBank.questions(in: section) }
     func questions(inUnit unitId: String) -> [Question] { questionBank.questions.filter { $0.unitId == unitId } }

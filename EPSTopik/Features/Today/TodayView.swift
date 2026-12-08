@@ -16,8 +16,12 @@ struct TodayView: View {
     @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
     @AppStorage(SettingsKey.knowsHangeul) private var knowsHangeul = false
     @AppStorage(SettingsKey.hangeulCompleted) private var hangeulCompleted = ""
+    @Query private var lessonProgress: [LessonProgress]
+    @AppStorage(SettingsKey.dailyGoalXP) private var dailyGoal = XPRules.defaultDailyGoal
     @State private var activeSet: ReviewSet?
     @State private var showHangeul = false
+    @State private var showProfile = false
+    @State private var showPaywall = false
 
     var body: some View {
         NavigationStack {
@@ -30,6 +34,7 @@ struct TodayView: View {
                     if showsHangeulCard {
                         hangeulCard
                     }
+                    nextLessonCard
                     reviewCard
                     HStack(spacing: 12) {
                         shortcut("Mashq", subtitle: "10 ta savol", systemImage: "pencil.and.list.clipboard", tint: .teal) {
@@ -51,6 +56,27 @@ struct TodayView: View {
             .navigationDestination(isPresented: $showHangeul) {
                 HangeulCourseView()
             }
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showProfile = true
+                    } label: {
+                        HStack(spacing: 4) {
+                            Text("\(PlayerLevel.forXP(totalXP).level)")
+                                .font(.subheadline.bold().monospacedDigit())
+                            Image(systemName: "person.crop.circle.fill")
+                                .font(.title3)
+                        }
+                    }
+                    .accessibilityLabel("Profil")
+                }
+            }
+            .sheet(isPresented: $showProfile) {
+                ProfileView(onClose: { showProfile = false })
+            }
+            .sheet(isPresented: $showPaywall) {
+                PaywallView(reason: "Aniq ball bashorati va zaif mavzular tahlili Premium'da.")
+            }
         }
     }
 
@@ -61,6 +87,7 @@ struct TodayView: View {
         let today = activities.first { Calendar.current.isDateInToday($0.day) }
         let didStudyToday = (today?.reviews ?? 0) + (today?.answers ?? 0) > 0
         return HStack(spacing: 16) {
+            DailyGoalRing(xp: today?.xp ?? 0, goal: dailyGoal)
             Image(systemName: "flame.fill")
                 .font(.system(size: 40))
                 .foregroundStyle(streak > 0 ? Color.orange : Color(.systemGray3))
@@ -69,8 +96,8 @@ struct TodayView: View {
                 Text(streak == 0 ? "Bugun boshlang!" : "\(streak) kunlik seriya")
                     .font(.title3.bold())
                 Text(didStudyToday
-                     ? "Bugun: \(today?.reviews ?? 0) ta takrorlash, \(today?.answers ?? 0) ta savol"
-                     : "Har kuni 15 daqiqa — imtihongacha eng samarali yo'l.")
+                     ? "Bugun: \(today?.xp ?? 0) / \(dailyGoal) XP · \(today?.reviews ?? 0) takrorlash, \(today?.answers ?? 0) savol"
+                     : "Kunlik maqsad: \(dailyGoal) XP. Har kuni 15 daqiqa yetarli.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
@@ -111,13 +138,20 @@ struct TodayView: View {
                 .font(.headline)
             if let estimate {
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text("~\(Int(estimate.rounded()))")
-                        .font(.system(size: 40, weight: .bold, design: .rounded))
+                    if entitlements.isPremium {
+                        Text("~\(Int(estimate.rounded()))")
+                            .font(.system(size: 40, weight: .bold, design: .rounded))
+                    } else {
+                        let range = ScoreEstimator.range(for: estimate)
+                        Text("\(range.lowerBound)–\(range.upperBound)")
+                            .font(.system(size: 40, weight: .bold, design: .rounded))
+                    }
                     Text("/ 100").foregroundStyle(.secondary)
                 }
                 Text("Oxirgi javoblaringiz asosida: hozir imtihon bo'lsa, taxminan shuncha ball.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+                weakTopics
             } else {
                 Text("Har bir bo'limda kamida \(ScoreEstimator.minimumAnswersPerSection) ta savolga javob bering — ilova ballingizni taxmin qiladi.")
                     .font(.subheadline)
@@ -181,6 +215,88 @@ struct TodayView: View {
                 }
                 Image(systemName: "chevron.right")
                     .foregroundStyle(.tertiary)
+            }
+            .cardStyle()
+        }
+        .buttonStyle(.plain)
+    }
+
+    private var totalXP: Int { activities.reduce(0) { $0 + $1.xp } }
+
+    /// Eng zaif mavzular (Premium); bepul foydalanuvchiga yopiq holda ko'rsatiladi.
+    @ViewBuilder
+    private var weakTopics: some View {
+        let answers = attempts.prefix(400).compactMap { attempt -> WeakTopicAnalyzer.Answer? in
+            guard let unitId = content.question(attempt.questionId)?.unitId else { return nil }
+            return WeakTopicAnalyzer.Answer(unitId: unitId, isCorrect: attempt.isCorrect)
+        }
+        let weak = WeakTopicAnalyzer.weakest(answers)
+        if !weak.isEmpty {
+            Divider()
+            Text("Zaif mavzular").font(.subheadline.weight(.semibold))
+            if entitlements.isPremium {
+                ForEach(weak, id: \.unitId) { topic in
+                    HStack {
+                        Text(content.unit(id: topic.unitId)?.titleUz ?? topic.unitId)
+                        Spacer()
+                        Text(topic.accuracy.formatted(.percent.precision(.fractionLength(0))))
+                            .monospacedDigit()
+                            .foregroundStyle(Theme.wrong)
+                    }
+                    .font(.subheadline)
+                }
+            } else {
+                Button {
+                    showPaywall = true
+                } label: {
+                    HStack {
+                        Image(systemName: "lock.fill")
+                        Text("\(weak.count) ta zaif mavzu topildi. Aniq ball va tahlil — Premium'da")
+                            .multilineTextAlignment(.leading)
+                        Spacer(minLength: 0)
+                    }
+                    .font(.subheadline.weight(.medium))
+                    .foregroundStyle(.orange)
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+
+    private var nextLessonCard: some View {
+        let stars = Dictionary(lessonProgress.map { ($0.lessonId, $0.stars) }, uniquingKeysWith: max)
+        let next = content.lessons.lessons.first { (stars[$0.id] ?? 0) == 0 }
+        let isLocked = next.map { AccessPolicy.standard.isLessonLocked(number: $0.number, isPremium: entitlements.isPremium) } ?? false
+        return Button {
+            if isLocked { showPaywall = true } else { selectTab(.lessons) }
+        } label: {
+            HStack(spacing: 16) {
+                Image(systemName: isLocked ? "crown.fill" : "map.fill")
+                    .font(.title2)
+                    .foregroundStyle(.white)
+                    .frame(width: 56, height: 56)
+                    .background((isLocked ? Color.orange : Color.accentColor).gradient, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                VStack(alignment: .leading, spacing: 4) {
+                    if let next {
+                        Text(isLocked ? "Keyingi dars Premium'da" : "Keyingi dars")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                        Text("\(next.number). \(next.titleUz)")
+                            .font(.headline)
+                            .foregroundStyle(.primary)
+                        Text(isLocked ? "7 kun bepul sinab ko'ring" : next.goalUz)
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                            .lineLimit(2)
+                    } else {
+                        Text("Barcha darslar o'tildi!").font(.headline).foregroundStyle(.primary)
+                        Text("Endi mock imtihon bilan ballingizni oshiring.")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").foregroundStyle(.tertiary)
             }
             .cardStyle()
         }

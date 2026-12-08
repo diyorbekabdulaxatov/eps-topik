@@ -13,6 +13,7 @@ enum SettingsKey {
     static let knowsHangeul = "goal.knowsHangeul"
     /// Tugatilgan Hangeul darslari ID'lari, vergul bilan.
     static let hangeulCompleted = "hangeul.completedLessons"
+    static let dailyGoalXP = "goal.dailyXP"
     #if DEBUG
     static let debugPremium = "debug.premium"
     #endif

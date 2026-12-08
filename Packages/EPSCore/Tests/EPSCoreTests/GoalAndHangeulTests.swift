@@ -27,9 +27,11 @@ final class AccessPolicyTests: XCTestCase {
     let policy = AccessPolicy.standard
 
     func testUnits() {
-        XCTAssertFalse(policy.isUnitLocked(number: 5, isPremium: false))
-        XCTAssertTrue(policy.isUnitLocked(number: 6, isPremium: false))
-        XCTAssertFalse(policy.isUnitLocked(number: 6, isPremium: true))
+        XCTAssertFalse(policy.isUnitLocked(number: 3, isPremium: false))
+        XCTAssertTrue(policy.isUnitLocked(number: 4, isPremium: false))
+        XCTAssertFalse(policy.isUnitLocked(number: 4, isPremium: true))
+        XCTAssertTrue(policy.isLessonLocked(number: 4, isPremium: false))
+        XCTAssertFalse(policy.isLessonLocked(number: 3, isPremium: false))
     }
 
     func testDailyQuestions() {

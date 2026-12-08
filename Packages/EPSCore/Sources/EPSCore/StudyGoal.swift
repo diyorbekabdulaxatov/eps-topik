@@ -57,18 +57,24 @@ public enum StudyGoal {
 }
 
 /// Bepul va Premium qatlam chegaralari (rejadagi jadval asosida).
+/// Bepul qism haqiqatan foydali (Hangeul + dastlabki darslar), Premium esa to'liq yo'lni ochadi.
 public struct AccessPolicy: Hashable, Sendable {
+    /// Bepul darslar va lug'at bo'limlari soni (darslar bo'limlarga bog'langan).
     public var freeUnitCount: Int
     public var freeQuestionsPerDay: Int
     public var freeMockExams: Int
 
-    public init(freeUnitCount: Int = 5, freeQuestionsPerDay: Int = 20, freeMockExams: Int = 1) {
+    public init(freeUnitCount: Int = 3, freeQuestionsPerDay: Int = 20, freeMockExams: Int = 1) {
         self.freeUnitCount = freeUnitCount
         self.freeQuestionsPerDay = freeQuestionsPerDay
         self.freeMockExams = freeMockExams
     }
 
     public static let standard = AccessPolicy()
+
+    public func isLessonLocked(number: Int, isPremium: Bool) -> Bool {
+        !isPremium && number > freeUnitCount
+    }
 
     public func isUnitLocked(number: Int, isPremium: Bool) -> Bool {
         !isPremium && number > freeUnitCount

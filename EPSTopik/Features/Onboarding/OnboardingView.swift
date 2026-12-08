@@ -145,6 +145,7 @@ struct OnboardingView: View {
             VStack(spacing: 12) {
                 planRow("calendar", days.map { "Imtihongacha \($0) kun" } ?? "Imtihon sanasi belgilanmagan")
                 planRow("target", "Maqsad: kamida \(sector.minimumScore) ball (\(sector.titleUz)), undan yuqori — yaxshiroq")
+                planRow("map.fill", "Darslar yo'li: so'zlar, grammatika, dialog va mashq")
                 planRow("rectangle.stack.fill", "Kuniga \(pace) ta yangi so'z + takrorlash")
                 if let hangeulLevel, hangeulLevel != .fluent {
                     planRow("textformat", "Avval Hangeul alifbo kursi (7 dars)")

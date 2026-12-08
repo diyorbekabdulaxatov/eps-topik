@@ -21,6 +21,7 @@ struct EPSTopikApp: App {
             QuestionAttempt.self,
             ExamRecord.self,
             DailyActivity.self,
+            LessonProgress.self,
         ])
     }
 }

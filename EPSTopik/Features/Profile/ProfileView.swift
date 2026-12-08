@@ -3,18 +3,26 @@ import SwiftData
 import SwiftUI
 
 struct ProfileView: View {
+    /// Varaq (sheet) sifatida ochilganda "Yopish" tugmasi.
+    var onClose: (() -> Void)?
+
     @Environment(\.modelContext) private var context
     @Environment(SpeechService.self) private var speech
     @Environment(EntitlementStore.self) private var entitlements
     @Query private var cards: [StudyCard]
     @Query private var activities: [DailyActivity]
     @Query private var attempts: [QuestionAttempt]
+    @Query private var lessonProgress: [LessonProgress]
+    @Query private var exams: [ExamRecord]
+    @Environment(ContentStore.self) private var content
+    @AppStorage(SettingsKey.hangeulCompleted) private var hangeulCompleted = ""
 
     @AppStorage(SettingsKey.newWordsPerDay) private var newPerDay = SettingsDefault.newWordsPerDay
     @AppStorage(SettingsKey.speechRate) private var speechRate = SettingsDefault.speechRate
     @AppStorage(SettingsKey.autoPlayAudio) private var autoPlay = SettingsDefault.autoPlayAudio
     @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
     @AppStorage(SettingsKey.examDate) private var examDateValue = 0.0
+    @AppStorage(SettingsKey.dailyGoalXP) private var dailyGoal = XPRules.defaultDailyGoal
     @State private var confirmReset = false
     @State private var showPaywall = false
 
@@ -39,6 +47,17 @@ struct ProfileView: View {
                     #if DEBUG
                     Toggle("Premium (faqat test uchun)", isOn: Bindable(entitlements).debugPremium)
                     #endif
+                }
+
+                Section {
+                    LevelCard(xp: totalXP)
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                }
+
+                Section("Yutuqlar") {
+                    AchievementsGrid(unlocked: Achievements.unlocked(for: achievementStats))
+                        .listRowInsets(EdgeInsets(top: 12, leading: 12, bottom: 12, trailing: 12))
                 }
 
                 Section("Statistika") {
@@ -71,6 +90,12 @@ struct ProfileView: View {
                 }
 
                 Section {
+                    Picker("Kunlik maqsad", selection: $dailyGoal) {
+                        Text("Yengil · 30 XP").tag(30)
+                        Text("Odatiy · 50 XP").tag(50)
+                        Text("Jiddiy · 100 XP").tag(100)
+                        Text("Intensiv · 150 XP").tag(150)
+                    }
                     Picker("Kuniga yangi so'z", selection: $newPerDay) {
                         ForEach([5, 10, 15, 20, 30], id: \.self) { Text("\($0) ta").tag($0) }
                     }
@@ -110,6 +135,13 @@ struct ProfileView: View {
                 }
             }
             .navigationTitle("Profil")
+            .toolbar {
+                if let onClose {
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Yopish", action: onClose)
+                    }
+                }
+            }
             .sheet(isPresented: $showPaywall) {
                 PaywallView()
             }
@@ -121,6 +153,19 @@ struct ProfileView: View {
                 Text("So'zlar, xatolar daftari va imtihon natijalari o'chadi. Bu amalni qaytarib bo'lmaydi.")
             }
         }
+    }
+
+    private var totalXP: Int { activities.reduce(0) { $0 + $1.xp } }
+
+    private var achievementStats: Achievements.Stats {
+        Achievements.Stats(
+            longestStreak: longestStreak,
+            learnedWords: learnedWords,
+            completedLessons: lessonProgress.filter { $0.stars > 0 }.count,
+            perfectLessons: lessonProgress.filter { $0.stars == 3 }.count,
+            bestMockScore: exams.map(\.scaledTo100).max(),
+            hangeulCompleted: hangeulCompleted.idSet.count >= content.hangeul.lessons.count && !content.hangeul.lessons.isEmpty
+        )
     }
 
     private var learnedWords: Int {
@@ -147,6 +192,7 @@ struct ProfileView: View {
 
 #Preview {
     ProfileView()
+        .environment(ContentStore())
         .environment(SpeechService())
         .environment(EntitlementStore())
         .modelContainer(PreviewData.container)

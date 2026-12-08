@@ -11,35 +11,35 @@ final class ContentTests: XCTestCase {
         .deletingLastPathComponent() // repo
         .appendingPathComponent("Content")
 
-    func loadBook() throws -> VocabularyBook {
+    static func loadBook() throws -> VocabularyBook {
         try ContentLoader.decodeVocabulary(from: Data(contentsOf: Self.contentDirectory.appendingPathComponent("vocabulary.json")))
     }
 
-    func loadBank() throws -> QuestionBank {
+    static func loadBank() throws -> QuestionBank {
         try ContentLoader.decodeQuestions(from: Data(contentsOf: Self.contentDirectory.appendingPathComponent("questions.json")))
     }
 
     func testVocabularyIsValid() throws {
-        let book = try loadBook()
+        let book = try Self.loadBook()
         XCTAssertEqual(ContentValidator.validate(book), [])
         XCTAssertGreaterThanOrEqual(book.allWords.count, 100)
     }
 
     func testQuestionsAreValid() throws {
-        let book = try loadBook()
-        let bank = try loadBank()
+        let book = try Self.loadBook()
+        let bank = try Self.loadBank()
         XCTAssertEqual(ContentValidator.validate(bank, unitIds: Set(book.units.map(\.id))), [])
     }
 
     func testQuestionBankCoversOneFullMockExam() throws {
-        let bank = try loadBank()
+        let bank = try Self.loadBank()
         for part in ExamFormat.epsTopik.parts {
             XCTAssertGreaterThanOrEqual(bank.questions(in: part.section).count, part.questionCount, part.section.rawValue)
         }
     }
 
     func testAnswerPositionsAreBalanced() throws {
-        let bank = try loadBank()
+        let bank = try Self.loadBank()
         var counts = [0, 0, 0, 0]
         for question in bank.questions { counts[question.answer] += 1 }
         let expected = Double(bank.questions.count) / 4

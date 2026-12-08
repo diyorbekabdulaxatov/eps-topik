@@ -6,7 +6,7 @@ struct RootView: View {
     @AppStorage(SettingsKey.onboardingCompleted) private var onboardingCompleted = false
 
     enum AppTab: Hashable {
-        case today, vocabulary, practice, exam, profile
+        case today, lessons, vocabulary, practice, exam
     }
 
     var body: some View {
@@ -21,6 +21,9 @@ struct RootView: View {
                 TodayView(selectTab: { selection = $0 })
                     .tabItem { Label("Bugun", systemImage: "sun.max.fill") }
                     .tag(AppTab.today)
+                LessonPathView()
+                    .tabItem { Label("Darslar", systemImage: "map.fill") }
+                    .tag(AppTab.lessons)
                 VocabularyView()
                     .tabItem { Label("Lug'at", systemImage: "character.book.closed.fill") }
                     .tag(AppTab.vocabulary)
@@ -30,9 +33,6 @@ struct RootView: View {
                 MockExamView()
                     .tabItem { Label("Imtihon", systemImage: "timer") }
                     .tag(AppTab.exam)
-                ProfileView()
-                    .tabItem { Label("Profil", systemImage: "person.crop.circle") }
-                    .tag(AppTab.profile)
             }
             .fullScreenCover(isPresented: Binding(get: { !onboardingCompleted }, set: { _ in })) {
                 OnboardingView { onboardingCompleted = true }

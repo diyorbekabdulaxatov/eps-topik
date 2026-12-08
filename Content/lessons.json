@@ -1,0 +1,1035 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "l01",
+      "number": 1,
+      "unitId": "u01",
+      "titleKo": "인사와 소개",
+      "titleUz": "Tanishuv",
+      "goalUz": "O'zingizni tanishtirish va boshqalar bilan salomlashish.",
+      "grammar": [
+        {
+          "id": "l01.g1",
+          "pattern": "N입니다 / N입니까?",
+          "titleUz": "\"...man\", \"...mi?\" (rasmiy)",
+          "explanationUz": "Ot oxiriga 입니다 qo'shilsa \"...dir / ...man\" ma'nosini beradi. Savolda 입니까? ishlatiladi. Bu rasmiy uslub: imtihonda, ish joyida va notanish odam bilan shunday gapiriladi.",
+          "examples": [
+            {
+              "ko": "저는 알리입니다.",
+              "uz": "Men Aliman."
+            },
+            {
+              "ko": "회사원입니까?",
+              "uz": "Siz kompaniya xodimimisiz?"
+            }
+          ]
+        },
+        {
+          "id": "l01.g2",
+          "pattern": "N은/는",
+          "titleUz": "Gap mavzusi: \"...esa\"",
+          "explanationUz": "Gap nima haqida ekanini bildiradi. Undosh bilan tugagan so'zga 은, unli bilan tugaganiga 는 qo'shiladi: 이름은, 저는.",
+          "examples": [
+            {
+              "ko": "저는 우즈베키스탄 사람입니다.",
+              "uz": "Men o'zbekistonlikman."
+            },
+            {
+              "ko": "제 이름은 사르도르입니다.",
+              "uz": "Mening ismim Sardor."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Birinchi kun",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "안녕하세요? 저는 사르도르입니다.",
+            "uz": "Assalomu alaykum! Men Sardorman."
+          },
+          {
+            "speaker": "woman",
+            "ko": "안녕하세요? 저는 김민지입니다. 어느 나라 사람입니까?",
+            "uz": "Assalomu alaykum! Men Kim Minjiman. Qaysi davlatdansiz?"
+          },
+          {
+            "speaker": "man",
+            "ko": "저는 우즈베키스탄 사람입니다.",
+            "uz": "Men o'zbekistonlikman."
+          },
+          {
+            "speaker": "woman",
+            "ko": "만나서 반갑습니다.",
+            "uz": "Tanishganimdan xursandman."
+          },
+          {
+            "speaker": "man",
+            "ko": "저도 반갑습니다.",
+            "uz": "Men ham xursandman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l02",
+      "number": 2,
+      "unitId": "u02",
+      "titleKo": "숫자와 시간",
+      "titleUz": "Sonlar va vaqt",
+      "goalUz": "Soat va sanani aytish, ikki xil sanoq tizimi.",
+      "grammar": [
+        {
+          "id": "l02.g1",
+          "pattern": "하나, 둘 / 일, 이",
+          "titleUz": "Ikki xil sanoq",
+          "explanationUz": "Koreys tilida ikki sanoq tizimi bor. Koreyscha (하나, 둘, 셋...) — soat, yosh va narsalarni sanash uchun. Xitoycha-koreys (일, 이, 삼...) — daqiqa, sana, pul va telefon raqami uchun. Shuning uchun \"3:40\" = 세 시 사십 분.",
+          "examples": [
+            {
+              "ko": "지금 두 시 삼십 분이에요.",
+              "uz": "Hozir soat ikki-yu o'ttiz."
+            },
+            {
+              "ko": "오늘은 삼 월 오 일이에요.",
+              "uz": "Bugun 5-mart."
+            }
+          ]
+        },
+        {
+          "id": "l02.g2",
+          "pattern": "N에 (vaqt)",
+          "titleUz": "\"...da\" (vaqtda)",
+          "explanationUz": "Vaqtni bildiruvchi so'zga 에 qo'shiladi: 일곱 시에 — soat yettida, 주말에 — dam olish kunlari. Lekin 오늘, 내일, 어제 so'zlariga 에 qo'shilmaydi.",
+          "examples": [
+            {
+              "ko": "아침 일곱 시에 일어나요.",
+              "uz": "Ertalab soat yettida turaman."
+            },
+            {
+              "ko": "주말에 쉬어요.",
+              "uz": "Dam olish kunlari dam olaman."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Necha soatda?",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "지금 몇 시예요?",
+            "uz": "Hozir soat necha?"
+          },
+          {
+            "speaker": "man",
+            "ko": "여덟 시 십 분이에요.",
+            "uz": "Sakkiz-u o'n daqiqa."
+          },
+          {
+            "speaker": "woman",
+            "ko": "일은 몇 시에 시작해요?",
+            "uz": "Ish soat nechada boshlanadi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "아홉 시에 시작해요. 빨리 가요!",
+            "uz": "Soat to'qqizda boshlanadi. Tez boraylik!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l03",
+      "number": 3,
+      "unitId": "u03",
+      "titleKo": "가족",
+      "titleUz": "Oila",
+      "goalUz": "Oila a'zolari haqida gapirish.",
+      "grammar": [
+        {
+          "id": "l03.g1",
+          "pattern": "N이/가 있어요 / 없어요",
+          "titleUz": "\"...bor\" / \"...yo'q\"",
+          "explanationUz": "Biror narsa yoki kishi borligini 있어요, yo'qligini 없어요 bildiradi. Undosh bilan tugagan so'zga 이, unliga 가 qo'shiladi.",
+          "examples": [
+            {
+              "ko": "형이 있어요.",
+              "uz": "Akam bor."
+            },
+            {
+              "ko": "저는 동생이 없어요.",
+              "uz": "Mening ukam yo'q."
+            }
+          ]
+        },
+        {
+          "id": "l03.g2",
+          "pattern": "N의 / 제, 우리",
+          "titleUz": "Qaratqich: \"...ning\"",
+          "explanationUz": "의 — \"...ning\": 친구의 가방 (do'stimning sumkasi). \"Mening\" = 제 (저의), \"bizning\" = 우리. Koreyslar o'z oilasi haqida ko'pincha 우리 deydi: 우리 어머니 — onam.",
+          "examples": [
+            {
+              "ko": "우리 가족은 다섯 명이에요.",
+              "uz": "Oilamiz besh kishi."
+            },
+            {
+              "ko": "제 아내는 간호사예요.",
+              "uz": "Xotinim hamshira."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Oilangiz katta",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "가족이 몇 명이에요?",
+            "uz": "Oilangiz necha kishi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "다섯 명이에요. 아버지, 어머니, 형, 여동생, 그리고 저예요.",
+            "uz": "Besh kishi: otam, onam, akam, singlim va men."
+          },
+          {
+            "speaker": "woman",
+            "ko": "와, 가족이 많네요. 형은 뭐 해요?",
+            "uz": "Voy, oilangiz katta ekan. Akangiz nima ish qiladi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "형은 한국 공장에서 일해요.",
+            "uz": "Akam Koreyadagi zavodda ishlaydi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l04",
+      "number": 4,
+      "unitId": "u04",
+      "titleKo": "음식",
+      "titleUz": "Ovqat",
+      "goalUz": "Ovqat haqida gapirish va buyurtma berish.",
+      "grammar": [
+        {
+          "id": "l04.g1",
+          "pattern": "-아요/어요",
+          "titleUz": "Hozirgi zamon (samimiy-hurmat)",
+          "explanationUz": "Kundalik nutqda fe'l o'zagiga -아요 yoki -어요 qo'shiladi. O'zakdagi oxirgi unli ㅏ yoki ㅗ bo'lsa -아요 (가다 → 가요), boshqasi bo'lsa -어요 (먹다 → 먹어요). 하다 → 해요.",
+          "examples": [
+            {
+              "ko": "저는 밥을 먹어요.",
+              "uz": "Men ovqat yeyapman."
+            },
+            {
+              "ko": "물을 마셔요.",
+              "uz": "Suv ichyapman."
+            }
+          ]
+        },
+        {
+          "id": "l04.g2",
+          "pattern": "N을/를",
+          "titleUz": "Tushum kelishigi: \"...ni\"",
+          "explanationUz": "Harakat qaratilgan narsani bildiradi. Undoshdan keyin 을, unlidan keyin 를: 밥을 먹어요, 커피를 마셔요.",
+          "examples": [
+            {
+              "ko": "사과를 좋아해요.",
+              "uz": "Olmani yaxshi ko'raman."
+            },
+            {
+              "ko": "김치를 먹어요?",
+              "uz": "Kimchi yeysizmi?"
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Oshxonada",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "뭐 먹을까요?",
+            "uz": "Nima yeymiz?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "저는 비빔밥을 먹어요. 맵지 않아요.",
+            "uz": "Men pibimbap yeyman. U achchiq emas."
+          },
+          {
+            "speaker": "man",
+            "ko": "저는 고기를 안 먹어요. 그럼 저도 비빔밥!",
+            "uz": "Men go'sht yemayman. Unda men ham pibimbap!"
+          },
+          {
+            "speaker": "woman",
+            "ko": "여기요! 비빔밥 두 개 주세요.",
+            "uz": "Kechirasiz! Ikkita pibimbap bering."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l05",
+      "number": 5,
+      "unitId": "u05",
+      "titleKo": "장소",
+      "titleUz": "Joylar",
+      "goalUz": "Qayerga borishni va qayerda nima qilishni aytish.",
+      "grammar": [
+        {
+          "id": "l05.g1",
+          "pattern": "N에 가요",
+          "titleUz": "\"...ga boraman\"",
+          "explanationUz": "Yo'nalishni bildiradi: 은행에 가요 — bankka boraman. 가다 (bormoq), 오다 (kelmoq) fe'llari bilan ishlatiladi.",
+          "examples": [
+            {
+              "ko": "약국에 가요.",
+              "uz": "Dorixonaga boryapman."
+            },
+            {
+              "ko": "내일 시장에 가요.",
+              "uz": "Ertaga bozorga boraman."
+            }
+          ]
+        },
+        {
+          "id": "l05.g2",
+          "pattern": "N에서",
+          "titleUz": "\"...da\" (harakat joyi)",
+          "explanationUz": "Harakat sodir bo'ladigan joy 에서 bilan beriladi: 회사에서 일해요 — kompaniyada ishlayman. Farqi: 에 — yo'nalish yoki joylashuv (있어요), 에서 — harakat joyi.",
+          "examples": [
+            {
+              "ko": "식당에서 밥을 먹어요.",
+              "uz": "Oshxonada ovqatlanaman."
+            },
+            {
+              "ko": "편의점에서 물을 사요.",
+              "uz": "Kichik do'kondan suv olaman."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Qayerga ketyapsiz?",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "어디에 가요?",
+            "uz": "Qayerga ketyapsiz?"
+          },
+          {
+            "speaker": "man",
+            "ko": "은행에 가요. 고향에 돈을 보내요.",
+            "uz": "Bankka. Vatanimga pul jo'nataman."
+          },
+          {
+            "speaker": "woman",
+            "ko": "은행은 네 시에 문을 닫아요. 빨리 가세요.",
+            "uz": "Bank soat to'rtda yopiladi. Tezroq boring."
+          },
+          {
+            "speaker": "man",
+            "ko": "네, 고마워요!",
+            "uz": "Xo'p, rahmat!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l06",
+      "number": 6,
+      "unitId": "u06",
+      "titleKo": "쇼핑",
+      "titleUz": "Xarid",
+      "goalUz": "Narx so'rash va xarid qilish.",
+      "grammar": [
+        {
+          "id": "l06.g1",
+          "pattern": "N 주세요",
+          "titleUz": "\"...bering\"",
+          "explanationUz": "Biror narsa so'rashning eng oddiy usuli: 물 주세요 — suv bering. Miqdor bilan: 사과 두 개 주세요 — ikkita olma bering.",
+          "examples": [
+            {
+              "ko": "이거 주세요.",
+              "uz": "Buni bering."
+            },
+            {
+              "ko": "커피 한 잔 주세요.",
+              "uz": "Bir finjon qahva bering."
+            }
+          ]
+        },
+        {
+          "id": "l06.g2",
+          "pattern": "N이에요/예요",
+          "titleUz": "\"...dir\" (samimiy-hurmat)",
+          "explanationUz": "입니다 ning kundalik shakli. Undoshdan keyin 이에요, unlidan keyin 예요: 천 원이에요, 얼마예요?",
+          "examples": [
+            {
+              "ko": "이거 얼마예요?",
+              "uz": "Bu qancha turadi?"
+            },
+            {
+              "ko": "만 오천 원이에요.",
+              "uz": "O'n besh ming von."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Do'konda",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "이 신발 얼마예요?",
+            "uz": "Bu poyabzal qancha?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "오만 원이에요.",
+            "uz": "Ellik ming von."
+          },
+          {
+            "speaker": "man",
+            "ko": "너무 비싸요. 좀 싸게 해 주세요.",
+            "uz": "Juda qimmat. Biroz arzonroq qiling."
+          },
+          {
+            "speaker": "woman",
+            "ko": "그럼 사만 오천 원 주세요.",
+            "uz": "Unda qirq besh ming von bering."
+          },
+          {
+            "speaker": "man",
+            "ko": "좋아요. 이거 주세요.",
+            "uz": "Yaxshi. Shuni bering."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l07",
+      "number": 7,
+      "unitId": "u07",
+      "titleKo": "교통",
+      "titleUz": "Transport",
+      "goalUz": "Transportda yurish va yo'l so'rash.",
+      "grammar": [
+        {
+          "id": "l07.g1",
+          "pattern": "N(으)로",
+          "titleUz": "Vosita: \"...da\" / \"...bilan\"",
+          "explanationUz": "Transport yoki vositani bildiradi: 버스로 가요 — avtobusda boraman. Unli yoki ㄹ dan keyin 로, boshqa undoshdan keyin 으로: 지하철로, 택시로.",
+          "examples": [
+            {
+              "ko": "지하철로 회사에 가요.",
+              "uz": "Ishga metroda boraman."
+            },
+            {
+              "ko": "비행기로 왔어요.",
+              "uz": "Samolyotda keldim."
+            }
+          ]
+        },
+        {
+          "id": "l07.g2",
+          "pattern": "-(으)세요",
+          "titleUz": "Muloyim buyruq: \"...ing\"",
+          "explanationUz": "Iltimos yoki ko'rsatma: 가세요 — boring, 앉으세요 — o'tiring. Unli bilan tugagan o'zakka -세요, undoshga -으세요.",
+          "examples": [
+            {
+              "ko": "다음 역에서 내리세요.",
+              "uz": "Keyingi bekatda tushing."
+            },
+            {
+              "ko": "오른쪽으로 가세요.",
+              "uz": "O'ngga boring."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Yo'l so'rash",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "실례합니다. 시장에 어떻게 가요?",
+            "uz": "Kechirasiz, bozorga qanday boriladi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "버스로 가세요. 5번 버스를 타세요.",
+            "uz": "Avtobusda boring. 5-avtobusga chiqing."
+          },
+          {
+            "speaker": "woman",
+            "ko": "어디에서 내려요?",
+            "uz": "Qayerda tushaman?"
+          },
+          {
+            "speaker": "man",
+            "ko": "시장 정류장에서 내리세요. 이십 분쯤 걸려요.",
+            "uz": "Bozor bekatida tushing. Taxminan yigirma daqiqa ketadi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l08",
+      "number": 8,
+      "unitId": "u08",
+      "titleKo": "건강",
+      "titleUz": "Sog'liq",
+      "goalUz": "Shifokorga qayeri og'riyotganini tushuntirish.",
+      "grammar": [
+        {
+          "id": "l08.g1",
+          "pattern": "-아서/어서",
+          "titleUz": "Sabab: \"...gani uchun\"",
+          "explanationUz": "Ikki gapni sabab-natija bilan bog'laydi: 아파서 병원에 가요 — kasal bo'lganim uchun kasalxonaga boraman. Shakli -아요/어요 kabi tanlanadi.",
+          "examples": [
+            {
+              "ko": "머리가 아파서 약을 먹었어요.",
+              "uz": "Boshim og'rigani uchun dori ichdim."
+            },
+            {
+              "ko": "감기에 걸려서 쉬어요.",
+              "uz": "Shamollaganim uchun dam olyapman."
+            }
+          ]
+        },
+        {
+          "id": "l08.g2",
+          "pattern": "안 + fe'l",
+          "titleUz": "Inkor: \"...mayman\"",
+          "explanationUz": "Fe'l oldiga 안 qo'yilsa inkor bo'ladi: 안 먹어요 — yemayman, 안 아파요 — og'rimaydi. 하다 li fe'llarda 안 o'rtaga tushadi: 일 안 해요.",
+          "examples": [
+            {
+              "ko": "오늘은 회사에 안 가요.",
+              "uz": "Bugun ishga bormayman."
+            },
+            {
+              "ko": "이제 안 아파요.",
+              "uz": "Endi og'rimayapti."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Shifokorda",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "어디가 아프세요?",
+            "uz": "Qayeringiz og'riyapti?"
+          },
+          {
+            "speaker": "man",
+            "ko": "어제부터 열이 나고 목이 아파요.",
+            "uz": "Kechadan beri isitmam bor va tomog'im og'riyapti."
+          },
+          {
+            "speaker": "woman",
+            "ko": "감기예요. 이 약을 하루에 세 번 드세요.",
+            "uz": "Bu shamollash. Bu dorini kuniga uch mahal iching."
+          },
+          {
+            "speaker": "man",
+            "ko": "일을 해도 돼요?",
+            "uz": "Ishlasam bo'ladimi?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "아니요, 이틀 동안 쉬세요.",
+            "uz": "Yo'q, ikki kun dam oling."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l09",
+      "number": 9,
+      "unitId": "u09",
+      "titleKo": "직장",
+      "titleUz": "Ish joyi",
+      "goalUz": "Ish kuni, vaqt va vazifalar haqida gapirish.",
+      "grammar": [
+        {
+          "id": "l09.g1",
+          "pattern": "-았/었어요",
+          "titleUz": "O'tgan zamon",
+          "explanationUz": "-아요/어요 o'rniga -았어요/었어요: 갔어요 — bordim, 먹었어요 — yedim, 했어요 — qildim.",
+          "examples": [
+            {
+              "ko": "어제 야근했어요.",
+              "uz": "Kecha kechgacha ishladim."
+            },
+            {
+              "ko": "월급을 받았어요.",
+              "uz": "Maosh oldim."
+            }
+          ]
+        },
+        {
+          "id": "l09.g2",
+          "pattern": "-고",
+          "titleUz": "\"...va\" (harakatlarni bog'lash)",
+          "explanationUz": "Ikki harakatni ketma-ket bog'laydi: 일하고 퇴근해요 — ishlayman va ishdan ketaman.",
+          "examples": [
+            {
+              "ko": "밥을 먹고 일을 시작해요.",
+              "uz": "Ovqatlanib, ishni boshlayman."
+            },
+            {
+              "ko": "청소하고 퇴근했어요.",
+              "uz": "Tozalab, ishdan ketdim."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Ishdagi birinchi kun",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "오늘 일이 어땠어요?",
+            "uz": "Bugun ish qanday o'tdi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "좀 힘들었어요. 기계 사용법을 배웠어요.",
+            "uz": "Biroz qiyin bo'ldi. Stanokdan foydalanishni o'rgandim."
+          },
+          {
+            "speaker": "woman",
+            "ko": "내일은 몇 시까지 출근해요?",
+            "uz": "Ertaga soat nechagacha ishga kelasiz?"
+          },
+          {
+            "speaker": "man",
+            "ko": "여덟 시까지 출근하고 다섯 시에 퇴근해요.",
+            "uz": "Sakkizgacha kelaman va beshda ketaman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l10",
+      "number": 10,
+      "unitId": "u10",
+      "titleKo": "안전",
+      "titleUz": "Xavfsizlik",
+      "goalUz": "Xavfsizlik qoidalari va taqiqlarni tushunish.",
+      "grammar": [
+        {
+          "id": "l10.g1",
+          "pattern": "-(으)면 안 돼요",
+          "titleUz": "Taqiq: \"...mumkin emas\"",
+          "explanationUz": "Biror ish qilish mumkin emasligini bildiradi: 여기에서 담배를 피우면 안 돼요 — bu yerda chekish mumkin emas. Ish joyidagi belgilarda juda ko'p uchraydi.",
+          "examples": [
+            {
+              "ko": "작업장에서 뛰면 안 돼요.",
+              "uz": "Ish joyida yugurish mumkin emas."
+            },
+            {
+              "ko": "기계를 만지면 안 돼요.",
+              "uz": "Stanokka tegish mumkin emas."
+            }
+          ]
+        },
+        {
+          "id": "l10.g2",
+          "pattern": "-아야/어야 해요",
+          "titleUz": "Majburiyat: \"...ish kerak\"",
+          "explanationUz": "Majburiy ishni bildiradi: 안전모를 써야 해요 — kaska kiyish kerak.",
+          "examples": [
+            {
+              "ko": "장갑을 껴야 해요.",
+              "uz": "Qo'lqop kiyish kerak."
+            },
+            {
+              "ko": "비상구를 알아야 해요.",
+              "uz": "Favqulodda chiqish yo'lini bilish kerak."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Xavfsizlik bo'yicha suhbat",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "여기는 위험해요. 안전모를 써야 해요.",
+            "uz": "Bu yer xavfli. Kaska kiyish kerak."
+          },
+          {
+            "speaker": "woman",
+            "ko": "네, 알겠습니다. 장갑도 껴야 해요?",
+            "uz": "Tushundim. Qo'lqop ham kiyish kerakmi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "네, 기계를 사용할 때 꼭 끼세요. 그리고 여기에서 뛰면 안 돼요.",
+            "uz": "Ha, stanokdan foydalanganda albatta kiying. Va bu yerda yugurish mumkin emas."
+          },
+          {
+            "speaker": "woman",
+            "ko": "조심하겠습니다.",
+            "uz": "Ehtiyot bo'laman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l11",
+      "number": 11,
+      "unitId": "u11",
+      "titleKo": "날씨와 계절",
+      "titleUz": "Ob-havo",
+      "goalUz": "Ob-havo va fasllar haqida gapirish, istak bildirish.",
+      "grammar": [
+        {
+          "id": "l11.g1",
+          "pattern": "-고 싶어요",
+          "titleUz": "Istak: \"...ni xohlayman\"",
+          "explanationUz": "Fe'l o'zagiga -고 싶어요 qo'shilsa istak bildiriladi: 쉬고 싶어요 — dam olgim keladi.",
+          "examples": [
+            {
+              "ko": "눈을 보고 싶어요.",
+              "uz": "Qorni ko'rgim keladi."
+            },
+            {
+              "ko": "고향에 가고 싶어요.",
+              "uz": "Vatanimga borgim keladi."
+            }
+          ]
+        },
+        {
+          "id": "l11.g2",
+          "pattern": "-지만",
+          "titleUz": "\"...lekin\"",
+          "explanationUz": "Ikki qarama-qarshi gapni bog'laydi: 춥지만 좋아요 — sovuq, lekin yaxshi.",
+          "examples": [
+            {
+              "ko": "여름은 덥지만 재미있어요.",
+              "uz": "Yoz issiq, lekin qiziqarli."
+            },
+            {
+              "ko": "비가 오지만 일해요.",
+              "uz": "Yomg'ir yog'yapti, lekin ishlayman."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Koreya qishi",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "우즈베키스탄 겨울도 추워요?",
+            "uz": "O'zbekistonda ham qish sovuqmi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "네, 춥지만 한국보다 눈이 적어요.",
+            "uz": "Ha, sovuq, lekin Koreyadagidan qor kamroq."
+          },
+          {
+            "speaker": "woman",
+            "ko": "이번 주말에 눈이 온대요.",
+            "uz": "Bu dam olish kunlari qor yog'armish."
+          },
+          {
+            "speaker": "man",
+            "ko": "와, 눈 사진을 찍고 싶어요!",
+            "uz": "Voy, qorni suratga olgim keladi!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "l12",
+      "number": 12,
+      "unitId": "u12",
+      "titleKo": "집과 생활",
+      "titleUz": "Uy va turmush",
+      "goalUz": "Yotoqxona hayoti va reja haqida gapirish.",
+      "grammar": [
+        {
+          "id": "l12.g1",
+          "pattern": "-(으)ㄹ 거예요",
+          "titleUz": "Kelasi zamon: \"...aman\"",
+          "explanationUz": "Reja yoki taxminni bildiradi: 내일 청소할 거예요 — ertaga tozalayman. Unli o'zakka -ㄹ 거예요, undoshga -을 거예요.",
+          "examples": [
+            {
+              "ko": "주말에 빨래할 거예요.",
+              "uz": "Dam olish kuni kir yuvaman."
+            },
+            {
+              "ko": "저녁에 요리할 거예요.",
+              "uz": "Kechqurun ovqat pishiraman."
+            }
+          ]
+        },
+        {
+          "id": "l12.g2",
+          "pattern": "-기 전에",
+          "titleUz": "\"...dan oldin\"",
+          "explanationUz": "Bir harakat boshqasidan oldin bo'lishini bildiradi: 자기 전에 씻어요 — uxlashdan oldin yuvinaman.",
+          "examples": [
+            {
+              "ko": "밥 먹기 전에 손을 씻으세요.",
+              "uz": "Ovqatdan oldin qo'lingizni yuving."
+            },
+            {
+              "ko": "나가기 전에 문을 잠그세요.",
+              "uz": "Chiqishdan oldin eshikni qulflang."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Yotoqxonada",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "주말에 뭐 할 거예요?",
+            "uz": "Dam olish kuni nima qilasiz?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "방을 청소하고 빨래할 거예요.",
+            "uz": "Xonani tozalab, kir yuvaman."
+          },
+          {
+            "speaker": "man",
+            "ko": "세탁기가 고장 났어요. 관리실에 말했어요.",
+            "uz": "Kir yuvish mashinasi buzilgan. Ma'muriyatga aytdim."
+          },
+          {
+            "speaker": "woman",
+            "ko": "그래요? 그럼 일요일에 할 거예요.",
+            "uz": "Shundaymi? Unda yakshanba kuni qilaman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l13",
+      "number": 13,
+      "unitId": "u13",
+      "titleKo": "일상과 취미",
+      "titleUz": "Bo'sh vaqt",
+      "goalUz": "Qiziqishlar haqida gapirish va taklif qilish.",
+      "grammar": [
+        {
+          "id": "l13.g1",
+          "pattern": "-(으)ㄹ까요?",
+          "titleUz": "Taklif: \"...aylikmi?\"",
+          "explanationUz": "Birgalikda biror ish qilishni taklif qiladi: 같이 갈까요? — birga boraylikmi? Javob: 좋아요 (yaxshi) yoki 미안해요 (kechirasiz).",
+          "examples": [
+            {
+              "ko": "영화 볼까요?",
+              "uz": "Kino ko'raylikmi?"
+            },
+            {
+              "ko": "공원에서 만날까요?",
+              "uz": "Parkda uchrashaylikmi?"
+            }
+          ]
+        },
+        {
+          "id": "l13.g2",
+          "pattern": "N마다",
+          "titleUz": "\"har...\"",
+          "explanationUz": "마다 — har bir: 주말마다 — har dam olish kuni, 날마다 — har kuni.",
+          "examples": [
+            {
+              "ko": "저녁마다 운동해요.",
+              "uz": "Har kecha sport bilan shug'ullanaman."
+            },
+            {
+              "ko": "일요일마다 가족에게 전화해요.",
+              "uz": "Har yakshanba oilamga qo'ng'iroq qilaman."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Dam olish kuni rejasi",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "주말마다 뭐 해요?",
+            "uz": "Har dam olish kuni nima qilasiz?"
+          },
+          {
+            "speaker": "man",
+            "ko": "친구들하고 축구를 해요.",
+            "uz": "Do'stlarim bilan futbol o'ynayman."
+          },
+          {
+            "speaker": "woman",
+            "ko": "이번 토요일에는 같이 영화 볼까요?",
+            "uz": "Bu shanba birga kino ko'raylikmi?"
+          },
+          {
+            "speaker": "man",
+            "ko": "좋아요! 몇 시에 만날까요?",
+            "uz": "Yaxshi! Soat nechada uchrashamiz?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "두 시에 극장 앞에서 만나요.",
+            "uz": "Soat ikkida kinoteatr oldida uchrashamiz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l14",
+      "number": 14,
+      "unitId": "u14",
+      "titleKo": "도구와 작업",
+      "titleUz": "Asboblar",
+      "goalUz": "Ishda yordam so'rash va qobiliyat haqida gapirish.",
+      "grammar": [
+        {
+          "id": "l14.g1",
+          "pattern": "-아/어 주세요",
+          "titleUz": "\"...ib bering\" (iltimos)",
+          "explanationUz": "Biror ishni bajarib berishni so'rash: 도와주세요 — yordam bering, 옮겨 주세요 — olib borib bering.",
+          "examples": [
+            {
+              "ko": "망치 좀 가져다주세요.",
+              "uz": "Bolg'ani olib kelib bering."
+            },
+            {
+              "ko": "불을 꺼 주세요.",
+              "uz": "Chiroqni o'chirib qo'ying."
+            }
+          ]
+        },
+        {
+          "id": "l14.g2",
+          "pattern": "-(으)ㄹ 수 있어요 / 없어요",
+          "titleUz": "\"...a olaman\" / \"...a olmayman\"",
+          "explanationUz": "Qobiliyat yoki imkoniyat: 고칠 수 있어요 — tuzata olaman, 들 수 없어요 — ko'tara olmayman.",
+          "examples": [
+            {
+              "ko": "이 기계를 고칠 수 있어요?",
+              "uz": "Bu stanokni tuzata olasizmi?"
+            },
+            {
+              "ko": "너무 무거워서 들 수 없어요.",
+              "uz": "Juda og'ir, ko'tara olmayman."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Omborda",
+        "lines": [
+          {
+            "speaker": "man",
+            "ko": "이 상자들을 창고로 옮겨 주세요.",
+            "uz": "Bu qutilarni omborga olib boring."
+          },
+          {
+            "speaker": "woman",
+            "ko": "네. 그런데 이 상자는 너무 무거워서 혼자 들 수 없어요.",
+            "uz": "Xo'p. Lekin bu quti juda og'ir, yolg'iz ko'tara olmayman."
+          },
+          {
+            "speaker": "man",
+            "ko": "그럼 같이 들어요.",
+            "uz": "Unda birga ko'taraylik."
+          },
+          {
+            "speaker": "woman",
+            "ko": "감사합니다.",
+            "uz": "Rahmat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "l15",
+      "number": 15,
+      "unitId": "u15",
+      "titleKo": "관공서와 은행",
+      "titleUz": "Idoralar va bank",
+      "goalUz": "Bankda va idorada hujjat ishlarini bajarish.",
+      "grammar": [
+        {
+          "id": "l15.g1",
+          "pattern": "-(으)려고 해요",
+          "titleUz": "Niyat: \"...moqchiman\"",
+          "explanationUz": "Niyat yoki rejani bildiradi: 송금하려고 해요 — pul o'tkazmoqchiman. Unli o'zakka -려고, undoshga -으려고.",
+          "examples": [
+            {
+              "ko": "통장을 만들려고 해요.",
+              "uz": "Bank hisobi ochmoqchiman."
+            },
+            {
+              "ko": "비자를 연장하려고 해요.",
+              "uz": "Vizani uzaytirmoqchiman."
+            }
+          ]
+        },
+        {
+          "id": "l15.g2",
+          "pattern": "-아도/어도 돼요",
+          "titleUz": "Ruxsat: \"...sa bo'ladi\"",
+          "explanationUz": "Ruxsat so'rash yoki berish: 여기 앉아도 돼요? — shu yerga o'tirsam bo'ladimi? Taqiq (-면 안 돼요) bilan solishtiring.",
+          "examples": [
+            {
+              "ko": "사진을 찍어도 돼요?",
+              "uz": "Surat olsam bo'ladimi?"
+            },
+            {
+              "ko": "내일 와도 돼요.",
+              "uz": "Ertaga kelsangiz ham bo'ladi."
+            }
+          ]
+        }
+      ],
+      "dialogue": {
+        "titleUz": "Bankda",
+        "lines": [
+          {
+            "speaker": "woman",
+            "ko": "어서 오세요. 무엇을 도와드릴까요?",
+            "uz": "Xush kelibsiz. Qanday yordam bera olaman?"
+          },
+          {
+            "speaker": "man",
+            "ko": "우즈베키스탄에 돈을 보내려고 해요.",
+            "uz": "O'zbekistonga pul jo'natmoqchiman."
+          },
+          {
+            "speaker": "woman",
+            "ko": "외국인등록증 좀 보여 주세요. 그리고 여기에 서명해 주세요.",
+            "uz": "Xorijiy fuqaro kartangizni ko'rsating. Va shu yerga imzo qo'ying."
+          },
+          {
+            "speaker": "man",
+            "ko": "볼펜으로 써도 돼요?",
+            "uz": "Ruchka bilan yozsam bo'ladimi?"
+          },
+          {
+            "speaker": "woman",
+            "ko": "네, 써도 돼요.",
+            "uz": "Ha, bo'ladi."
+          }
+        ]
+      }
+    }
+  ]
+}

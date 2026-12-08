@@ -89,6 +89,8 @@ enum AttemptMode: String, Codable {
     case practice
     case mistakes
     case exam
+    /// Darslar yo'lidagi mashq (bepul kunlik limitga kirmaydi).
+    case lesson
 }
 
 @Model
@@ -155,10 +157,33 @@ final class DailyActivity {
     @Attribute(.unique) var day: Date
     var reviews: Int
     var answers: Int
+    /// Shu kuni to'plangan XP (kunlik maqsad va daraja uchun).
+    var xp: Int = 0
 
-    init(day: Date, reviews: Int = 0, answers: Int = 0) {
+    init(day: Date, reviews: Int = 0, answers: Int = 0, xp: Int = 0) {
         self.day = day
         self.reviews = reviews
         self.answers = answers
+        self.xp = xp
+    }
+}
+
+/// Darslar yo'lidagi natija.
+@Model
+final class LessonProgress {
+    @Attribute(.unique) var lessonId: String
+    /// Eng yaxshi natija bo'yicha yulduzlar (0...3).
+    var stars: Int
+    var bestCorrect: Int
+    var total: Int
+    var attempts: Int
+    var completedAt: Date?
+
+    init(lessonId: String) {
+        self.lessonId = lessonId
+        self.stars = 0
+        self.bestCorrect = 0
+        self.total = 0
+        self.attempts = 0
     }
 }

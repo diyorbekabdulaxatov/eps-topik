@@ -125,7 +125,7 @@ struct PracticeView: View {
         let startOfDay = Calendar.current.startOfDay(for: .now)
         let answeredToday = attempts
             .prefix { $0.date >= startOfDay }
-            .filter { $0.modeRaw != AttemptMode.exam.rawValue }
+            .filter { $0.modeRaw == AttemptMode.practice.rawValue || $0.modeRaw == AttemptMode.mistakes.rawValue }
             .count
         return AccessPolicy.standard.remainingQuestions(answeredToday: answeredToday, isPremium: entitlements.isPremium)
     }

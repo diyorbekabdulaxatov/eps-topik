@@ -167,6 +167,7 @@ struct HangeulQuizSession: Identifiable, Hashable {
 struct HangeulQuizView: View {
     let session: HangeulQuizSession
 
+    @Environment(\.modelContext) private var context
     @Environment(SpeechService.self) private var speech
     @Environment(\.dismiss) private var dismiss
     @AppStorage(SettingsKey.speechRate) private var rate = SettingsDefault.speechRate
@@ -299,6 +300,9 @@ struct HangeulQuizView: View {
         .onAppear {
             guard passed else { return }
             var completed = completedRaw.idSet
+            if !completed.contains(session.lesson.id) {
+                StudyStore(context: context).awardXP(XPRules.hangeulLessonCompleted)
+            }
             completed.insert(session.lesson.id)
             completedRaw = completed.joinedIds
         }

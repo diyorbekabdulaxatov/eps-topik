@@ -31,7 +31,7 @@ cd Packages/EPSCore && swift test
 | `EPSTopik/Models` | SwiftData modellari: `StudyCard` (FSRS holati), `QuestionAttempt`, `ExamRecord`, `DailyActivity` |
 | `EPSTopik/Services` | `ContentStore` (JSON), `StudyStore` (baholash, xatolar daftari), `SpeechService` (koreyscha nutq) |
 | `Packages/EPSCore` | UI'siz mantiq: FSRS-5 algoritmi, takrorlash navbati, imtihon formati va ball, streak, ball bashorati. Unit testlar shu yerda |
-| `Content` | `vocabulary.json` (15 mavzu, 180 so'z), `questions.json` (60 savol), `hangeul.json` (7 dars). Platformaga bog'liq emas: Android ham shu fayllarni o'qiydi |
+| `Content` | `vocabulary.json` (15 mavzu, 180 so'z), `questions.json` (60 savol), `hangeul.json` (7 dars), `lessons.json` (15 dars: grammatika + dialog). Platformaga bog'liq emas: Android ham shu fayllarni o'qiydi |
 | `StoreKit` | Lokal sinov uchun obuna mahsulotlari (1 oy / 3 oy / 1 yil) |
 
 ## Asosiy qarorlar
@@ -73,7 +73,8 @@ cd Packages/EPSCore && swift test
 | | Bepul | Premium |
 | --- | --- | --- |
 | Hangeul kursi | to'liq | to'liq |
-| Lug'at | dastlabki 5 mavzu | hammasi |
+| Darslar va lug'at | dastlabki 3 dars / mavzu | hammasi (15+) |
+| Ball bashorati | oraliq (masalan 50–60) | aniq ball + zaif mavzular |
 | Mashq | kuniga 20 savol | cheksiz |
 | Mock imtihon | 1 ta | cheksiz |
 

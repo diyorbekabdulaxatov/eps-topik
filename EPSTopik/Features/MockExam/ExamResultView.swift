@@ -7,6 +7,9 @@ struct ExamResultView: View {
     var onClose: (() -> Void)?
 
     @State private var reviewing: ReviewItem?
+    @State private var showPaywall = false
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
 
     private struct ReviewItem: Identifiable {
@@ -29,6 +32,31 @@ struct ExamResultView: View {
                 sectionRow(.reading, correct: record.readingCorrect, total: record.readingTotal)
                 sectionRow(.listening, correct: record.listeningCorrect, total: record.listeningTotal)
                 LabeledContent("Sarflangan vaqt", value: Duration.seconds(record.durationSeconds).formatted(.time(pattern: .minuteSecond)))
+            }
+
+            if !weakTopics.isEmpty {
+                Section {
+                    if entitlements.isPremium {
+                        ForEach(weakTopics, id: \.unitId) { topic in
+                            LabeledContent(content.unit(id: topic.unitId)?.titleUz ?? topic.unitId) {
+                                Text("\(topic.correct)/\(topic.total)")
+                                    .monospacedDigit()
+                                    .foregroundStyle(Theme.wrong)
+                            }
+                        }
+                    } else {
+                        Button {
+                            showPaywall = true
+                        } label: {
+                            Label("\(weakTopics.count) ta zaif mavzu aniqlandi. Ko'rish uchun Premium", systemImage: "lock.fill")
+                                .foregroundStyle(.orange)
+                        }
+                    }
+                } header: {
+                    Text("Zaif mavzular")
+                } footer: {
+                    Text("Shu mavzularni Darslar va Mashq bo'limida qayta ishlang.")
+                }
             }
 
             Section {
@@ -67,6 +95,9 @@ struct ExamResultView: View {
                 }
             }
         }
+        .sheet(isPresented: $showPaywall) {
+            PaywallView(reason: "Zaif mavzular tahlili va cheksiz mock imtihonlar Premium'da.")
+        }
         .sheet(item: $reviewing) { item in
             NavigationStack {
                 ScrollView {
@@ -89,6 +120,14 @@ struct ExamResultView: View {
                 }
             }
         }
+    }
+
+    private var weakTopics: [WeakTopicAnalyzer.Topic] {
+        let items = questions.compactMap { question -> WeakTopicAnalyzer.Answer? in
+            guard let unitId = question.unitId else { return nil }
+            return WeakTopicAnalyzer.Answer(unitId: unitId, isCorrect: question.isCorrect(answers[question.id]))
+        }
+        return WeakTopicAnalyzer.weakest(items, minimumAnswers: 2)
     }
 
     private var scoreHeader: some View {
