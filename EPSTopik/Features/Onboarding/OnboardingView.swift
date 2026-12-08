@@ -21,13 +21,13 @@ struct OnboardingView: View {
     }
 
     enum HangeulLevel: CaseIterable {
-        case none, some, good
+        case beginner, basic, fluent
 
         var title: String {
             switch self {
-            case .none: "Yo'q, noldan boshlayman"
-            case .some: "Biroz bilaman"
-            case .good: "Ha, bemalol o'qiyman"
+            case .beginner: "Yo'q, noldan boshlayman"
+            case .basic: "Biroz bilaman"
+            case .fluent: "Ha, bemalol o'qiyman"
             }
         }
     }
@@ -114,7 +114,7 @@ struct OnboardingView: View {
             title("Koreys alifbosini (Hangeul) bilasizmi?", "Bilmasangiz, alifbo kursidan boshlaymiz — u bepul.")
             VStack(spacing: 10) {
                 ForEach(HangeulLevel.allCases, id: \.self) { level in
-                    optionRow(level.title, systemImage: level == .none ? "textformat.abc" : "character.textbox", isSelected: level == hangeulLevel) {
+                    optionRow(level.title, systemImage: level == .beginner ? "textformat.abc" : "character.textbox", isSelected: level == hangeulLevel) {
                         hangeulLevel = level
                     }
                 }
@@ -146,7 +146,7 @@ struct OnboardingView: View {
                 planRow("calendar", days.map { "Imtihongacha \($0) kun" } ?? "Imtihon sanasi belgilanmagan")
                 planRow("target", "Maqsad: kamida \(sector.minimumScore) ball (\(sector.titleUz)), undan yuqori — yaxshiroq")
                 planRow("rectangle.stack.fill", "Kuniga \(pace) ta yangi so'z + takrorlash")
-                if hangeulLevel == .none || hangeulLevel == .some {
+                if let hangeulLevel, hangeulLevel != .fluent {
                     planRow("textformat", "Avval Hangeul alifbo kursi (7 dars)")
                 }
                 planRow("timer", "Har hafta bitta mock imtihon")
@@ -185,7 +185,7 @@ struct OnboardingView: View {
 
     private func finish() {
         examDateValue = hasExamDate ? examDate.timeIntervalSinceReferenceDate : 0
-        knowsHangeul = hangeulLevel == .good
+        knowsHangeul = hangeulLevel == .fluent
         newPerDay = recommendedPace(daysLeft: hasExamDate ? StudyGoal.daysUntil(examDate, from: .now) : nil)
         onFinish()
     }
