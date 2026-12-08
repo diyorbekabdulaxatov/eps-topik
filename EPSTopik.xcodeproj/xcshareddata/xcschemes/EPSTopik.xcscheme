@@ -39,6 +39,16 @@
                ReferencedContainer = "container:Packages/EPSCore">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A1C0FFEE0000000000000005"
+               BuildableName = "EPSTopikUITests.xctest"
+               BlueprintName = "EPSTopikUITests"
+               ReferencedContainer = "container:EPSTopik.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

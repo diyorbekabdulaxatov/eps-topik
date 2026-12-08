@@ -13,7 +13,18 @@
 /* Begin PBXFileReference section */
 		5141EFFF35ACD6C51F274E4D /* EPSTopik.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EPSTopik.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8FC28F89AE60796FE386C38E /* EPSCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = EPSCore; path = Packages/EPSCore; sourceTree = "<group>"; };
+		A1C0FFEE0000000000000001 /* EPSTopikUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EPSTopikUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		A1C0FFEE0000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 147982BEBBBCF1EA792C8730;
+			remoteInfo = EPSTopik;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1369CE758DE91ECD50B7E938 /* EPSTopik */ = {
@@ -24,6 +35,11 @@
 		9783BE0C732202A00E327785 /* Content */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Content;
+			sourceTree = "<group>";
+		};
+		A1C0FFEE0000000000000003 /* EPSTopikUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EPSTopikUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -37,6 +53,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A1C0FFEE0000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -45,6 +68,7 @@
 			children = (
 				1369CE758DE91ECD50B7E938 /* EPSTopik */,
 				9783BE0C732202A00E327785 /* Content */,
+				A1C0FFEE0000000000000003 /* EPSTopikUITests */,
 				8FC28F89AE60796FE386C38E /* EPSCore */,
 				B88D7E26791946AEFDCC8BB7 /* Products */,
 			);
@@ -54,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				5141EFFF35ACD6C51F274E4D /* EPSTopik.app */,
+				A1C0FFEE0000000000000001 /* EPSTopikUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -85,6 +110,29 @@
 			productReference = 5141EFFF35ACD6C51F274E4D /* EPSTopik.app */;
 			productType = "com.apple.product-type.application";
 		};
+		A1C0FFEE0000000000000005 /* EPSTopikUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1C0FFEE000000000000000A /* Build configuration list for PBXNativeTarget "EPSTopikUITests" */;
+			buildPhases = (
+				A1C0FFEE0000000000000006 /* Sources */,
+				A1C0FFEE0000000000000004 /* Frameworks */,
+				A1C0FFEE0000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1C0FFEE0000000000000008 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A1C0FFEE0000000000000003 /* EPSTopikUITests */,
+			);
+			name = EPSTopikUITests;
+			packageProductDependencies = (
+			);
+			productName = EPSTopikUITests;
+			productReference = A1C0FFEE0000000000000001 /* EPSTopikUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -97,6 +145,10 @@
 				TargetAttributes = {
 					147982BEBBBCF1EA792C8730 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					A1C0FFEE0000000000000005 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 147982BEBBBCF1EA792C8730;
 					};
 				};
 			};
@@ -118,12 +170,20 @@
 			projectRoot = "";
 			targets = (
 				147982BEBBBCF1EA792C8730 /* EPSTopik */,
+				A1C0FFEE0000000000000005 /* EPSTopikUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		85132AF6B5F14319CB4C91EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1C0FFEE0000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -140,7 +200,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A1C0FFEE0000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1C0FFEE0000000000000008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 147982BEBBBCF1EA792C8730 /* EPSTopik */;
+			targetProxy = A1C0FFEE0000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		720053A8D23AE1812A418094 /* Debug */ = {
@@ -268,6 +343,42 @@
 			};
 			name = Release;
 		};
+		A1C0FFEE000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uz.epstopik.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EPSTopik;
+			};
+			name = Debug;
+		};
+		A1C0FFEE000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = uz.epstopik.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = EPSTopik;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -285,6 +396,15 @@
 			buildConfigurations = (
 				6FD51FE8A48050B44AFCCF21 /* Debug */,
 				B2F784F5305FC92A81050698 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1C0FFEE000000000000000A /* Build configuration list for PBXNativeTarget "EPSTopikUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1C0FFEE000000000000000B /* Debug */,
+				A1C0FFEE000000000000000C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
