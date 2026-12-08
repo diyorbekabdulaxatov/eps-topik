@@ -25,7 +25,12 @@ struct HangeulCourseView: View {
 
             Section("Darslar") {
                 ForEach(content.hangeul.lessons) { lesson in
-                    NavigationLink(value: lesson) {
+                    // Bu ekran Darslar/Bugun/Lug'at bo'limlaridan "view" usulida ochiladi
+                    // (navigationDestination(isPresented:) / NavigationLink { }). U yerda
+                    // NavigationLink(value:) ishlamaydi, shuning uchun manzilni to'g'ridan-to'g'ri beramiz.
+                    NavigationLink {
+                        HangeulLessonView(lesson: lesson)
+                    } label: {
                         HStack(spacing: 14) {
                             ZStack {
                                 Circle()
@@ -48,9 +53,6 @@ struct HangeulCourseView: View {
             }
         }
         .navigationTitle("Hangeul alifbosi")
-        .navigationDestination(for: HangeulLesson.self) { lesson in
-            HangeulLessonView(lesson: lesson)
-        }
     }
 }
 
