@@ -7,6 +7,7 @@ struct ExamResultView: View {
     var onClose: (() -> Void)?
 
     @State private var reviewing: ReviewItem?
+    @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
 
     private struct ReviewItem: Identifiable {
         let id: String
@@ -126,14 +127,17 @@ struct ExamResultView: View {
         .padding(.vertical, 4)
     }
 
-    /// Minimal chegara: ishlab chiqarish ~60, boshqa sohalar ~45 ball (manba: rejadagi tahlil).
-    /// Undan yuqorilar ball bo'yicha saralanadi, shuning uchun maqsad iloji boricha yuqori ball.
+    /// Minimal chegara soha bo'yicha (ishlab chiqarish ~60, boshqalar ~45). Undan yuqorilar
+    /// ball bo'yicha saralanadi, shuning uchun maqsad iloji boricha yuqori ball.
     private func verdict(_ score: Double) -> String {
-        switch score {
-        case 80...: "A'lo! Raqobatbardosh natija."
-        case 60..<80: "Ishlab chiqarish sohasi uchun minimal chegaradan (≈60) o'tdingiz. Ballni yanada oshiring!"
-        case 45..<60: "Ba'zi sohalar chegarasiga (≈45) yetdingiz. Ishlab chiqarish uchun ≈60 kerak."
-        default: "Hali chegaradan past. Lug'at va mashqlarni davom ettiring."
+        let sector = EPSSector(rawValue: sectorRaw) ?? .manufacturing
+        let minimum = Double(sector.minimumScore)
+        if score >= 80 {
+            return "A'lo! Raqobatbardosh natija."
+        } else if score >= minimum {
+            return "\(sector.titleUz) sohasi uchun minimal chegaradan (≈\(sector.minimumScore)) o'tdingiz. Ballni yanada oshiring!"
+        } else {
+            return "\(sector.titleUz) uchun ≈\(sector.minimumScore) ball kerak. Lug'at va mashqlarni davom ettiring."
         }
     }
 }

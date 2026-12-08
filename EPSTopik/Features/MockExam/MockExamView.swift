@@ -4,8 +4,10 @@ import SwiftUI
 
 struct MockExamView: View {
     @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @Query(sort: \ExamRecord.date, order: .reverse) private var records: [ExamRecord]
     @State private var session: ExamSession?
+    @State private var showPaywall = false
 
     private let format = ExamFormat.epsTopik
 
@@ -56,6 +58,9 @@ struct MockExamView: View {
             .fullScreenCover(item: $session) { session in
                 ExamSessionView(format: format, questions: session.questions)
             }
+            .sheet(isPresented: $showPaywall) {
+                PaywallView(reason: "Bepul versiyada \(AccessPolicy.standard.freeMockExams) ta mock imtihon bor. Cheksiz imtihon Premium'da.")
+            }
         }
     }
 
@@ -73,13 +78,29 @@ struct MockExamView: View {
                 fact("\(format.totalMinutes)", "daqiqa")
                 fact(format.maxScore.scoreText, "ball")
             }
-            Button("Imtihonni boshlash") {
-                session = ExamSession(questions: ExamBuilder.build(format: format, bank: content.questionBank))
+            Button {
+                if canStart {
+                    session = ExamSession(questions: ExamBuilder.build(format: format, bank: content.questionBank))
+                } else {
+                    showPaywall = true
+                }
+            } label: {
+                Label(canStart ? "Imtihonni boshlash" : "Premium bilan davom etish", systemImage: canStart ? "play.fill" : "lock.fill")
             }
             .buttonStyle(.primary)
             .disabled(content.questionBank.questions.isEmpty)
+            if !entitlements.isPremium {
+                Text(canStart ? "Bepul versiyada 1 ta mock imtihon mavjud." : "Bepul mock imtihoningizdan foydalandingiz.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity)
+            }
         }
         .cardStyle()
+    }
+
+    private var canStart: Bool {
+        AccessPolicy.standard.canStartMockExam(examsTaken: records.count, isPremium: entitlements.isPremium)
     }
 
     private func fact(_ value: String, _ label: String) -> some View {
@@ -109,5 +130,6 @@ struct MockExamView: View {
     MockExamView()
         .environment(ContentStore())
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }

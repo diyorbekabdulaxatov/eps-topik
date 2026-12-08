@@ -4,14 +4,29 @@ import SwiftUI
 
 struct PracticeView: View {
     @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @Query private var cards: [StudyCard]
+    @Query(sort: \QuestionAttempt.date, order: .reverse) private var attempts: [QuestionAttempt]
     @State private var activeSet: PracticeSet?
+    @State private var paywallReason: String?
 
     private static let sessionSize = 10
 
     var body: some View {
         NavigationStack {
             List {
+                if let remaining = remainingToday {
+                    Section {
+                        HStack {
+                            Label("Bugun bepul: \(remaining) / \(AccessPolicy.standard.freeQuestionsPerDay) savol qoldi", systemImage: "gift.fill")
+                                .font(.subheadline)
+                            Spacer()
+                            Button("Premium") { showPaywall(nil) }
+                                .font(.subheadline.weight(.semibold))
+                        }
+                    }
+                }
+
                 Section {
                     sectionRow(.reading)
                     sectionRow(.listening)
@@ -28,8 +43,7 @@ struct PracticeView: View {
                     let mistakes = StudyStore.dueMistakeIds(cards: cards)
                     let total = cards.filter { $0.kind == .question }.count
                     Button {
-                        let questions = mistakes.compactMap(content.question)
-                        activeSet = PracticeSet(title: "Xatolar daftari", questions: questions, mode: .mistakes)
+                        start(title: "Xatolar daftari", questions: mistakes.compactMap(content.question), mode: .mistakes, shuffle: false)
                     } label: {
                         row(
                             title: "Xatolar daftari",
@@ -59,6 +73,9 @@ struct PracticeView: View {
             .navigationTitle("Mashq")
             .navigationDestination(item: $activeSet) { set in
                 QuizSessionView(set: set)
+            }
+            .sheet(isPresented: $isPaywallPresented) {
+                PaywallView(reason: paywallReason)
             }
         }
     }
@@ -96,10 +113,36 @@ struct PracticeView: View {
         .padding(.vertical, 4)
     }
 
-    private func start(title: String, questions: [Question]) {
-        let picked = Array(questions.shuffled().prefix(Self.sessionSize))
+    @State private var isPaywallPresented = false
+
+    private func showPaywall(_ reason: String?) {
+        paywallReason = reason
+        isPaywallPresented = true
+    }
+
+    /// Bepul qatlamda bugun qolgan savollar; Premium uchun `nil`.
+    private var remainingToday: Int? {
+        let startOfDay = Calendar.current.startOfDay(for: .now)
+        let answeredToday = attempts
+            .prefix { $0.date >= startOfDay }
+            .filter { $0.modeRaw != AttemptMode.exam.rawValue }
+            .count
+        return AccessPolicy.standard.remainingQuestions(answeredToday: answeredToday, isPremium: entitlements.isPremium)
+    }
+
+    private func start(title: String, questions: [Question], mode: AttemptMode = .practice, shuffle: Bool = true) {
+        var limit = Self.sessionSize
+        if let remaining = remainingToday {
+            guard remaining > 0 else {
+                showPaywall("Bugungi \(AccessPolicy.standard.freeQuestionsPerDay) ta bepul savol tugadi. Ertaga davom eting yoki Premium'ga o'ting.")
+                return
+            }
+            limit = min(limit, remaining)
+        }
+        let ordered = shuffle ? questions.shuffled() : questions
+        let picked = Array(ordered.prefix(limit))
         guard !picked.isEmpty else { return }
-        activeSet = PracticeSet(title: title, questions: picked, mode: .practice)
+        activeSet = PracticeSet(title: title, questions: picked, mode: mode)
     }
 }
 
@@ -107,5 +150,6 @@ struct PracticeView: View {
     PracticeView()
         .environment(ContentStore())
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }

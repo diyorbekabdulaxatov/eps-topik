@@ -7,6 +7,7 @@ import Observation
 final class ContentStore {
     let vocabulary: VocabularyBook
     let questionBank: QuestionBank
+    let hangeul: HangeulCourse
     let loadError: String?
 
     @ObservationIgnored private let wordsById: [String: Word]
@@ -17,14 +18,17 @@ final class ContentStore {
         var failure: String?
         var book = VocabularyBook(version: 0, units: [])
         var bank = QuestionBank(version: 0, questions: [])
+        var course = HangeulCourse(version: 0, lessons: [])
         do {
             book = try ContentLoader.decodeVocabulary(from: Self.data(named: "vocabulary", in: bundle))
             bank = try ContentLoader.decodeQuestions(from: Self.data(named: "questions", in: bundle))
+            course = try JSONDecoder().decode(HangeulCourse.self, from: Self.data(named: "hangeul", in: bundle))
         } catch {
             failure = String(describing: error)
         }
         vocabulary = book
         questionBank = bank
+        hangeul = course
         loadError = failure
         wordsById = Dictionary(uniqueKeysWithValues: book.allWords.map { ($0.id, $0) })
         questionsById = Dictionary(uniqueKeysWithValues: bank.questions.map { ($0.id, $0) })
@@ -37,6 +41,18 @@ final class ContentStore {
 
     var units: [VocabularyUnit] { vocabulary.units }
     var allWordIds: [String] { vocabulary.allWords.map(\.id) }
+
+    /// Foydalanuvchiga ochiq bo'limlardagi so'zlar (bepul qatlamda faqat dastlabki bo'limlar).
+    func availableWordIds(isPremium: Bool, policy: AccessPolicy = .standard) -> [String] {
+        vocabulary.units
+            .filter { !policy.isUnitLocked(number: $0.number, isPremium: isPremium) }
+            .flatMap { $0.words.map(\.id) }
+    }
+
+    /// Hangeul darsi uchun mashq: shu va oldingi darslar harflari variant sifatida ishlatiladi.
+    func hangeulPool(upTo lesson: HangeulLesson) -> [HangeulLetter] {
+        hangeul.lessons.filter { $0.number <= lesson.number }.flatMap(\.letters)
+    }
 
     func word(_ id: String) -> Word? { wordsById[id] }
     func question(_ id: String) -> Question? { questionsById[id] }

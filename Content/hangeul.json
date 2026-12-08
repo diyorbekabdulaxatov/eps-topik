@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "h01",
+      "number": 1,
+      "titleUz": "Asosiy unlilar",
+      "summaryUz": "6 ta asosiy unli: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ",
+      "tipUz": "Koreys alifbosida unli harf yolg'iz yozilmaydi: oldiga \"jim\" ㅇ qo'yiladi. Masalan ㅏ → 아. Shuning uchun har bir unlini 아, 어, 오 ko'rinishida ko'rasiz.",
+      "letters": [
+        {
+          "symbol": "ㅏ",
+          "romanization": "a",
+          "sound": "아",
+          "noteUz": "O'zbekcha \"a\" kabi, og'iz keng ochiladi.",
+          "example": {
+            "ko": "아이",
+            "uz": "bola"
+          }
+        },
+        {
+          "symbol": "ㅓ",
+          "romanization": "eo",
+          "sound": "어",
+          "noteUz": "Og'iz ochiq, lablar yumaloqlanmaydi. O'zbekcha \"o\" bilan \"a\" orasidagi tovush.",
+          "example": {
+            "ko": "어머니",
+            "uz": "ona"
+          }
+        },
+        {
+          "symbol": "ㅗ",
+          "romanization": "o",
+          "sound": "오",
+          "noteUz": "Lablar oldinga cho'zilib yumaloqlanadi, ruscha \"o\" ga yaqin.",
+          "example": {
+            "ko": "오이",
+            "uz": "bodring"
+          }
+        },
+        {
+          "symbol": "ㅜ",
+          "romanization": "u",
+          "sound": "우",
+          "noteUz": "O'zbekcha \"u\" kabi, lablar yumaloq.",
+          "example": {
+            "ko": "우유",
+            "uz": "sut"
+          }
+        },
+        {
+          "symbol": "ㅡ",
+          "romanization": "eu",
+          "sound": "으",
+          "noteUz": "Lablar yon tomonga tortiladi, tishlar deyarli yopiq. O'zbekchada yo'q, ruscha \"ы\" ga yaqin.",
+          "example": {
+            "ko": "쓰다",
+            "uz": "yozmoq"
+          }
+        },
+        {
+          "symbol": "ㅣ",
+          "romanization": "i",
+          "sound": "이",
+          "noteUz": "O'zbekcha \"i\" kabi.",
+          "example": {
+            "ko": "이름",
+            "uz": "ism"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "number": 2,
+      "titleUz": "Y-unlilar",
+      "summaryUz": "ㅏ ㅓ ㅗ ㅜ ga bitta chiziq qo'shilsa \"y\" tovushi qo'shiladi",
+      "tipUz": "Qoidani eslab qoling: qo'shimcha chiziq = oldiga \"y\". ㅏ (a) → ㅑ (ya), ㅓ (eo) → ㅕ (yeo).",
+      "letters": [
+        {
+          "symbol": "ㅑ",
+          "romanization": "ya",
+          "sound": "야",
+          "noteUz": "\"Ya\" kabi.",
+          "example": {
+            "ko": "야구",
+            "uz": "beysbol"
+          }
+        },
+        {
+          "symbol": "ㅕ",
+          "romanization": "yeo",
+          "sound": "여",
+          "noteUz": "\"Y\" + ㅓ: \"yo\" va \"ya\" orasidagi tovush, lablar yumaloqlanmaydi.",
+          "example": {
+            "ko": "여자",
+            "uz": "ayol"
+          }
+        },
+        {
+          "symbol": "ㅛ",
+          "romanization": "yo",
+          "sound": "요",
+          "noteUz": "\"Yo\" kabi, lablar yumaloq.",
+          "example": {
+            "ko": "요리",
+            "uz": "taom pishirish"
+          }
+        },
+        {
+          "symbol": "ㅠ",
+          "romanization": "yu",
+          "sound": "유",
+          "noteUz": "\"Yu\" kabi.",
+          "example": {
+            "ko": "유리",
+            "uz": "shisha"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "number": 3,
+      "titleUz": "Murakkab unlilar",
+      "summaryUz": "ㅐ ㅔ ㅒ ㅖ va \"w\" bilan boshlanadigan unlilar",
+      "tipUz": "Bugungi koreys tilida ㅐ va ㅔ deyarli bir xil eshitiladi (\"e\"). ㅗ yoki ㅜ boshqa unli bilan qo'shilsa, oldiga \"w\" tovushi qo'shiladi: ㅗ + ㅏ = ㅘ (wa).",
+      "letters": [
+        {
+          "symbol": "ㅐ",
+          "romanization": "ae",
+          "sound": "애",
+          "noteUz": "Og'iz biroz kengroq ochilgan \"e\". Hozir ㅔ bilan deyarli farqlanmaydi.",
+          "example": {
+            "ko": "개",
+            "uz": "it"
+          }
+        },
+        {
+          "symbol": "ㅔ",
+          "romanization": "e",
+          "sound": "에",
+          "noteUz": "O'zbekcha \"e\" kabi.",
+          "example": {
+            "ko": "게",
+            "uz": "qisqichbaqa"
+          }
+        },
+        {
+          "symbol": "ㅒ",
+          "romanization": "yae",
+          "sound": "얘",
+          "noteUz": "\"Ye\" kabi (kam uchraydi).",
+          "example": {
+            "ko": "얘기",
+            "uz": "suhbat, gap"
+          }
+        },
+        {
+          "symbol": "ㅖ",
+          "romanization": "ye",
+          "sound": "예",
+          "noteUz": "\"Ye\" kabi. 예 so'zi \"ha\" degan ma'noni ham beradi.",
+          "example": {
+            "ko": "예",
+            "uz": "ha"
+          }
+        },
+        {
+          "symbol": "ㅘ",
+          "romanization": "wa",
+          "sound": "와",
+          "noteUz": "ㅗ + ㅏ: \"va\" emas, lablar bilan \"ua\" tez aytiladi.",
+          "example": {
+            "ko": "사과",
+            "uz": "olma"
+          }
+        },
+        {
+          "symbol": "ㅙ",
+          "romanization": "wae",
+          "sound": "왜",
+          "noteUz": "ㅗ + ㅐ: \"ue\" tez aytiladi.",
+          "example": {
+            "ko": "왜",
+            "uz": "nega"
+          }
+        },
+        {
+          "symbol": "ㅚ",
+          "romanization": "oe",
+          "sound": "외",
+          "noteUz": "Hozir ko'pincha \"ue\" deb aytiladi.",
+          "example": {
+            "ko": "회사",
+            "uz": "kompaniya"
+          }
+        },
+        {
+          "symbol": "ㅝ",
+          "romanization": "wo",
+          "sound": "워",
+          "noteUz": "ㅜ + ㅓ: \"uo\" tez aytiladi.",
+          "example": {
+            "ko": "뭐",
+            "uz": "nima"
+          }
+        },
+        {
+          "symbol": "ㅞ",
+          "romanization": "we",
+          "sound": "웨",
+          "noteUz": "ㅜ + ㅔ: \"ue\" kabi.",
+          "example": {
+            "ko": "웨이터",
+            "uz": "ofitsiant"
+          }
+        },
+        {
+          "symbol": "ㅟ",
+          "romanization": "wi",
+          "sound": "위",
+          "noteUz": "ㅜ + ㅣ: \"ui\" tez aytiladi.",
+          "example": {
+            "ko": "귀",
+            "uz": "quloq"
+          }
+        },
+        {
+          "symbol": "ㅢ",
+          "romanization": "ui",
+          "sound": "의",
+          "noteUz": "ㅡ + ㅣ: lablar tortilgan holda \"ыi\". So'z o'rtasida ko'pincha \"i\" deb o'qiladi.",
+          "example": {
+            "ko": "의사",
+            "uz": "shifokor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "number": 4,
+      "titleUz": "Asosiy undoshlar",
+      "summaryUz": "10 ta asosiy undosh: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ",
+      "tipUz": "Undosh unli bilan birga bo'g'in hosil qiladi: ㄱ + ㅏ = 가. ㄱ, ㄷ, ㅂ, ㅈ so'z boshida yumshoq (k, t, p, ch ga yaqin), unlilar orasida esa jarangli (g, d, b, j) eshitiladi.",
+      "letters": [
+        {
+          "symbol": "ㄱ",
+          "romanization": "g/k",
+          "sound": "가",
+          "noteUz": "So'z boshida \"k\" va \"g\" orasida, unlilar orasida \"g\".",
+          "example": {
+            "ko": "고기",
+            "uz": "go'sht"
+          }
+        },
+        {
+          "symbol": "ㄴ",
+          "romanization": "n",
+          "sound": "나",
+          "noteUz": "O'zbekcha \"n\" kabi.",
+          "example": {
+            "ko": "나무",
+            "uz": "daraxt"
+          }
+        },
+        {
+          "symbol": "ㄷ",
+          "romanization": "d/t",
+          "sound": "다",
+          "noteUz": "So'z boshida \"t\" va \"d\" orasida, unlilar orasida \"d\".",
+          "example": {
+            "ko": "다리",
+            "uz": "oyoq"
+          }
+        },
+        {
+          "symbol": "ㄹ",
+          "romanization": "r/l",
+          "sound": "라",
+          "noteUz": "Unli oldida yengil \"r\", bo'g'in oxirida \"l\".",
+          "example": {
+            "ko": "라면",
+            "uz": "ramen (lag'mon)"
+          }
+        },
+        {
+          "symbol": "ㅁ",
+          "romanization": "m",
+          "sound": "마",
+          "noteUz": "O'zbekcha \"m\" kabi.",
+          "example": {
+            "ko": "모자",
+            "uz": "shapka"
+          }
+        },
+        {
+          "symbol": "ㅂ",
+          "romanization": "b/p",
+          "sound": "바",
+          "noteUz": "So'z boshida \"p\" va \"b\" orasida, unlilar orasida \"b\".",
+          "example": {
+            "ko": "바지",
+            "uz": "shim"
+          }
+        },
+        {
+          "symbol": "ㅅ",
+          "romanization": "s",
+          "sound": "사",
+          "noteUz": "\"S\" kabi. ㅣ oldida \"sh\" ga yaqin: 시 (shi).",
+          "example": {
+            "ko": "사람",
+            "uz": "odam"
+          }
+        },
+        {
+          "symbol": "ㅇ",
+          "romanization": "ng",
+          "sound": "앙",
+          "noteUz": "Bo'g'in boshida tovushsiz (faqat joy egallaydi), oxirida \"ng\".",
+          "example": {
+            "ko": "공",
+            "uz": "koptok"
+          }
+        },
+        {
+          "symbol": "ㅈ",
+          "romanization": "j",
+          "sound": "자",
+          "noteUz": "\"Ch\" va \"j\" orasida, unlilar orasida \"j\".",
+          "example": {
+            "ko": "지도",
+            "uz": "xarita"
+          }
+        },
+        {
+          "symbol": "ㅎ",
+          "romanization": "h",
+          "sound": "하",
+          "noteUz": "O'zbekcha \"h\" kabi.",
+          "example": {
+            "ko": "하나",
+            "uz": "bir"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "number": 5,
+      "titleUz": "Nafasli undoshlar",
+      "summaryUz": "ㅋ ㅌ ㅍ ㅊ: kuchli havo bilan aytiladi",
+      "tipUz": "ㄱ ㄷ ㅂ ㅈ ga chiziq qo'shilsa, nafasli (havo chiqadigan) tovush bo'ladi. Og'iz oldiga qo'lingizni qo'yib ayting: ㅋ, ㅌ, ㅍ, ㅊ da havo sezilishi kerak.",
+      "letters": [
+        {
+          "symbol": "ㅋ",
+          "romanization": "k",
+          "sound": "카",
+          "noteUz": "Kuchli havo bilan \"k\".",
+          "example": {
+            "ko": "코",
+            "uz": "burun"
+          }
+        },
+        {
+          "symbol": "ㅌ",
+          "romanization": "t",
+          "sound": "타",
+          "noteUz": "Kuchli havo bilan \"t\".",
+          "example": {
+            "ko": "토마토",
+            "uz": "pomidor"
+          }
+        },
+        {
+          "symbol": "ㅍ",
+          "romanization": "p",
+          "sound": "파",
+          "noteUz": "Kuchli havo bilan \"p\".",
+          "example": {
+            "ko": "포도",
+            "uz": "uzum"
+          }
+        },
+        {
+          "symbol": "ㅊ",
+          "romanization": "ch",
+          "sound": "차",
+          "noteUz": "Kuchli havo bilan \"ch\".",
+          "example": {
+            "ko": "차",
+            "uz": "choy; mashina"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "number": 6,
+      "titleUz": "Taranglashgan undoshlar",
+      "summaryUz": "ㄲ ㄸ ㅃ ㅆ ㅉ: qo'sh harf, havosiz va qattiq",
+      "tipUz": "Qo'sh harf tomoqni taranglab, havosiz, keskin aytiladi. EPS-TOPIK tinglash bo'limida 달 / 딸 / 탈 kabi so'zlarni farqlash ko'p so'raladi.",
+      "letters": [
+        {
+          "symbol": "ㄲ",
+          "romanization": "kk",
+          "sound": "까",
+          "noteUz": "Taranglashgan \"k\", havo chiqmaydi.",
+          "example": {
+            "ko": "까치",
+            "uz": "zag'izg'on"
+          }
+        },
+        {
+          "symbol": "ㄸ",
+          "romanization": "tt",
+          "sound": "따",
+          "noteUz": "Taranglashgan \"t\".",
+          "example": {
+            "ko": "딸",
+            "uz": "qiz (farzand)"
+          }
+        },
+        {
+          "symbol": "ㅃ",
+          "romanization": "pp",
+          "sound": "빠",
+          "noteUz": "Taranglashgan \"p\".",
+          "example": {
+            "ko": "빵",
+            "uz": "non"
+          }
+        },
+        {
+          "symbol": "ㅆ",
+          "romanization": "ss",
+          "sound": "싸",
+          "noteUz": "Qattiq \"s\".",
+          "example": {
+            "ko": "쌀",
+            "uz": "guruch"
+          }
+        },
+        {
+          "symbol": "ㅉ",
+          "romanization": "jj",
+          "sound": "짜",
+          "noteUz": "Taranglashgan \"ch\".",
+          "example": {
+            "ko": "짜다",
+            "uz": "sho'r bo'lmoq"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "number": 7,
+      "titleUz": "Bo'g'in oxiridagi undosh (받침)",
+      "summaryUz": "Bo'g'in oxirida faqat 7 xil tovush eshitiladi",
+      "tipUz": "Bo'g'in pastidagi undosh 받침 deyiladi. Qaysi harf yozilishidan qat'i nazar, oxirida faqat 7 tovush eshitiladi: k, n, t, l, m, p, ng. Masalan 옷 (kiyim) \"ot\" deb o'qiladi.",
+      "letters": [
+        {
+          "symbol": "국",
+          "romanization": "guk",
+          "sound": "국",
+          "noteUz": "Oxiri \"k\": ㄱ, ㅋ, ㄲ shunday o'qiladi.",
+          "example": {
+            "ko": "국",
+            "uz": "sho'rva"
+          }
+        },
+        {
+          "symbol": "산",
+          "romanization": "san",
+          "sound": "산",
+          "noteUz": "Oxiri \"n\".",
+          "example": {
+            "ko": "산",
+            "uz": "tog'"
+          }
+        },
+        {
+          "symbol": "곧",
+          "romanization": "got",
+          "sound": "곧",
+          "noteUz": "Oxiri \"t\": ㄷ, ㅅ, ㅈ, ㅊ, ㅌ, ㅎ, ㅆ hammasi shunday.",
+          "example": {
+            "ko": "곧",
+            "uz": "tez orada"
+          }
+        },
+        {
+          "symbol": "말",
+          "romanization": "mal",
+          "sound": "말",
+          "noteUz": "Oxiri \"l\".",
+          "example": {
+            "ko": "말",
+            "uz": "ot (hayvon); gap"
+          }
+        },
+        {
+          "symbol": "밤",
+          "romanization": "bam",
+          "sound": "밤",
+          "noteUz": "Oxiri \"m\".",
+          "example": {
+            "ko": "밤",
+            "uz": "tun"
+          }
+        },
+        {
+          "symbol": "밥",
+          "romanization": "bap",
+          "sound": "밥",
+          "noteUz": "Oxiri \"p\": ㅂ va ㅍ shunday o'qiladi.",
+          "example": {
+            "ko": "밥",
+            "uz": "guruch oshi, ovqat"
+          }
+        },
+        {
+          "symbol": "강",
+          "romanization": "gang",
+          "sound": "강",
+          "noteUz": "Oxiri \"ng\".",
+          "example": {
+            "ko": "강",
+            "uz": "daryo"
+          }
+        }
+      ]
+    }
+  ]
+}

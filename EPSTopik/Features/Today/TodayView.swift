@@ -6,18 +6,30 @@ struct TodayView: View {
     var selectTab: (RootView.AppTab) -> Void = { _ in }
 
     @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @Query private var cards: [StudyCard]
     @Query private var activities: [DailyActivity]
     @Query(sort: \ExamRecord.date, order: .reverse) private var exams: [ExamRecord]
     @Query(sort: \QuestionAttempt.date, order: .reverse) private var attempts: [QuestionAttempt]
     @AppStorage(SettingsKey.newWordsPerDay) private var newPerDay = SettingsDefault.newWordsPerDay
+    @AppStorage(SettingsKey.examDate) private var examDateValue = 0.0
+    @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
+    @AppStorage(SettingsKey.knowsHangeul) private var knowsHangeul = false
+    @AppStorage(SettingsKey.hangeulCompleted) private var hangeulCompleted = ""
     @State private var activeSet: ReviewSet?
+    @State private var showHangeul = false
 
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
+                    if let examDate = examDateValue.storedDate {
+                        countdownCard(examDate)
+                    }
                     streakCard
+                    if showsHangeulCard {
+                        hangeulCard
+                    }
                     reviewCard
                     HStack(spacing: 12) {
                         shortcut("Mashq", subtitle: "10 ta savol", systemImage: "pencil.and.list.clipboard", tint: .teal) {
@@ -35,6 +47,9 @@ struct TodayView: View {
             .navigationTitle("Bugun")
             .navigationDestination(item: $activeSet) { set in
                 ReviewSessionView(set: set)
+            }
+            .navigationDestination(isPresented: $showHangeul) {
+                HangeulCourseView()
             }
         }
     }
@@ -65,7 +80,11 @@ struct TodayView: View {
     }
 
     private var reviewCard: some View {
-        let queue = StudyStore.vocabularyQueue(wordIds: content.allWordIds, cards: cards, newPerDay: newPerDay)
+        let queue = StudyStore.vocabularyQueue(
+            wordIds: content.availableWordIds(isPremium: entitlements.isPremium),
+            cards: cards,
+            newPerDay: newPerDay
+        )
         return VStack(alignment: .leading, spacing: 14) {
             Label("So'z takrorlash", systemImage: "rectangle.stack.fill")
                 .font(.headline)
@@ -108,6 +127,66 @@ struct TodayView: View {
         .cardStyle()
     }
 
+    private var showsHangeulCard: Bool {
+        !knowsHangeul && hangeulCompleted.idSet.count < content.hangeul.lessons.count
+    }
+
+    private func countdownCard(_ examDate: Date) -> some View {
+        let days = StudyGoal.daysUntil(examDate, from: .now)
+        let sector = EPSSector(rawValue: sectorRaw) ?? .manufacturing
+        return HStack(spacing: 16) {
+            VStack(spacing: 0) {
+                Text("\(days)")
+                    .font(.system(size: 36, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                Text("kun").font(.caption).foregroundStyle(.secondary)
+            }
+            .frame(minWidth: 70)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(days == 0 ? "Imtihon kuni!" : "Imtihongacha")
+                    .font(.headline)
+                Text(examDate, format: .dateTime.day().month(.wide).year())
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                Text("Maqsad: \(sector.minimumScore)+ ball · \(sector.titleUz)")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            Spacer(minLength: 0)
+        }
+        .cardStyle()
+    }
+
+    private var hangeulCard: some View {
+        let done = hangeulCompleted.idSet.count
+        let total = content.hangeul.lessons.count
+        return Button {
+            showHangeul = true
+        } label: {
+            HStack(spacing: 16) {
+                Text("한")
+                    .font(.system(size: 30, weight: .bold))
+                    .foregroundStyle(.white)
+                    .frame(width: 56, height: 56)
+                    .background(Color.orange.gradient, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(done == 0 ? "Alifbodan boshlang" : "Hangeul kursini davom ettiring")
+                        .font(.headline)
+                        .foregroundStyle(.primary)
+                    Text("\(done) / \(total) dars · bepul")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    ProgressView(value: Double(done), total: Double(max(total, 1)))
+                        .tint(.orange)
+                }
+                Image(systemName: "chevron.right")
+                    .foregroundStyle(.tertiary)
+            }
+            .cardStyle()
+        }
+        .buttonStyle(.plain)
+    }
+
     private var lastExamText: String {
         guard let last = exams.first else { return "40 savol, 50 daq" }
         return "Oxirgi: \(last.scaledTo100.scoreText) ball"
@@ -143,5 +222,6 @@ struct TodayView: View {
     TodayView()
         .environment(ContentStore())
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }

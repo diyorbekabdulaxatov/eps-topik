@@ -3,6 +3,7 @@ import SwiftUI
 struct RootView: View {
     @Environment(ContentStore.self) private var content
     @State private var selection: AppTab = .today
+    @AppStorage(SettingsKey.onboardingCompleted) private var onboardingCompleted = false
 
     enum AppTab: Hashable {
         case today, vocabulary, practice, exam, profile
@@ -33,6 +34,9 @@ struct RootView: View {
                     .tabItem { Label("Profil", systemImage: "person.crop.circle") }
                     .tag(AppTab.profile)
             }
+            .fullScreenCover(isPresented: Binding(get: { !onboardingCompleted }, set: { _ in })) {
+                OnboardingView { onboardingCompleted = true }
+            }
         }
     }
 }
@@ -41,5 +45,6 @@ struct RootView: View {
     RootView()
         .environment(ContentStore())
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }

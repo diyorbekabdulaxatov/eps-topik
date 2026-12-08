@@ -4,9 +4,12 @@ import SwiftUI
 
 struct VocabularyView: View {
     @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @Query private var cards: [StudyCard]
     @AppStorage(SettingsKey.newWordsPerDay) private var newPerDay = SettingsDefault.newWordsPerDay
+    @AppStorage(SettingsKey.hangeulCompleted) private var hangeulCompleted = ""
     @State private var activeSet: ReviewSet?
+    @State private var paywallReason: String?
 
     var body: some View {
         NavigationStack {
@@ -18,9 +21,39 @@ struct VocabularyView: View {
                 }
 
                 Section {
+                    NavigationLink {
+                        HangeulCourseView()
+                    } label: {
+                        HStack(spacing: 14) {
+                            Text("한")
+                                .font(.title2.bold())
+                                .foregroundStyle(.white)
+                                .frame(width: 40, height: 40)
+                                .background(Color.orange, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Hangeul alifbosi").font(.headline)
+                                Text("\(hangeulCompleted.idSet.count) / \(content.hangeul.lessons.count) dars · bepul")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+
+                Section {
                     ForEach(content.units) { unit in
-                        NavigationLink(value: unit) {
-                            UnitRow(unit: unit, learned: learnedCount(in: unit))
+                        if AccessPolicy.standard.isUnitLocked(number: unit.number, isPremium: entitlements.isPremium) {
+                            Button {
+                                paywallReason = "\"\(unit.titleUz)\" mavzusi Premium'da ochiladi"
+                            } label: {
+                                UnitRow(unit: unit, learned: learnedCount(in: unit), isLocked: true)
+                            }
+                            .buttonStyle(.plain)
+                        } else {
+                            NavigationLink(value: unit) {
+                                UnitRow(unit: unit, learned: learnedCount(in: unit))
+                            }
                         }
                     }
                 } header: {
@@ -36,11 +69,18 @@ struct VocabularyView: View {
             .navigationDestination(item: $activeSet) { set in
                 ReviewSessionView(set: set)
             }
+            .sheet(isPresented: Binding(get: { paywallReason != nil }, set: { if !$0 { paywallReason = nil } })) {
+                PaywallView(reason: paywallReason)
+            }
         }
     }
 
     private var todayCard: some View {
-        let queue = StudyStore.vocabularyQueue(wordIds: content.allWordIds, cards: cards, newPerDay: newPerDay)
+        let queue = StudyStore.vocabularyQueue(
+            wordIds: content.availableWordIds(isPremium: entitlements.isPremium),
+            cards: cards,
+            newPerDay: newPerDay
+        )
         return VStack(alignment: .leading, spacing: 14) {
             HStack {
                 VStack(alignment: .leading, spacing: 4) {
@@ -72,6 +112,7 @@ struct VocabularyView: View {
 struct UnitRow: View {
     let unit: VocabularyUnit
     let learned: Int
+    var isLocked = false
 
     var body: some View {
         HStack(spacing: 14) {
@@ -86,10 +127,17 @@ struct UnitRow: View {
                 ProgressView(value: Double(learned), total: Double(max(unit.words.count, 1)))
                     .tint(learned == unit.words.count ? Theme.correct : .accentColor)
             }
-            Text("\(learned)/\(unit.words.count)")
-                .font(.caption.monospacedDigit())
-                .foregroundStyle(.secondary)
+            if isLocked {
+                Image(systemName: "lock.fill")
+                    .foregroundStyle(.secondary)
+                    .accessibilityLabel("Premium")
+            } else {
+                Text("\(learned)/\(unit.words.count)")
+                    .font(.caption.monospacedDigit())
+                    .foregroundStyle(.secondary)
+            }
         }
+        .contentShape(Rectangle())
         .padding(.vertical, 4)
     }
 }
@@ -174,5 +222,6 @@ struct WordRow: View {
     VocabularyView()
         .environment(ContentStore())
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }

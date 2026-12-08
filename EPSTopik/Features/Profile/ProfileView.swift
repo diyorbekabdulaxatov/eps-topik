@@ -5,6 +5,7 @@ import SwiftUI
 struct ProfileView: View {
     @Environment(\.modelContext) private var context
     @Environment(SpeechService.self) private var speech
+    @Environment(EntitlementStore.self) private var entitlements
     @Query private var cards: [StudyCard]
     @Query private var activities: [DailyActivity]
     @Query private var attempts: [QuestionAttempt]
@@ -12,11 +13,34 @@ struct ProfileView: View {
     @AppStorage(SettingsKey.newWordsPerDay) private var newPerDay = SettingsDefault.newWordsPerDay
     @AppStorage(SettingsKey.speechRate) private var speechRate = SettingsDefault.speechRate
     @AppStorage(SettingsKey.autoPlayAudio) private var autoPlay = SettingsDefault.autoPlayAudio
+    @AppStorage(SettingsKey.sector) private var sectorRaw = SettingsDefault.sector
+    @AppStorage(SettingsKey.examDate) private var examDateValue = 0.0
     @State private var confirmReset = false
+    @State private var showPaywall = false
 
     var body: some View {
         NavigationStack {
             Form {
+                Section {
+                    if entitlements.isPremium {
+                        Label("Premium faol", systemImage: "crown.fill")
+                            .foregroundStyle(.orange)
+                        Link("Obunani boshqarish", destination: URL(string: "https://apps.apple.com/account/subscriptions")!)
+                    } else {
+                        Button {
+                            showPaywall = true
+                        } label: {
+                            Label("Premium'ga o'tish", systemImage: "crown.fill")
+                        }
+                        Button("Xaridlarni tiklash") {
+                            Task { await entitlements.restorePurchases() }
+                        }
+                    }
+                    #if DEBUG
+                    Toggle("Premium (faqat test uchun)", isOn: Bindable(entitlements).debugPremium)
+                    #endif
+                }
+
                 Section("Statistika") {
                     LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
                         StatTile(value: "\(learnedWords)", title: "O'rganilgan so'z", systemImage: "character.book.closed.fill")
@@ -26,6 +50,24 @@ struct ProfileView: View {
                     }
                     .listRowInsets(EdgeInsets())
                     .listRowBackground(Color.clear)
+                }
+
+                Section("Maqsad") {
+                    Picker("Soha", selection: $sectorRaw) {
+                        ForEach(EPSSector.allCases) { sector in
+                            Text(sector.titleUz).tag(sector.rawValue)
+                        }
+                    }
+                    Toggle("Imtihon sanasi", isOn: Binding(
+                        get: { examDateValue > 0 },
+                        set: { examDateValue = $0 ? OnboardingView.defaultExamDate.timeIntervalSinceReferenceDate : 0 }
+                    ))
+                    if examDateValue > 0 {
+                        DatePicker("Sana", selection: Binding(
+                            get: { examDateValue.storedDate ?? .now },
+                            set: { examDateValue = $0.timeIntervalSinceReferenceDate }
+                        ), displayedComponents: .date)
+                    }
                 }
 
                 Section {
@@ -68,6 +110,9 @@ struct ProfileView: View {
                 }
             }
             .navigationTitle("Profil")
+            .sheet(isPresented: $showPaywall) {
+                PaywallView()
+            }
             .confirmationDialog("Barcha progress o'chirilsinmi?", isPresented: $confirmReset, titleVisibility: .visible) {
                 Button("O'chirish", role: .destructive) {
                     StudyStore(context: context).resetAllProgress()
@@ -103,5 +148,6 @@ struct ProfileView: View {
 #Preview {
     ProfileView()
         .environment(SpeechService())
+        .environment(EntitlementStore())
         .modelContainer(PreviewData.container)
 }
